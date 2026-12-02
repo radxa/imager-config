@@ -32,7 +32,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1442176716,
@@ -57,7 +57,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
               "format": "zip",
               "download_size": 682679376,
@@ -97,7 +97,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1442176716,
@@ -122,7 +122,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
               "format": "zip",
               "download_size": 682679376,
@@ -172,7 +172,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/rsdk-r2/rock-3a_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1411629296,
@@ -197,7 +197,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/b25/rock-3a_debian_bullseye_cli_b25.img.xz",
               "format": "xz",
               "download_size": 323002548,
@@ -222,7 +222,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/b25/rock-3a_debian_bullseye_xfce_b25.img.xz",
               "format": "xz",
               "download_size": 1113865332,
@@ -313,7 +313,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/rsdk-r1/rock-3b_bookworm_kde_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1406769380,
@@ -338,7 +338,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_debian_bullseye_xfce_b18.img.xz",
               "format": "xz",
               "download_size": 1137808484,
@@ -363,7 +363,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_debian_bullseye_cli_b18.img.xz",
               "format": "xz",
               "download_size": 445774764,
@@ -453,7 +453,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/rsdk-b1/rock-3c_bookworm_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1458587252,
@@ -478,7 +478,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_debian_bullseye_xfce_b43.img.xz",
               "format": "xz",
               "download_size": 1212344780,
@@ -503,7 +503,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android14-rkr6-ROCK3c/ROCK3C-Android14-20250718-HDMI-gpt.zip",
               "format": "zip",
               "download_size": 887085896,
@@ -528,7 +528,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android11-radxa-20240806/Rock3C-Android11_r12-20240806-gpt.zip",
               "format": "zip",
               "download_size": 802363951,
@@ -553,7 +553,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_debian_bullseye_cli_b43.img.xz",
               "format": "xz",
               "download_size": 329959460,
@@ -603,7 +603,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_cli_b42.img.xz",
               "format": "xz",
               "download_size": 324137308,
@@ -653,7 +653,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_cli_b39.img.xz",
               "format": "xz",
               "download_size": 302890632,
@@ -703,7 +703,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b38/rock-3c_debian_bullseye_cli_b38.img.xz",
               "format": "xz",
               "download_size": 281375636,
@@ -753,7 +753,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_cli_b36.img.xz",
               "format": "xz",
               "download_size": 283624276,
@@ -803,7 +803,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b33/rock-3c_debian_bullseye_cli_b33.img.xz",
               "format": "xz",
               "download_size": 308137324,
@@ -853,7 +853,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_debian_bullseye_cli_b31.img.xz",
               "format": "xz",
               "download_size": 275243752,
@@ -1084,7 +1084,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_xfce_b42.img.xz",
               "format": "xz",
               "download_size": 1213334116,
@@ -1110,7 +1110,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_xfce_b39.img.xz",
               "format": "xz",
               "download_size": 1093659840,
@@ -1136,7 +1136,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b38/rock-3c_debian_bullseye_xfce_b38.img.xz",
               "format": "xz",
               "download_size": 1116048332,
@@ -1162,7 +1162,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_xfce_b36.img.xz",
               "format": "xz",
               "download_size": 1033977352,
@@ -1188,7 +1188,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b33/rock-3c_debian_bullseye_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 1004499220,
@@ -1214,7 +1214,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_debian_bullseye_xfce_b31.img.xz",
               "format": "xz",
               "download_size": 856107240,
@@ -1265,7 +1265,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1437197280,
@@ -1305,7 +1305,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-r5/rock-pi-4b-plus_bookworm_kde_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 1438616824,
@@ -1330,7 +1330,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4a-plus/releases/download/20230601-0150/rock-pi-4a-plus_debian_bullseye_kde_b14.img.xz",
               "format": "xz",
               "download_size": 1174817888,
@@ -1355,7 +1355,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-t9/rock-pi-4b-plus_bookworm_kde_t9.output_512.img.xz",
               "format": "xz",
               "download_size": 1381117648,
@@ -1395,7 +1395,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1437197280,
@@ -1420,7 +1420,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/20230601-0206/rock-pi-4b_debian_bullseye_kde_b32.img.xz",
               "format": "xz",
               "download_size": 1224055588,
@@ -1460,7 +1460,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-r5/rock-pi-4b-plus_bookworm_kde_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 1438616824,
@@ -1485,7 +1485,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-t9/rock-pi-4b-plus_bookworm_kde_t9.output_512.img.xz",
               "format": "xz",
               "download_size": 1381117648,
@@ -1525,7 +1525,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/rsdk-r2/rock-4c-plus_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1436200120,
@@ -1550,7 +1550,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_cli_b60.img.xz",
               "format": "xz",
               "download_size": 357363052,
@@ -1575,7 +1575,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_kde_b60.img.xz",
               "format": "xz",
               "download_size": 1369385476,
@@ -1600,7 +1600,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_xfce_b60.img.xz",
               "format": "xz",
               "download_size": 1131599952,
@@ -1700,7 +1700,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_cli_b55.img.xz",
               "format": "xz",
               "download_size": 364456968,
@@ -1725,7 +1725,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_kde_b55.img.xz",
               "format": "xz",
               "download_size": 1271251244,
@@ -1750,7 +1750,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_xfce_b55.img.xz",
               "format": "xz",
               "download_size": 959921776,
@@ -1865,7 +1865,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1464324264,
@@ -1890,7 +1890,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock4d-20250528/Rock4d-Android14-rkr6-sd-20250527-gpt.zip",
               "format": "zip",
               "download_size": 1025017147,
@@ -1915,7 +1915,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1378574072,
@@ -1955,7 +1955,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/rsdk-r4/rock-4se_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1435150288,
@@ -1980,7 +1980,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_kde_b38.img.xz",
               "format": "xz",
               "download_size": 1417432780,
@@ -2005,7 +2005,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android11_Radxa_rk11_20230526/Rock4SE_Android11_rkr11_20230526_gpt.zip",
               "format": "zip",
               "download_size": 1586470491,
@@ -2030,7 +2030,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_cli_b38.img.xz",
               "format": "xz",
               "download_size": 282153584,
@@ -2055,7 +2055,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_xfce_b38.img.xz",
               "format": "xz",
               "download_size": 1138612480,
@@ -2155,7 +2155,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_cli_b33.img.xz",
               "format": "xz",
               "download_size": 283252620,
@@ -2180,7 +2180,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 904578768,
@@ -2280,7 +2280,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 b38（2023年09月13日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b38 (released Sep 13, 2023), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_kde_b33.img.xz",
               "format": "xz",
               "download_size": 1134200724,
@@ -2331,7 +2331,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/rsdk-b3/rock-5a_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1545104616,
@@ -2356,7 +2356,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_kde_b18.img.xz",
               "format": "xz",
               "download_size": 1362775424,
@@ -2381,7 +2381,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5a-20241129/Rock5A-Android12-r14-gms-20241129-gpt.zip",
               "format": "zip",
               "download_size": 1655113689,
@@ -2406,7 +2406,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/rsdk-t3/rock-5a_bookworm_kde_t3.output_512.img.xz",
               "format": "xz",
               "download_size": 1471741468,
@@ -2431,7 +2431,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_cli_b18.img.xz",
               "format": "xz",
               "download_size": 316832268,
@@ -2456,7 +2456,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_xfce_b18.img.xz",
               "format": "xz",
               "download_size": 1135693080,
@@ -2556,7 +2556,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_cli_b17.img.xz",
               "format": "xz",
               "download_size": 409539680,
@@ -2581,7 +2581,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_xfce_b17.img.xz",
               "format": "xz",
               "download_size": 1086529612,
@@ -2681,7 +2681,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_cli_b16.img.xz",
               "format": "xz",
               "download_size": 351012892,
@@ -2706,7 +2706,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_xfce_b16.img.xz",
               "format": "xz",
               "download_size": 809745128,
@@ -2806,7 +2806,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 b18（2023年08月22日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_kde_b17.img.xz",
               "format": "xz",
               "download_size": 1456315944,
@@ -2832,7 +2832,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 b18（2023年08月22日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_kde_b16.img.xz",
               "format": "xz",
               "download_size": 1232022552,
@@ -2873,7 +2873,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-b5/rock-5b_bookworm_kde_b5.output.img.xz",
               "format": "xz",
               "download_size": 1543453276,
@@ -2898,7 +2898,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_kde_b39.img.xz",
               "format": "xz",
               "download_size": 1377496964,
@@ -2923,7 +2923,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android12_rkr14_20240419/Rock5B_Android12_rkr14_20240419-gpt.zip",
               "format": "zip",
               "download_size": 865435758,
@@ -2948,7 +2948,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-r6/rock-5b_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1432722440,
@@ -2973,7 +2973,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_cli_b39.img.xz",
               "format": "xz",
               "download_size": 317460212,
@@ -2998,7 +2998,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_xfce_b39.img.xz",
               "format": "xz",
               "download_size": 1026087592,
@@ -3098,7 +3098,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_cli_b36.img.xz",
               "format": "xz",
               "download_size": 327340988,
@@ -3123,7 +3123,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_xfce_b36.img.xz",
               "format": "xz",
               "download_size": 757747840,
@@ -3223,7 +3223,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_cli_b33.img.xz",
               "format": "xz",
               "download_size": 402101000,
@@ -3248,7 +3248,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 776730536,
@@ -3348,7 +3348,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。\n隐藏原因：已有更新版本 b5（2024年08月08日发布），请优先使用新版本。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nReason hidden: A newer version, b5 (released Aug 08, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-b3/rock-5b_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1537369880,
@@ -3374,7 +3374,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 b39（2023年09月04日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b39 (released Sep 04, 2023), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_kde_b36.img.xz",
               "format": "xz",
               "download_size": 1398969676,
@@ -3400,7 +3400,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 b39（2023年09月04日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b39 (released Sep 04, 2023), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_kde_b33.img.xz",
               "format": "xz",
               "download_size": 1277789220,
@@ -3441,7 +3441,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b-plus/releases/download/rsdk-r7/rock-5b-plus_bookworm_kde_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1428295552,
@@ -3466,7 +3466,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android12-radxa-20240708/Rock5BPlus-Android12-rkr14-SD-or-eMMC-20240705-1-gpt.zip",
               "format": "zip",
               "download_size": 868054720,
@@ -3491,7 +3491,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。\n隐藏原因：已有更新版本 r7（2026年07月24日发布），请优先使用新版本。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nReason hidden: A newer version, r7 (released Jul 24, 2026), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5b-plus/releases/download/rsdk-b2/rock-5b-plus_bookworm_kde_b2.output.img.xz",
               "format": "xz",
               "download_size": 1543506128,
@@ -3532,7 +3532,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-b1/rock-5c_bookworm_kde_b1.output.img.xz",
               "format": "xz",
               "download_size": 1547352448,
@@ -3557,7 +3557,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-b1/rock-5c_bookworm_cli_b1.output.img.xz",
               "format": "xz",
               "download_size": 757179348,
@@ -3582,7 +3582,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5c-20240620/ROCK5C_Android12_20240903_gpt.zip",
               "format": "zip",
               "download_size": 815837830,
@@ -3607,7 +3607,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1434444312,
@@ -3632,7 +3632,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_cli_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 741466484,
@@ -3657,7 +3657,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/b2/rock-5c_debian_bullseye_kde_b2.img.xz",
               "format": "xz",
               "download_size": 1461264044,
@@ -3697,7 +3697,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5t/releases/download/rsdk-r7/rock-5t_bookworm_kde_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1428204648,
@@ -3722,7 +3722,7 @@
                 "zh_CN": "官方 Android 镜像",
                 "en": "Official Android image"
               },
-              "pic_url": "https://imager.radxa.com/image/Android.png",
+              "pic_url": "https://radxa.com/support/android-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5t-20250226/Rock5T-Android12-rk14-20250226-gpt.zip",
               "format": "zip",
               "download_size": 868102145,
@@ -3747,7 +3747,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5t/releases/download/rsdk-r8/rock-5t_bookworm_kde_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 1423854820,
@@ -3787,7 +3787,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-b3/rock-5-itx_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1551542480,
@@ -3812,7 +3812,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
               "format": "xz",
               "download_size": 1429205036,
@@ -3837,7 +3837,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-r4/rock-5-itx_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1431589240,
@@ -3877,7 +3877,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-b3/rock-5-itx_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1551542480,
@@ -3902,7 +3902,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
               "format": "xz",
               "download_size": 1429205036,
@@ -3927,7 +3927,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-r4/rock-5-itx_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1431589240,
@@ -3977,7 +3977,7 @@
                 "zh_CN": "Debian 10（Buster）服务器版，不含桌面。",
                 "en": "Debian 10 (Buster) server edition without a desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/debian.svg",
+              "pic_url": "https://radxa.com/support/debian-logo.webp",
               "download_url": "https://gate.radxa.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",
               "format": "gz",
               "download_size": 407391888,
@@ -4017,7 +4017,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/rsdk-r1/rock-pi-s_bookworm_cli_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 339401124,
@@ -4042,7 +4042,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_cli_b40.img.xz",
               "format": "xz",
               "download_size": 327228228,
@@ -4067,7 +4067,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_kde_b40.img.xz",
               "format": "xz",
               "download_size": 1411990664,
@@ -4157,7 +4157,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/rsdk-r1/rock-s0_bookworm_cli_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 338457836,
@@ -4182,7 +4182,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b6/rock-s0_debian_bookworm_cli_b6.img.xz",
               "format": "xz",
               "download_size": 288176336,
@@ -4207,7 +4207,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_kde_b5.img.xz",
               "format": "xz",
               "download_size": 1381986256,
@@ -4282,7 +4282,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。\n隐藏原因：已有更新版本 r1（2026年10月27日发布），请优先使用新版本。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, r1 (released Oct 27, 2026), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_cli_b5.img.xz",
               "format": "xz",
               "download_size": 282181544,
@@ -4333,7 +4333,7 @@
                 "zh_CN": "基于 Ubuntu 24.04 LTS（Noble），使用 GNOME 桌面。",
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1582866836,
@@ -4358,7 +4358,7 @@
                 "zh_CN": "基于 Ubuntu 24.04 LTS（Noble），使用 GNOME 桌面。\n隐藏原因：已有更新版本 r2（2026年02月14日发布），请优先使用新版本。",
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nReason hidden: A newer version, r2 (released Feb 14, 2026), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r1/radxa-dragon-q6a_noble_gnome_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1571361548,
@@ -4399,7 +4399,7 @@
                 "zh_CN": "基于 Ubuntu 26.04 LTS（Resolute），使用 GNOME 桌面。",
                 "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 2098962996,
@@ -4424,7 +4424,7 @@
                 "zh_CN": "基于 Ubuntu 24.04 LTS（Noble），使用 GNOME 桌面。",
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 2008946212,
@@ -4449,7 +4449,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 GNOME 桌面。",
                 "en": "Based on Debian 13 (Trixie) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_trixie_gnome_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 1900914480,
@@ -4474,7 +4474,7 @@
                 "zh_CN": "基于 Ubuntu 26.04 LTS（Resolute），使用 GNOME 桌面。",
                 "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1821963876,
@@ -4524,7 +4524,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 GNOME 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1844674232,
@@ -4549,7 +4549,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 GNOME 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1464154996,
@@ -4589,7 +4589,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 GNOME 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1844674232,
@@ -4614,7 +4614,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 GNOME 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1464154996,
@@ -4664,7 +4664,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_kde_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1113315016,
@@ -4689,7 +4689,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_cli_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 500889824,
@@ -4714,7 +4714,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-b1/radxa-cubie-a5e_bullseye_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1143530708,
@@ -4739,7 +4739,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_kde_t11.output_512.img.xz",
               "format": "xz",
               "download_size": 1298223104,
@@ -4764,7 +4764,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），不含桌面，适合通过 SSH 或串口使用。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_cli_t11.output_512.img.xz",
               "format": "xz",
               "download_size": 593741716,
@@ -4804,7 +4804,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 1287675896,
@@ -4829,7 +4829,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 629036368,
@@ -4854,7 +4854,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 r9（2026年11月30日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1139694596,
@@ -4894,7 +4894,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 629036368,
@@ -4919,7 +4919,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。\n隐藏原因：已有更新版本 r9（2026年11月30日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 525687724,
@@ -4959,7 +4959,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 1287675896,
@@ -4984,7 +4984,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 629036368,
@@ -5009,7 +5009,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 r9（2026年11月30日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1139694596,
@@ -5060,7 +5060,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero/releases/download/b23/radxa-zero_debian_bullseye_kde_b23.img.xz",
               "format": "xz",
               "download_size": 1015056940,
@@ -5085,7 +5085,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero/releases/download/rsdk-t4/radxa-zero_trixie_kde_t4.output_512.img.xz",
               "format": "xz",
               "download_size": 1346368980,
@@ -5125,7 +5125,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/rsdk-r2/radxa-zero-2pro_trixie_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1341224088,
@@ -5150,7 +5150,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_cli_b32.img.xz",
               "format": "xz",
               "download_size": 311820256,
@@ -5175,7 +5175,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_kde_b32.img.xz",
               "format": "xz",
               "download_size": 1394266692,
@@ -5265,7 +5265,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1454086428,
@@ -5290,7 +5290,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/b6/radxa-zero3_debian_bullseye_xfce_b6.img.xz",
               "format": "xz",
               "download_size": 1247094508,
@@ -5330,7 +5330,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1454086428,
@@ -5355,7 +5355,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/b6/radxa-zero3_debian_bullseye_xfce_b6.img.xz",
               "format": "xz",
               "download_size": 1247094508,
@@ -5405,7 +5405,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/rsdk-r2/radxa-cm3-io_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1389234536,
@@ -5430,7 +5430,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/rsdk-r2/radxa-cm3-rpi-cm4-io_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1385022920,
@@ -5455,7 +5455,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_cli_b27.img.xz",
               "format": "xz",
               "download_size": 325032904,
@@ -5480,7 +5480,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_kde_b27.img.xz",
               "format": "xz",
               "download_size": 1465219440,
@@ -5505,7 +5505,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_xfce_b27.img.xz",
               "format": "xz",
               "download_size": 1230692756,
@@ -5580,7 +5580,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_cli_b15.img.xz",
               "format": "xz",
               "download_size": 315773040,
@@ -5605,7 +5605,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_kde_b15.img.xz",
               "format": "xz",
               "download_size": 1471497236,
@@ -5630,7 +5630,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_xfce_b15.img.xz",
               "format": "xz",
               "download_size": 1205290824,
@@ -5730,7 +5730,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_cli_b25.img.xz",
               "format": "xz",
               "download_size": 373581904,
@@ -5755,7 +5755,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_kde_b25.img.xz",
               "format": "xz",
               "download_size": 1358655968,
@@ -5780,7 +5780,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_xfce_b25.img.xz",
               "format": "xz",
               "download_size": 1148341824,
@@ -5880,7 +5880,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_cli_b24.img.xz",
               "format": "xz",
               "download_size": 414144340,
@@ -5905,7 +5905,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_kde_b24.img.xz",
               "format": "xz",
               "download_size": 1364317612,
@@ -5930,7 +5930,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_xfce_b24.img.xz",
               "format": "xz",
               "download_size": 1148208092,
@@ -6071,7 +6071,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM3I IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM3I IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/rsdk-r2/radxa-cm3i-io_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1410649020,
@@ -6096,7 +6096,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3I IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3I IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",
               "format": "xz",
               "download_size": 1015240900,
@@ -6136,7 +6136,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-r3/radxa-cm3j-rpi-cm4-io_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1409457760,
@@ -6161,7 +6161,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-b2/radxa-cm3j-rpi-cm4-io_bullseye_xfce_b2.output.img.xz",
               "format": "xz",
               "download_size": 1044118532,
@@ -6200,7 +6200,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1464324264,
@@ -6225,7 +6225,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1378574072,
@@ -6265,7 +6265,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1540579644,
@@ -6290,7 +6290,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 750630092,
@@ -6315,7 +6315,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1509470828,
@@ -6340,7 +6340,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 723275440,
@@ -6365,7 +6365,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_kde_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 1432465208,
@@ -6390,7 +6390,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 731555040,
@@ -6415,7 +6415,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1406292952,
@@ -6440,7 +6440,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 701058688,
@@ -6479,7 +6479,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 750630092,
@@ -6504,7 +6504,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 723275440,
@@ -6529,7 +6529,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 731555040,
@@ -6554,7 +6554,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 701058688,
@@ -6604,7 +6604,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1464324264,
@@ -6629,7 +6629,7 @@
                 "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1378574072,
@@ -6669,7 +6669,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 NX5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the NX5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-b2/radxa-nx5-io_bookworm_kde_b2.output.img.xz",
               "format": "xz",
               "download_size": 1550395592,
@@ -6694,7 +6694,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 NX5 IO Board。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the NX5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-r3/radxa-nx5-io_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1431037736,
@@ -6719,7 +6719,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 NX5 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the NX5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_cli_b15.img.xz",
               "format": "xz",
               "download_size": 317211240,
@@ -6744,7 +6744,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 NX5 IO Board。",
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the NX5 IO Board."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_kde_b15.img.xz",
               "format": "xz",
               "download_size": 1460473904,
@@ -6845,7 +6845,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_cli_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 755263388,
@@ -6885,7 +6885,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1442176716,
@@ -6925,7 +6925,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/rsdk-b1/radxa-e25_bullseye_cli_b1.output.img.xz",
               "format": "xz",
               "download_size": 679037556,
@@ -6950,7 +6950,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/rsdk-t4/radxa-e25_bookworm_cli_t4.output.img.xz",
               "format": "xz",
               "download_size": 857726256,
@@ -6975,7 +6975,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_xfce_b21.img.xz",
               "format": "xz",
               "download_size": 1042777860,
@@ -7051,7 +7051,7 @@
                 "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。\n隐藏原因：已有更新版本 b1（2024年08月26日发布），请优先使用新版本。",
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, b1 (released Aug 26, 2024), is available. Use the newer version when possible."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_cli_b21.img.xz",
               "format": "xz",
               "download_size": 308683816,
@@ -7092,7 +7092,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e52c/releases/download/rsdk-b4/radxa-e52c_bookworm_cli_b4.output.img.xz",
               "format": "xz",
               "download_size": 723284628,
@@ -7117,7 +7117,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nTest build. Use only when instructed by Radxa support."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e52c/releases/download/rsdk-t3/radxa-e52c_bookworm_cli_t3.output.img.xz",
               "format": "xz",
               "download_size": 739329156,
@@ -7157,7 +7157,7 @@
                 "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
-              "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+              "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-e54c/releases/download/rsdk-b2/radxa-e54c_bookworm_cli_b2.output.img.xz",
               "format": "xz",
               "download_size": 864507016,
