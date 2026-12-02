@@ -6,7 +6,7 @@
         "zh_CN": "ROCK 2 系列",
         "en": "ROCK 2 Series"
       },
-      "sort": 17,
+      "sort": 12,
       "devices": [
         {
           "id": "rock-2a",
@@ -146,7 +146,7 @@
         "zh_CN": "ROCK 3 系列",
         "en": "ROCK 3 Series"
       },
-      "sort": 16,
+      "sort": 11,
       "devices": [
         {
           "id": "rock-3a",
@@ -1232,7 +1232,7 @@
         "zh_CN": "ROCK 4 系列",
         "en": "ROCK 4 Series"
       },
-      "sort": 15,
+      "sort": 10,
       "devices": [
         {
           "id": "rock-4a",
@@ -2298,7 +2298,7 @@
         "zh_CN": "ROCK 5 系列",
         "en": "ROCK 5 Series"
       },
-      "sort": 14,
+      "sort": 9,
       "devices": [
         {
           "id": "rock-5a",
@@ -3868,7 +3868,7 @@
         "zh_CN": "ROCK Pi 系列",
         "en": "ROCK Pi Series"
       },
-      "sort": 13,
+      "sort": 8,
       "devices": [
         {
           "id": "rock-pi-e",
@@ -4224,7 +4224,7 @@
         "zh_CN": "Dragon 系列",
         "en": "Dragon Series"
       },
-      "sort": 12,
+      "sort": 7,
       "devices": [
         {
           "id": "dragon-q6a",
@@ -4415,7 +4415,7 @@
         "zh_CN": "Orion 系列",
         "en": "Orion Series"
       },
-      "sort": 11,
+      "sort": 6,
       "devices": [
         {
           "id": "orion-o6",
@@ -4555,7 +4555,7 @@
         "zh_CN": "Cubie 系列",
         "en": "Cubie Series"
       },
-      "sort": 10,
+      "sort": 5,
       "devices": [
         {
           "id": "cubie-a5e",
@@ -4951,7 +4951,7 @@
         "zh_CN": "ZERO 系列",
         "en": "ZERO Series"
       },
-      "sort": 9,
+      "sort": 4,
       "devices": [
         {
           "id": "zero",
@@ -5291,59 +5291,12 @@
       ]
     },
     {
-      "id": "nio",
-      "name": {
-        "zh_CN": "NIO 系列",
-        "en": "NIO Series"
-      },
-      "sort": 8,
-      "devices": [
-        {
-          "id": "nio-12l",
-          "name": {
-            "zh_CN": "NIO 12L",
-            "en": "NIO 12L"
-          },
-          "desc": {
-            "zh_CN": "高性能与人工智能效率的完美结合",
-            "en": "Where High-Performance Meets AI Efficiency"
-          },
-          "pic_url": "https://imager.radxa.com/image/NIO-12L.svg",
-          "sort": 1,
-          "images": []
-        }
-      ]
-    },
-    {
-      "id": "sirider",
-      "name": {
-        "zh_CN": "SiRider 系列",
-        "en": "SiRider Series"
-      },
-      "sort": 7,
-      "devices": [
-        {
-          "id": "sirider-s1",
-          "name": {
-            "zh_CN": "SiRider S1",
-            "en": "SiRider S1"
-          },
-          "desc": {
-            "zh_CN": "高可靠性工业级主板",
-            "en": "High-Reliability Single Board Computer"
-          },
-          "sort": 1,
-          "images": []
-        }
-      ]
-    },
-    {
       "id": "cm",
       "name": {
         "zh_CN": "CM 系列",
         "en": "CM Series"
       },
-      "sort": 6,
+      "sort": 3,
       "devices": [
         {
           "id": "cm-q64",
@@ -6454,7 +6407,7 @@
         "zh_CN": "NX 系列",
         "en": "NX Series"
       },
-      "sort": 5,
+      "sort": 2,
       "devices": [
         {
           "id": "c200-orin",
@@ -6716,123 +6669,12 @@
       ]
     },
     {
-      "id": "vmarc",
-      "name": {
-        "zh_CN": "VMARC 系列",
-        "en": "VMARC Series"
-      },
-      "sort": 4,
-      "devices": [
-        {
-          "id": "vmarc-q9075",
-          "name": {
-            "zh_CN": "VMARC-Q9075",
-            "en": "VMARC-Q9075"
-          },
-          "desc": {
-            "zh_CN": "SMARC 形态，200 TOPS AI 核心模组",
-            "en": "SMARC Form Factor, 200 TOPS AI SoM"
-          },
-          "sort": 1,
-          "images": []
-        }
-      ]
-    },
-    {
-      "id": "rcore",
-      "name": {
-        "zh_CN": "rCore 系列",
-        "en": "rCore Series"
-      },
-      "sort": 3,
-      "devices": [
-        {
-          "id": "rcore-q6490",
-          "name": {
-            "zh_CN": "rCore-Q6490",
-            "en": "rCore-Q6490"
-          },
-          "desc": {
-            "zh_CN": "高能效边缘 AI 核心模组",
-            "en": "Energy-Efficient Edge AI SoM"
-          },
-          "sort": 6,
-          "images": []
-        },
-        {
-          "id": "rcore-q8280",
-          "name": {
-            "zh_CN": "rCore-Q8280",
-            "en": "rCore-Q8280"
-          },
-          "desc": {
-            "zh_CN": "高性能多媒体 AI 核心模组",
-            "en": "High-Performance Multimedia AI SoM"
-          },
-          "sort": 5,
-          "images": []
-        },
-        {
-          "id": "rcore-q8550",
-          "name": {
-            "zh_CN": "rCore-Q8550",
-            "en": "rCore-Q8550"
-          },
-          "desc": {
-            "zh_CN": "面向视觉与机器人的旗舰边缘 AI 核心模组",
-            "en": "Flagship Edge AI SoM for Vision and Robotics"
-          },
-          "sort": 4,
-          "images": []
-        },
-        {
-          "id": "rcore-q8750",
-          "name": {
-            "zh_CN": "rCore-Q8750",
-            "en": "rCore-Q8750"
-          },
-          "desc": {
-            "zh_CN": "旗舰算力，赋能新一代智能终端",
-            "en": "Flagship Performance for Next-Generation Intelligent Devices"
-          },
-          "sort": 3,
-          "images": []
-        },
-        {
-          "id": "rcore-q9075",
-          "name": {
-            "zh_CN": "rCore-Q9075",
-            "en": "rCore-Q9075"
-          },
-          "desc": {
-            "zh_CN": "高算力高能效模组",
-            "en": "High-Computing Power, High-Energy Efficiency Module"
-          },
-          "sort": 2,
-          "images": []
-        },
-        {
-          "id": "rcore-rk3308",
-          "name": {
-            "zh_CN": "rCore-RK3308",
-            "en": "rCore-RK3308"
-          },
-          "desc": {
-            "zh_CN": "面向物联网和音频应用的低成本系统模块（SoM）",
-            "en": "A low-cost SoM for IoT and Audio applications"
-          },
-          "sort": 1,
-          "images": []
-        }
-      ]
-    },
-    {
       "id": "network-computer",
       "name": {
         "zh_CN": "E 系列",
         "en": "E Series"
       },
-      "sort": 2,
+      "sort": 1,
       "devices": [
         {
           "id": "e20c",
@@ -7184,42 +7026,6 @@
               "sort": 1
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fogwise",
-      "name": {
-        "zh_CN": "Fogwise® 系列",
-        "en": "Fogwise® Series"
-      },
-      "sort": 1,
-      "devices": [
-        {
-          "id": "fogwise-airbox",
-          "name": {
-            "zh_CN": "Fogwise® AirBox",
-            "en": "Fogwise® AirBox"
-          },
-          "desc": {
-            "zh_CN": "生成式人工智能微型服务器",
-            "en": "Micro Server for Generative AI"
-          },
-          "sort": 2,
-          "images": []
-        },
-        {
-          "id": "fogwise-airbox-q900",
-          "name": {
-            "zh_CN": "Fogwise® AIRbox Q900",
-            "en": "Fogwise® AIRbox Q900"
-          },
-          "desc": {
-            "zh_CN": "边缘 AI，开箱即用",
-            "en": "Edge AI, Ready from Day One"
-          },
-          "sort": 1,
-          "images": []
         }
       ]
     }
