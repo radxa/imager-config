@@ -1,0 +1,25 @@
+{
+    "id": "rock-5a_ubuntu_jammy_kde_b17",
+    "image_version": "b17",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 KDE",
+        "en": "Ubuntu 22.04 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_kde_b17.img.xz",
+    "format": "xz",
+    "download_size": 1426241000,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "152969945e818047b0c2db8664534b62f26973bf2fbf2182cf97ebc111263ea6",
+    "uncompressed_sha256": "e7cae1d4a16539e3342855845e7d73b315c30bf5e42c6fac099e7025742640bf",
+    "time": "2023-07-21T17:34:41Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 9
+}

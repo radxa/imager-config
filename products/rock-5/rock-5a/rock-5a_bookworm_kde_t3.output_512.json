@@ -1,0 +1,25 @@
+{
+    "id": "rock-5a_bookworm_kde_t3.output_512",
+    "image_version": "t3",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版\n测试版本，请仅在 Radxa 技术支持指导下使用。",
+        "en": "Radxa OS desktop edition\nTest build. Use only when instructed by Radxa support."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/rsdk-t3/rock-5a_bookworm_kde_t3.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1471741468,
+    "uncompressed_size": 8101913600,
+    "download_sha256": "17550785bea70399c601a1c4d11f75ff349c20469d9de442f5752fde3ea878db",
+    "uncompressed_sha256": "fc247ec4afbad4dbc3e7c81d96b9dd6c2bb7ec9e1fff2bc8ee95234c6cd98463",
+    "time": "2025-06-19T03:02:20Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 18
+}

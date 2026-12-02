@@ -1,0 +1,25 @@
+{
+    "id": "Rock5B_Android12_rkr14_20240419-gpt",
+    "image_version": "20240419",
+    "name": {
+        "zh_CN": "Android 12",
+        "en": "Android 12"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android12_rkr14_20240419/Rock5B_Android12_rkr14_20240419-gpt.zip",
+    "format": "zip",
+    "download_size": 865435758,
+    "uncompressed_size": 6622701056,
+    "download_sha256": "df2aa82dfbcb5489cfd9a6dc0c304592a580c9a3eee167374022ae9b20f4a3f9",
+    "uncompressed_sha256": "427f2228e1bebb65b2c60a19bc48cff08ad5e6cf9959b106e2da428d95d29b66",
+    "time": "2024-04-19T13:06:26Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 20
+}

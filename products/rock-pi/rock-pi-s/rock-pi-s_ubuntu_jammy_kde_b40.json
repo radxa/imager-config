@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-s_ubuntu_jammy_kde_b40",
+    "image_version": "b40",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 KDE",
+        "en": "Ubuntu 22.04 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_ubuntu_jammy_kde_b40.img.xz",
+    "format": "xz",
+    "download_size": 1330032784,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "b0fb345628c2d82e3611adc6be88d63d4eb60fd29b42cfba45c879281280171a",
+    "uncompressed_sha256": "c80c7ecc766ab1eac33693c2999daf7d3cbd963f94d259369ea86ab605973599",
+    "time": "2024-01-24T07:27:06Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

@@ -1,0 +1,25 @@
+{
+    "id": "ROCK2A_Android13_box_20241230_gpt",
+    "image_version": "20241230",
+    "name": {
+        "zh_CN": "Android 13",
+        "en": "Android 13"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
+    "format": "zip",
+    "download_size": 682679376,
+    "uncompressed_size": 4261430784,
+    "download_sha256": "da1bbd648baa2a0c0303de06e7993bfd25fdff44d6c4ec9a6744daaf5c105948",
+    "uncompressed_sha256": "6c779847c43fdf07210e3c866b8c82a61424dc0a2b939dd2aa0a8acd569733e0",
+    "time": "2024-12-30T02:59:35Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 1
+}

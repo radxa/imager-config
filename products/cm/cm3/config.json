@@ -1,0 +1,13 @@
+{
+    "id": "cm3",
+    "name": {
+        "zh_CN": "CM3",
+        "en": "CM3"
+    },
+    "desc": {
+        "zh_CN": "功能丰富的嵌入式模块化系统",
+        "en": "A Feature Rich Embedded SoM"
+    },
+    "pic_url": "https://imager.radxa.com/image/CM3.svg",
+    "sort": 6
+}

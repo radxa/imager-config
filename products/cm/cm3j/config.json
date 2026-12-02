@@ -1,0 +1,13 @@
+{
+    "id": "cm3j",
+    "name": {
+        "zh_CN": "CM3J",
+        "en": "CM3J"
+    },
+    "desc": {
+        "zh_CN": "一款接口丰富的工业级计算模块",
+        "en": "A Feature Rich Industrial Compute Module"
+    },
+    "pic_url": "https://imager.radxa.com/image/CM3J.svg",
+    "sort": 4
+}

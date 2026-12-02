@@ -1,0 +1,13 @@
+{
+    "id": "rock-5b-plus",
+    "name": {
+        "zh_CN": "ROCK 5B+",
+        "en": "ROCK 5B+"
+    },
+    "desc": {
+        "zh_CN": "ROCK 5B 升级版",
+        "en": "New Upgrade Version of ROCK 5B"
+    },
+    "pic_url": "https://imager.radxa.com/image/5B+.svg",
+    "sort": 5
+}

@@ -1,0 +1,13 @@
+{
+    "id": "rock-5-itx",
+    "name": {
+        "zh_CN": "ROCK 5 ITX",
+        "en": "ROCK 5 ITX"
+    },
+    "desc": {
+        "zh_CN": "您无所不能的 8K 电脑",
+        "en": "Your 8K Arm Personal Computer"
+    },
+    "pic_url": "https://imager.radxa.com/image/5-ITX.svg",
+    "sort": 2
+}

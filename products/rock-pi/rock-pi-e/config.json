@@ -1,0 +1,13 @@
+{
+    "id": "rock-pi-e",
+    "name": {
+        "zh_CN": "ROCK Pi E",
+        "en": "ROCK Pi E"
+    },
+    "desc": {
+        "zh_CN": "紧凑网络型主板",
+        "en": "Compact Networking SBC"
+    },
+    "pic_url": "https://imager.radxa.com/image/PI-E.svg",
+    "sort": 3
+}

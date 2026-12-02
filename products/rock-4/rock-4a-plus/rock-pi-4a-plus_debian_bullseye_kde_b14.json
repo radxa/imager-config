@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-4a-plus_debian_bullseye_kde_b14",
+    "image_version": "b14",
+    "name": {
+        "zh_CN": "Debian 11 KDE",
+        "en": "Debian 11 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4a-plus/releases/download/20230601-0150/rock-pi-4a-plus_debian_bullseye_kde_b14.img.xz",
+    "format": "xz",
+    "download_size": 1174817888,
+    "uncompressed_size": 5810131968,
+    "download_sha256": "fda4edf6cbce286885538f7c3434165c90cf4e439e75735dc15ae0969133bb88",
+    "uncompressed_sha256": "5b271dbf48d1c4ea85127a875a6c279a5d762e0a02b70564ff5e81d675ee4fae",
+    "time": "2023-06-01T01:50:40Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

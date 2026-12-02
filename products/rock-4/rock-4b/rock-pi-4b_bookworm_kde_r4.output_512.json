@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-4b_bookworm_kde_r4.output_512",
+    "image_version": "r4",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1437197280,
+    "uncompressed_size": 7973770240,
+    "download_sha256": "9cd031a111b0d6f04df43be3db487cd3a809e81d81d5ffc43931169263766cc5",
+    "uncompressed_sha256": "eaab40ce81f653fb1ef61b5354e68fdbae5f2150314acff64db47ed55628cff7",
+    "time": "2025-12-10T06:31:50Z",
+    "recommended": true,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

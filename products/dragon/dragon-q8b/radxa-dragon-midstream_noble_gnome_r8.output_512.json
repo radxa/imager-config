@@ -1,0 +1,25 @@
+{
+    "id": "radxa-dragon-midstream_noble_gnome_r8.output_512",
+    "image_version": "r8",
+    "name": {
+        "zh_CN": "Ubuntu 24.04 GNOME",
+        "en": "Ubuntu 24.04 GNOME"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_512.img.xz",
+    "format": "xz",
+    "download_size": 2008946212,
+    "uncompressed_size": 5368709120,
+    "download_sha256": "f0397efceb96467c3f69d31033b9bc214fce6ca5a3be19b2ca1aa68ed484b3a6",
+    "uncompressed_sha256": "fe4266a375e6eb443d0c8c0f7aa6b9a11d25bfabebc92601c100f79b1a5266f0",
+    "time": "2026-11-26T06:59:45Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 3
+}

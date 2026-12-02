@@ -1,0 +1,25 @@
+{
+    "id": "radxa-e25_ubuntu_jammy_cli_b21",
+    "image_version": "b21",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版",
+        "en": "Ubuntu 22.04 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_ubuntu_jammy_cli_b21.img.xz",
+    "format": "xz",
+    "download_size": 643501548,
+    "uncompressed_size": 3960218624,
+    "download_sha256": "602b59a9e63cbdac65a9d9273045a3cff3237a291cc185a4e7ebc24a3d424cf8",
+    "uncompressed_sha256": "6cddf3d771f7c3703d5b408c6fff3556aaa0dfaa16eceeeb7bf1ec28ac68e171",
+    "time": "2024-02-22T08:14:23Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 3
+}

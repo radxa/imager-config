@@ -1,0 +1,13 @@
+{
+    "id": "zero",
+    "name": {
+        "zh_CN": "ZERO",
+        "en": "ZERO"
+    },
+    "desc": {
+        "zh_CN": "一个支持 4K 显示的超小型迷你主板",
+        "en": "An Ultra Tiny SBC Supports 4K Display"
+    },
+    "pic_url": "https://imager.radxa.com/image/ZERO.svg",
+    "sort": 4
+}

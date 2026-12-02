@@ -1,0 +1,13 @@
+{
+    "id": "rock-3a",
+    "name": {
+        "zh_CN": "ROCK 3A",
+        "en": "ROCK 3A"
+    },
+    "desc": {
+        "zh_CN": "一台具有丰富接口的信用卡大小的SBC",
+        "en": "A Credit Card Sized SBC with Rich Interfaces"
+    },
+    "pic_url": "https://imager.radxa.com/image/3A.svg",
+    "sort": 3
+}

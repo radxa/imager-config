@@ -1,0 +1,13 @@
+{
+    "id": "rock-2f",
+    "name": {
+        "zh_CN": "ROCK 2F",
+        "en": "ROCK 2F"
+    },
+    "desc": {
+        "zh_CN": "你的 4K 卡片机",
+        "en": "Your 4K Card Computer"
+    },
+    "pic_url": "https://imager.radxa.com/image/2F.svg",
+    "sort": 1
+}

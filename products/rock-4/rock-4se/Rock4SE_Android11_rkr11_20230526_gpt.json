@@ -1,0 +1,25 @@
+{
+    "id": "Rock4SE_Android11_rkr11_20230526_gpt",
+    "image_version": "20230526",
+    "name": {
+        "zh_CN": "Android 11",
+        "en": "Android 11"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android11_Radxa_rk11_20230526/Rock4SE_Android11_rkr11_20230526_gpt.zip",
+    "format": "zip",
+    "download_size": 1586470491,
+    "uncompressed_size": 4375834112,
+    "download_sha256": "1cd8cebacc2b6f3f0348d8e4b358337372b1ebcc607667b4f9b0c576191c6885",
+    "uncompressed_sha256": "c9e9424819f4a5f08c04d2dd29e318a8e6323cd6b862ec03dfc037590958bdc5",
+    "time": "2023-05-26T12:23:33Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 12
+}

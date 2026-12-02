@@ -1,0 +1,13 @@
+{
+    "id": "cm3s",
+    "name": {
+        "zh_CN": "CM3S",
+        "en": "CM3S"
+    },
+    "desc": {
+        "zh_CN": "高性能 SO-DIMM 系统模块",
+        "en": "High-performance SO-DIMM system module"
+    },
+    "pic_url": "https://imager.radxa.com/image/CM3S.svg",
+    "sort": 3
+}

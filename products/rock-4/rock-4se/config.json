@@ -1,0 +1,13 @@
+{
+    "id": "rock-4se",
+    "name": {
+        "zh_CN": "ROCK 4SE",
+        "en": "ROCK 4SE"
+    },
+    "desc": {
+        "zh_CN": "一台具有双显和 4K 功能的高性价比 SBC",
+        "en": "A Cost-Effective SBC with Dual Display and 4K"
+    },
+    "pic_url": "https://imager.radxa.com/image/4SE.svg",
+    "sort": 1
+}

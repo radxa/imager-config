@@ -1,0 +1,25 @@
+{
+    "id": "rock-5a_debian_bullseye_xfce_b17",
+    "image_version": "b17",
+    "name": {
+        "zh_CN": "Debian 11 Xfce",
+        "en": "Debian 11 Xfce"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_xfce_b17.img.xz",
+    "format": "xz",
+    "download_size": 1086529612,
+    "uncompressed_size": 4292060160,
+    "download_sha256": "45a2dbda351934db62c4c25737e6c84cc69fa338efdd66c901803dc98c125860",
+    "uncompressed_sha256": "1f426bea1252217920e44405ed5d53d6ab626bd219466dcd3c8073be8a659885",
+    "time": "2023-07-21T17:34:41Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 11
+}

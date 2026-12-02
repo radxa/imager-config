@@ -1,0 +1,25 @@
+{
+    "id": "radxa-zero_debian_bullseye_kde_b23",
+    "image_version": "b23",
+    "name": {
+        "zh_CN": "Debian 11 KDE",
+        "en": "Debian 11 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-zero/releases/download/b23/radxa-zero_debian_bullseye_kde_b23.img.xz",
+    "format": "xz",
+    "download_size": 1015056940,
+    "uncompressed_size": 5007070208,
+    "download_sha256": "410e84d4acc6f9e060ef21350e9af2202c434b6181adbf459d0560d3360bd7c0",
+    "uncompressed_sha256": "ee4258493f70fccf7e86443edd13c029c47420a9b9132bb2d58e458cf1141282",
+    "time": "2023-06-01T02:05:11Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

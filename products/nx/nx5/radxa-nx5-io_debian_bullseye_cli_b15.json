@@ -1,0 +1,25 @@
+{
+    "id": "radxa-nx5-io_debian_bullseye_cli_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Debian 11 命令行版（NX5 IO Board）",
+        "en": "Debian 11 CLI (NX5 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版，适用于 NX5 IO Board",
+        "en": "Radxa OS command-line edition for NX5 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_cli_b15.img.xz",
+    "format": "xz",
+    "download_size": 317211240,
+    "uncompressed_size": 2376422400,
+    "download_sha256": "7a1f542f9eeddff9c6cb0f3bdfc4933689ce4b08d0519dcb278600e5df99a321",
+    "uncompressed_sha256": "e80034096ce32a9b3f8b034c33cd6c6a0208e8008038f4e864a3e4628d2b2e5c",
+    "time": "2023-12-12T09:14:33Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 4
+}

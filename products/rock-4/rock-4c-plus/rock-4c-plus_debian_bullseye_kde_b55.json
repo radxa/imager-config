@@ -1,0 +1,25 @@
+{
+    "id": "rock-4c-plus_debian_bullseye_kde_b55",
+    "image_version": "b55",
+    "name": {
+        "zh_CN": "Debian 11 KDE",
+        "en": "Debian 11 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_kde_b55.img.xz",
+    "format": "xz",
+    "download_size": 1271251244,
+    "uncompressed_size": 5632644096,
+    "download_sha256": "a5bd4379654ba4e40e6590ba8a9a8cf202dba951817a6e5adf58e66875e39296",
+    "uncompressed_sha256": "387272e03c324d9ea74dec5fd5f974c62803005f18015c87d7dcc98fb2f25940",
+    "time": "2023-03-12T15:21:49Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 5
+}

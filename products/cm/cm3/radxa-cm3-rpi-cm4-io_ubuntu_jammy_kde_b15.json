@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-rpi-cm4-io_ubuntu_jammy_kde_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 KDE（Raspberry Pi CM4 IO Board）",
+        "en": "Ubuntu 22.04 KDE (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 Raspberry Pi CM4 IO Board",
+        "en": "Radxa OS desktop edition for Raspberry Pi CM4 IO Board"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_kde_b15.img.xz",
+    "format": "xz",
+    "download_size": 1321834728,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "b7e395e396f09f534253cca2c78a2bcec1b6b33a869af73491e11d8c73316343",
+    "uncompressed_sha256": "0be7f7610e4d7c21a4c8a61da65805f3b672529e4b17a36fddef21f8b031b71e",
+    "time": "2023-10-13T11:44:02Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 14
+}

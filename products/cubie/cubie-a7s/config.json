@@ -1,0 +1,12 @@
+{
+    "id": "cubie-a7s",
+    "name": {
+        "zh_CN": "Cubie A7S",
+        "en": "Cubie A7S"
+    },
+    "desc": {
+        "zh_CN": "口袋级 AI 算力平台",
+        "en": "Pocket-sized Power for AI"
+    },
+    "sort": 2
+}

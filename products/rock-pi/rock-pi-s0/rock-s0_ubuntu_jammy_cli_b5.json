@@ -1,0 +1,25 @@
+{
+    "id": "rock-s0_ubuntu_jammy_cli_b5",
+    "image_version": "b5",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版",
+        "en": "Ubuntu 22.04 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_cli_b5.img.xz",
+    "format": "xz",
+    "download_size": 614753068,
+    "uncompressed_size": 3637601280,
+    "download_sha256": "6dd684ff988c20b694c03da52b965bf66f837cf63707d0293e3d909485ab8255",
+    "uncompressed_sha256": "eabf3846862b2b70cd17711affdf764f8a64d0cb98cb5f8aa582cfb7e783ede2",
+    "time": "2024-01-10T08:55:29Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 3
+}

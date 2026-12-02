@@ -1,0 +1,13 @@
+{
+    "id": "e54c",
+    "name": {
+        "zh_CN": "E54C",
+        "en": "E54C"
+    },
+    "desc": {
+        "zh_CN": "高性能 AI 边缘网络计算设备",
+        "en": "High-Performance AI Edge Network Computer"
+    },
+    "pic_url": "https://imager.radxa.com/image/E54C.svg",
+    "sort": 1
+}

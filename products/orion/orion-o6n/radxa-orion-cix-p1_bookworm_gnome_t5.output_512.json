@@ -1,0 +1,25 @@
+{
+    "id": "radxa-orion-cix-p1_bookworm_gnome_t5.output_512",
+    "image_version": "t5",
+    "name": {
+        "zh_CN": "Debian 12 GNOME",
+        "en": "Debian 12 GNOME"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版\n测试版本，请仅在 Radxa 技术支持指导下使用。",
+        "en": "Radxa OS desktop edition\nTest build. Use only when instructed by Radxa support."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1464154996,
+    "uncompressed_size": 8540513280,
+    "download_sha256": "516f477ce1acaa2c11e4717c7162603b7b1cfa821337b46052b9037f9d78bd73",
+    "uncompressed_sha256": "32717d60c5ffbc904e896b563f1aab96bbbc2b1737e8ced0ed68c111862f3b53",
+    "time": "2026-07-17T09:31:20Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

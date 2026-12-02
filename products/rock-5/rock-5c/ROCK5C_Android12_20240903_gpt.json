@@ -1,0 +1,25 @@
+{
+    "id": "ROCK5C_Android12_20240903_gpt",
+    "image_version": "20240903",
+    "name": {
+        "zh_CN": "Android 12",
+        "en": "Android 12"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5c-20240620/ROCK5C_Android12_20240903_gpt.zip",
+    "format": "zip",
+    "download_size": 815837830,
+    "uncompressed_size": 6633278464,
+    "download_sha256": "f5739861859322da6b93eec4be685c5ce25816b8b2ad7c65d738259b2befd86e",
+    "uncompressed_sha256": "08b0d88e775ddb4f3a2f555dc4855ba1c0c844b43d5f3f133ff4f0845f58032c",
+    "time": "2024-09-02T06:58:32Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 4
+}

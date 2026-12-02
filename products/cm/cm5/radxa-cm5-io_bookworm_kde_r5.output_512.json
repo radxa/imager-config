@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm5-io_bookworm_kde_r5.output_512",
+    "image_version": "r5",
+    "name": {
+        "zh_CN": "Debian 12 KDE（CM5 IO Board）",
+        "en": "Debian 12 KDE (CM5 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 CM5 IO Board",
+        "en": "Radxa OS desktop edition for CM5 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_kde_r5.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1432465208,
+    "uncompressed_size": 7726957568,
+    "download_sha256": "7eb9e9aef29f8598d03b16c4973e4a9bfda9f87402aaf4da2065355d18e6f61a",
+    "uncompressed_sha256": "42ebf9b37d86f36dc297e60030a5ef7c493759d7a3709c90d5cd4a00ae1b4399",
+    "time": "2026-07-24T13:33:44Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 4
+}

@@ -1,0 +1,25 @@
+{
+    "id": "radxa-rk3528_bookworm_cli_r3.output_512",
+    "image_version": "r3",
+    "name": {
+        "zh_CN": "Debian 12 命令行版",
+        "en": "Debian 12 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_cli_r3.output_512.img.xz",
+    "format": "xz",
+    "download_size": 755263388,
+    "uncompressed_size": 4862845952,
+    "download_sha256": "3dff99c2a2e5ff5fa0d8349a4e6064b19acf84ae327fb5d3a8c5eb1d4b50d210",
+    "uncompressed_sha256": "63f72ed74497de4809372b5972dc5e545eddb4ffb0bfa090c9eaf89bd5efd673",
+    "time": "2025-12-30T15:59:42Z",
+    "recommended": true,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 1
+}

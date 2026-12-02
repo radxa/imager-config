@@ -1,0 +1,12 @@
+{
+    "id": "rcore-q8280",
+    "name": {
+        "zh_CN": "rCore-Q8280",
+        "en": "rCore-Q8280"
+    },
+    "desc": {
+        "zh_CN": "高性能多媒体 AI 核心模组",
+        "en": "High-Performance Multimedia AI SoM"
+    },
+    "sort": 5
+}

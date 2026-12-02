@@ -1,0 +1,25 @@
+{
+    "id": "radxa-rk3576_trixie_kde_t5.output_512",
+    "image_version": "t5",
+    "name": {
+        "zh_CN": "Debian 13 KDE",
+        "en": "Debian 13 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版\n测试版本，请仅在 Radxa 技术支持指导下使用。",
+        "en": "Radxa OS desktop edition\nTest build. Use only when instructed by Radxa support."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1378574072,
+    "uncompressed_size": 7723353088,
+    "download_sha256": "b441c74c385257923a6649acedbec2088e254f2ed2e5b710ea5ff9598daa8424",
+    "uncompressed_sha256": "507d00ab5f0c71e39767f4cad21ea41a23a18f1c361d8e2a8a4b9ce73ed78d07",
+    "time": "2026-11-23T07:31:54Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

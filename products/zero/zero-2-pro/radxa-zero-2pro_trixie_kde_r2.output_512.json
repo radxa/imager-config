@@ -1,0 +1,25 @@
+{
+    "id": "radxa-zero-2pro_trixie_kde_r2.output_512",
+    "image_version": "r2",
+    "name": {
+        "zh_CN": "Debian 13 KDE",
+        "en": "Debian 13 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/rsdk-r2/radxa-zero-2pro_trixie_kde_r2.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1341224088,
+    "uncompressed_size": 7546446848,
+    "download_sha256": "78c832b7ac54c0df0a7a201fbd0faf7a3cfd0110b45be6881610b1e2618470b9",
+    "uncompressed_sha256": "229888a95ccb7ef7e43e2b79059764552d66b98e261a13e51d78ad0a1e2290e1",
+    "time": "2026-02-26T17:31:10Z",
+    "recommended": true,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 5
+}

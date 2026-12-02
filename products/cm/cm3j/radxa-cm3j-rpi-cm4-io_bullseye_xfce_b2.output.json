@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3j-rpi-cm4-io_bullseye_xfce_b2.output",
+    "image_version": "b2",
+    "name": {
+        "zh_CN": "Debian 11 Xfce（Raspberry Pi CM4 IO Board）",
+        "en": "Debian 11 Xfce (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 Raspberry Pi CM4 IO Board",
+        "en": "Radxa OS desktop edition for Raspberry Pi CM4 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-b2/radxa-cm3j-rpi-cm4-io_bullseye_xfce_b2.output.img.xz",
+    "format": "xz",
+    "download_size": 1044118532,
+    "uncompressed_size": 5183968256,
+    "download_sha256": "5349723eb4cd13ec5f03b3a38f67e3db530ae71257700ba8217d58be8d8700a3",
+    "uncompressed_sha256": "cd6b9200dd6961bed7ee6403c43dc42a051839862be039e410f749b147baeaba",
+    "time": "2025-02-17T08:03:10Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 1
+}

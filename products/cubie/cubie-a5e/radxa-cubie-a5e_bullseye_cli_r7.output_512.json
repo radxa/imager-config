@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cubie-a5e_bullseye_cli_r7.output_512",
+    "image_version": "r7",
+    "name": {
+        "zh_CN": "Debian 11 命令行版",
+        "en": "Debian 11 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_cli_r7.output_512.img.xz",
+    "format": "xz",
+    "download_size": 500889824,
+    "uncompressed_size": 3791561728,
+    "download_sha256": "4d61b7c5f493eb38ff1eeb0ffbb67bfc45c983bae82b91ed2791357df400e179",
+    "uncompressed_sha256": "ecd5ab98c5917058a11289f9cdaaa92deff465f12f141dea9a981be8f4f378aa",
+    "time": "2026-04-30T16:23:53Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 4
+}

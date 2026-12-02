@@ -1,0 +1,13 @@
+{
+    "id": "rock-pi-s",
+    "name": {
+        "zh_CN": "ROCK Pi S",
+        "en": "ROCK Pi S"
+    },
+    "desc": {
+        "zh_CN": "体积小，功能全",
+        "en": "Small in size, full in features"
+    },
+    "pic_url": "https://imager.radxa.com/image/PI-S.svg",
+    "sort": 2
+}

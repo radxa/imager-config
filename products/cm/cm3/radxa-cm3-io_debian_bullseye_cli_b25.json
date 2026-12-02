@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_debian_bullseye_cli_b25",
+    "image_version": "b25",
+    "name": {
+        "zh_CN": "Debian 11 命令行版（CM3 IO Board）",
+        "en": "Debian 11 CLI (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版，适用于 CM3 IO Board",
+        "en": "Radxa OS command-line edition for CM3 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_cli_b25.img.xz",
+    "format": "xz",
+    "download_size": 373581904,
+    "uncompressed_size": 2387387392,
+    "download_sha256": "80b12a739aeb8c0a07411927a40e93063ec25f7ab7fda79bbd6a0c6a64d39ac0",
+    "uncompressed_sha256": "9f34a1fa0cdd09cb067298a5d8c9a2b73e467cc83f5f5cc2c52617381523833e",
+    "time": "2023-10-12T09:37:23Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 12
+}

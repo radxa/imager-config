@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 Xfce（Raspberry Pi CM4 IO Board）",
+        "en": "Ubuntu 22.04 Xfce (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 Raspberry Pi CM4 IO Board",
+        "en": "Radxa OS desktop edition for Raspberry Pi CM4 IO Board"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15.img.xz",
+    "format": "xz",
+    "download_size": 1159040324,
+    "uncompressed_size": 4795659264,
+    "download_sha256": "eed1005462d95ee649e3312476bc7ddec79b61b71a4cab502963920c0331a6c6",
+    "uncompressed_sha256": "8eeb50feccd180f8a87540978c4a79b8e8a0c48232c742744a9102ca4d66e371",
+    "time": "2023-10-13T11:44:02Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 13
+}

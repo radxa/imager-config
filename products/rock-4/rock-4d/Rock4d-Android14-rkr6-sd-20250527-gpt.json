@@ -1,0 +1,25 @@
+{
+    "id": "Rock4d-Android14-rkr6-sd-20250527-gpt",
+    "image_version": "20250527",
+    "name": {
+        "zh_CN": "Android 14（SD 卡）",
+        "en": "Android 14 (SD card)"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock4d-20250528/Rock4d-Android14-rkr6-sd-20250527-gpt.zip",
+    "format": "zip",
+    "download_size": 1025017147,
+    "uncompressed_size": 4337452544,
+    "download_sha256": "6d201dedda9851a99d2bcf48b8995976a39fa09aee9b9b93d1f6a2fd757c2000",
+    "uncompressed_sha256": "e666e46d07e915159b25394d5162542220831e8a18f588d49829d8a6486d593c",
+    "time": "2025-05-28T05:56:53Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

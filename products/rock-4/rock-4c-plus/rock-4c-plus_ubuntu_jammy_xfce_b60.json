@@ -1,0 +1,25 @@
+{
+    "id": "rock-4c-plus_ubuntu_jammy_xfce_b60",
+    "image_version": "b60",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 Xfce",
+        "en": "Ubuntu 22.04 Xfce"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_xfce_b60.img.xz",
+    "format": "xz",
+    "download_size": 885915024,
+    "uncompressed_size": 4558652416,
+    "download_sha256": "3939a4620e1ba81a695012090112f6615f0da09097e57f8f1d331d0e32739ba7",
+    "uncompressed_sha256": "6a447af5c7074a61fa3373695f0032a146d7fbfbc9428f3945e28a4020324e73",
+    "time": "2023-09-26T10:44:03Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 7
+}

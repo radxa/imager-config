@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-rpi-cm4-io_ubuntu_jammy_cli_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版（Raspberry Pi CM4 IO Board）",
+        "en": "Ubuntu 22.04 CLI (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版，适用于 Raspberry Pi CM4 IO Board",
+        "en": "Radxa OS command-line edition for Raspberry Pi CM4 IO Board"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_cli_b15.img.xz",
+    "format": "xz",
+    "download_size": 673981060,
+    "uncompressed_size": 3966014464,
+    "download_sha256": "e0015028abbc793b00738a67c53cc867070c41e866028c607fa5115f30680015",
+    "uncompressed_sha256": "0782ab45e9d7234259497f3a19db281bd0705855f56219c0bdcc7a7e7b1ef3b8",
+    "time": "2023-10-13T11:44:02Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 15
+}

@@ -1,0 +1,13 @@
+{
+    "id": "nx5",
+    "name": {
+        "zh_CN": "NX5",
+        "en": "NX5"
+    },
+    "desc": {
+        "zh_CN": "高性能 SODIMM 计算模块",
+        "en": "High Performance SODIMM Computeing Module"
+    },
+    "pic_url": "https://imager.radxa.com/image/NX5.svg",
+    "sort": 1
+}

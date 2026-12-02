@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm5-io_bookworm_cli_b3.output",
+    "image_version": "b3",
+    "name": {
+        "zh_CN": "Debian 12 命令行版（CM5 IO Board）",
+        "en": "Debian 12 CLI (CM5 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版，适用于 CM5 IO Board",
+        "en": "Radxa OS command-line edition for CM5 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
+    "format": "xz",
+    "download_size": 750630092,
+    "uncompressed_size": 4825928704,
+    "download_sha256": "3d5aff85876528651a1bbd37067b26fa467321ee36ffb68445253dac1c7765df",
+    "uncompressed_sha256": "f5162b5754725d70a5855d5ab79e7b5c2ddf527d522a86b2a784653cc5450fc7",
+    "time": "2024-08-30T07:05:13Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 7
+}

@@ -1,0 +1,26 @@
+{
+    "id": "rock-s0_debian_bookworm_cli_b5",
+    "image_version": "b5",
+    "name": {
+        "zh_CN": "Debian 12 命令行版",
+        "en": "Debian 12 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版\n隐藏原因：已有更新版本 r1（2026年10月27日发布），请优先使用新版本。",
+        "en": "Radxa OS command-line edition\nReason hidden: A newer version, r1 (released Oct 27, 2026), is available. Use the newer version when possible."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_cli_b5.img.xz",
+    "format": "xz",
+    "download_size": 282181544,
+    "uncompressed_size": 2527974400,
+    "download_sha256": "08f405f34c90d24c93b400291877d448237d5a670aba3bf59c8672521a899da7",
+    "uncompressed_sha256": "7de37e303a9c3b6ce5e780155a537d165f6a38d9745352a1c9c4ef25350da752",
+    "time": "2024-01-10T08:55:29Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "is_hide": true,
+    "sort": 1
+}

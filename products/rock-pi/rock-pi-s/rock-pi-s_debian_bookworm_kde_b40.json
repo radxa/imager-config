@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-s_debian_bookworm_kde_b40",
+    "image_version": "b40",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_kde_b40.img.xz",
+    "format": "xz",
+    "download_size": 1411990664,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "0eeae7e7249e90d7a70dd726e59553e30dcf8bfcc5e267047221deb4d62fb1be",
+    "uncompressed_sha256": "3db22ab7efc5ba32d465443e1fefafc792a4daf543c931a6ccf75ec8d39174dc",
+    "time": "2024-01-24T07:27:06Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 3
+}

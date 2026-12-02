@@ -1,0 +1,12 @@
+{
+    "id": "rcore-q9075",
+    "name": {
+        "zh_CN": "rCore-Q9075",
+        "en": "rCore-Q9075"
+    },
+    "desc": {
+        "zh_CN": "高算力高能效模组",
+        "en": "High-Computing Power, High-Energy Efficiency Module"
+    },
+    "sort": 2
+}

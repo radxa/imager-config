@@ -1,0 +1,25 @@
+{
+    "id": "radxa-zero3_bookworm_kde_b1.output_512",
+    "image_version": "b1",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1454086428,
+    "uncompressed_size": 8074662912,
+    "download_sha256": "47b70ec81377f618505951fc9b4c40784e983c7fdff9706fdf79c13b6cd20730",
+    "uncompressed_sha256": "f530b3081332811d63e8250cad744aa032ea7cfcd127897f43d7ae2e6eabb892",
+    "time": "2025-07-15T02:53:52Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

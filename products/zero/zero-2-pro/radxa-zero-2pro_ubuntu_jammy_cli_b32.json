@@ -1,0 +1,25 @@
+{
+    "id": "radxa-zero-2pro_ubuntu_jammy_cli_b32",
+    "image_version": "b32",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版",
+        "en": "Ubuntu 22.04 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_ubuntu_jammy_cli_b32.img.xz",
+    "format": "xz",
+    "download_size": 699012812,
+    "uncompressed_size": 3611513856,
+    "download_sha256": "7fe5ef356cdf6dfd381567759066300ae5e8e4b8fcc1da0e7cde4443d4619cd9",
+    "uncompressed_sha256": "a599716b3648119ff6595875493e05e012cd8a6e03891e0a82132e5913dce3dd",
+    "time": "2023-10-23T11:23:26Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

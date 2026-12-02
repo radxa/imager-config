@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-rpi-cm4-io_debian_bullseye_cli_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Debian 11 命令行版（Raspberry Pi CM4 IO Board）",
+        "en": "Debian 11 CLI (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版，适用于 Raspberry Pi CM4 IO Board",
+        "en": "Radxa OS command-line edition for Raspberry Pi CM4 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_cli_b15.img.xz",
+    "format": "xz",
+    "download_size": 315773040,
+    "uncompressed_size": 2387416064,
+    "download_sha256": "a9c64b082c443b3a4d518c9739d5cbda768a0cd9dd03dc2ee85bcd96106386f4",
+    "uncompressed_sha256": "4270f13a547cbca4b54d539b4139fc42937717f2e0b604c933979b705280c5dc",
+    "time": "2023-10-13T11:44:02Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 18
+}

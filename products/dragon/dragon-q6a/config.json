@@ -1,0 +1,13 @@
+{
+    "id": "dragon-q6a",
+    "name": {
+        "zh_CN": "Dragon Q6A",
+        "en": "Dragon Q6A"
+    },
+    "desc": {
+        "zh_CN": "高通 QCS6490 八核处理器，边缘 AI 的理想平台",
+        "en": "Qualcomm QCS6490 Octa-core Platform for Edge AI"
+    },
+    "pic_url": "https://imager.radxa.com/image/Q6A.svg",
+    "sort": 2
+}

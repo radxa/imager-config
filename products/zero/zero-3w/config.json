@@ -1,0 +1,13 @@
+{
+    "id": "zero-3w",
+    "name": {
+        "zh_CN": "ZERO 3W",
+        "en": "ZERO 3W"
+    },
+    "desc": {
+        "zh_CN": "重量轻、结构紧凑、体积小的迷你主板",
+        "en": "A Light, Compact and Tiny SBC"
+    },
+    "pic_url": "https://imager.radxa.com/image/ZERO-3W.svg",
+    "sort": 1
+}

@@ -1,0 +1,25 @@
+{
+    "id": "rock-4c-plus_ubuntu_jammy_cli_b55",
+    "image_version": "b55",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版",
+        "en": "Ubuntu 22.04 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_cli_b55.img.xz",
+    "format": "xz",
+    "download_size": 477235696,
+    "uncompressed_size": 3120579584,
+    "download_sha256": "8a68a19e5368a09582cde058dd1f6722eb13e03270256a116e80956f6156cae6",
+    "uncompressed_sha256": "73ca7ef5a2089d9b1922c8c70b6a050cac0829d220e341849d64c1807b08a8c7",
+    "time": "2023-03-12T15:21:49Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 3
+}

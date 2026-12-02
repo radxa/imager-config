@@ -1,0 +1,13 @@
+{
+    "id": "orion-o6",
+    "name": {
+        "zh_CN": "星睿 O6",
+        "en": "Orion O6"
+    },
+    "desc": {
+        "zh_CN": "世界上首款开源 Arm V9 主板",
+        "en": "World's First Open Source Arm V9 Motherboard"
+    },
+    "pic_url": "https://imager.radxa.com/image/O6.svg",
+    "sort": 2
+}

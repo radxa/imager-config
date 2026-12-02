@@ -1,0 +1,13 @@
+{
+    "id": "rock-5c",
+    "name": {
+        "zh_CN": "ROCK 5C",
+        "en": "ROCK 5C"
+    },
+    "desc": {
+        "zh_CN": "你的 8K 全能 SBC",
+        "en": "Your 8K Computer for Everything"
+    },
+    "pic_url": "https://imager.radxa.com/image/5C.svg",
+    "sort": 4
+}

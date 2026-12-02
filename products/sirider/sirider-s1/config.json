@@ -1,0 +1,12 @@
+{
+    "id": "sirider-s1",
+    "name": {
+        "zh_CN": "SiRider S1",
+        "en": "SiRider S1"
+    },
+    "desc": {
+        "zh_CN": "高可靠性工业级主板",
+        "en": "High-Reliability Single Board Computer"
+    },
+    "sort": 1
+}

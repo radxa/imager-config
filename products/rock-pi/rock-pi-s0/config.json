@@ -1,0 +1,13 @@
+{
+    "id": "rock-pi-s0",
+    "name": {
+        "zh_CN": "ROCK Pi S0",
+        "en": "ROCK Pi S0"
+    },
+    "desc": {
+        "zh_CN": "小巧且功能丰富的主板",
+        "en": "A Low Cost Tiny SBC"
+    },
+    "pic_url": "https://imager.radxa.com/image/ROCK-S0.svg",
+    "sort": 1
+}

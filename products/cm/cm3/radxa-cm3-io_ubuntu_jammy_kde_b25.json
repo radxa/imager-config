@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_ubuntu_jammy_kde_b25",
+    "image_version": "b25",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 KDE（CM3 IO Board）",
+        "en": "Ubuntu 22.04 KDE (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 CM3 IO Board",
+        "en": "Radxa OS desktop edition for CM3 IO Board"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_kde_b25.img.xz",
+    "format": "xz",
+    "download_size": 1347495080,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "5885e8eeaf574e379694a98d38614eae8fc6bca158bb9d3dc34f7e885b25e2e6",
+    "uncompressed_sha256": "8588f6933f9929494e6a615dd883bd5309dcbe947db1c3ec0e03e3e1960d7e00",
+    "time": "2023-10-12T09:37:23Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 8
+}

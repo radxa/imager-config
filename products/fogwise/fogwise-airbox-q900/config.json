@@ -1,0 +1,12 @@
+{
+    "id": "fogwise-airbox-q900",
+    "name": {
+        "zh_CN": "Fogwise® AIRbox Q900",
+        "en": "Fogwise® AIRbox Q900"
+    },
+    "desc": {
+        "zh_CN": "边缘 AI，开箱即用",
+        "en": "Edge AI, Ready from Day One"
+    },
+    "sort": 1
+}

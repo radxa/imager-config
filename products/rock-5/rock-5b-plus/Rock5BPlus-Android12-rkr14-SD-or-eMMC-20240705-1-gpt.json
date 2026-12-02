@@ -1,0 +1,25 @@
+{
+    "id": "Rock5BPlus-Android12-rkr14-SD-or-eMMC-20240705-1-gpt",
+    "image_version": "20240705",
+    "name": {
+        "zh_CN": "Android 12",
+        "en": "Android 12"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android12-radxa-20240708/Rock5BPlus-Android12-rkr14-SD-or-eMMC-20240705-1-gpt.zip",
+    "format": "zip",
+    "download_size": 868054720,
+    "uncompressed_size": 6622701056,
+    "download_sha256": "437510f6433604b033feba89810281661a23c6ae402993549e7d91f59013f621",
+    "uncompressed_sha256": "0f906386a18b04523fdd973ff837050f9e8de309201a64ea7b9f4db368e51f74",
+    "time": "2024-07-08T07:32:31Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

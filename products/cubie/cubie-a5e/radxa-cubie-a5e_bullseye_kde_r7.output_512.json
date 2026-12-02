@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cubie-a5e_bullseye_kde_r7.output_512",
+    "image_version": "r7",
+    "name": {
+        "zh_CN": "Debian 11 KDE",
+        "en": "Debian 11 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_kde_r7.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1113315016,
+    "uncompressed_size": 6644642816,
+    "download_sha256": "73be5c41b8e8e34e02fb4e4938beaff25f7a3cb66880b02f5d9334ac919abd49",
+    "uncompressed_sha256": "d71b1e929bd848f31346a055b7188c47c5c240b2ecd10f238a9c6b672c70d920",
+    "time": "2026-04-30T16:23:53Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 5
+}

@@ -1,0 +1,13 @@
+{
+    "id": "cubie-a5e",
+    "name": {
+        "zh_CN": "Cubie A5E",
+        "en": "Cubie A5E"
+    },
+    "desc": {
+        "zh_CN": "八核紧凑型 AIoT 迷你主板",
+        "en": "8 Core Tiny AIoT SBC"
+    },
+    "pic_url": "https://imager.radxa.com/image/A5E.svg",
+    "sort": 4
+}

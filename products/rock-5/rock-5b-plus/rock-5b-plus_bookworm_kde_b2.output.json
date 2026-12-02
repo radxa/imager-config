@@ -1,0 +1,26 @@
+{
+    "id": "rock-5b-plus_bookworm_kde_b2.output",
+    "image_version": "b2",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版\n隐藏原因：已有更新版本 r7（2026年07月24日发布），请优先使用新版本。",
+        "en": "Radxa OS desktop edition\nReason hidden: A newer version, r7 (released Jul 24, 2026), is available. Use the newer version when possible."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5b-plus/releases/download/rsdk-b2/rock-5b-plus_bookworm_kde_b2.output.img.xz",
+    "format": "xz",
+    "download_size": 1543506128,
+    "uncompressed_size": 7516189696,
+    "download_sha256": "3ef281c0556b04059f760e0382d97bbe12353cc4adc10c0f60e4cce3bdae439b",
+    "uncompressed_sha256": "36717ed729813ddb9652a705cbc5792c4d231909f6224c7b72035b6b5289c107",
+    "time": "2024-08-08T04:05:59Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "is_hide": true,
+    "sort": 1
+}

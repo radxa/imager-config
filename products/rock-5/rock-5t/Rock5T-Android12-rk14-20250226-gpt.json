@@ -1,0 +1,25 @@
+{
+    "id": "Rock5T-Android12-rk14-20250226-gpt",
+    "image_version": "20250226",
+    "name": {
+        "zh_CN": "Android 12",
+        "en": "Android 12"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5t-20250226/Rock5T-Android12-rk14-20250226-gpt.zip",
+    "format": "zip",
+    "download_size": 868102145,
+    "uncompressed_size": 6622701056,
+    "download_sha256": "c4a843ba2b60a57aadfac9debffaabb852b50ce716b55e0064bc412de8b44f76",
+    "uncompressed_sha256": "9c63b024f1d12375ef3ba3f039f4330f4b48941672f742d3d98c9dbfce25bcd4",
+    "time": "2025-02-26T07:38:09Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

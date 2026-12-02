@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-4b_debian_bullseye_kde_b32",
+    "image_version": "b32",
+    "name": {
+        "zh_CN": "Debian 11 KDE",
+        "en": "Debian 11 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/20230601-0206/rock-pi-4b_debian_bullseye_kde_b32.img.xz",
+    "format": "xz",
+    "download_size": 1224055588,
+    "uncompressed_size": 5810037760,
+    "download_sha256": "079049d60ecaab9590ad94b345e87e68971f3af171dc424888475ea1ff9196fa",
+    "uncompressed_sha256": "48233cd9da2aa46b10a7a19cf9594309844dc77507b6e590f55d7f70c2a2b501",
+    "time": "2023-06-01T02:06:52Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

@@ -1,0 +1,25 @@
+{
+    "id": "radxa-e52c_bookworm_cli_t3.output",
+    "image_version": "t3",
+    "name": {
+        "zh_CN": "Debian 12 命令行版",
+        "en": "Debian 12 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版\n测试版本，请仅在 Radxa 技术支持指导下使用。",
+        "en": "Radxa OS command-line edition\nTest build. Use only when instructed by Radxa support."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-e52c/releases/download/rsdk-t3/radxa-e52c_bookworm_cli_t3.output.img.xz",
+    "format": "xz",
+    "download_size": 739329156,
+    "uncompressed_size": 4815062016,
+    "download_sha256": "887839ace8911de7ad88f7e7b5932ce00002ca72667792725696a959ad9e3fb0",
+    "uncompressed_sha256": "bde4ba32a979afe483865922ba72ed52cd06b3f302cc839bc7127f2f95018db2",
+    "time": "2025-01-08T06:11:35Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

@@ -1,0 +1,25 @@
+{
+    "id": "rock-4c-plus_ubuntu_jammy_kde_b55",
+    "image_version": "b55",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 KDE",
+        "en": "Ubuntu 22.04 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_kde_b55.img.xz",
+    "format": "xz",
+    "download_size": 930693728,
+    "uncompressed_size": 5029676032,
+    "download_sha256": "3eadb7fa36571b268628fe7f96fe3a8a021affb141644ee431a378bfe168d28f",
+    "uncompressed_sha256": "a113295d5d07de1344cfbe2d2873a02c1349bfb514caa1d5ccd9a8b84a267c0c",
+    "time": "2023-03-12T15:21:49Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

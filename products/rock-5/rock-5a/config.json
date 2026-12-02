@@ -1,0 +1,13 @@
+{
+    "id": "rock-5a",
+    "name": {
+        "zh_CN": "ROCK 5A",
+        "en": "ROCK 5A"
+    },
+    "desc": {
+        "zh_CN": "掌上珍藏，8K画质尽收眼底！",
+        "en": "8K Quality in the Palm of Your Hand!"
+    },
+    "pic_url": "https://imager.radxa.com/image/5A.svg",
+    "sort": 7
+}

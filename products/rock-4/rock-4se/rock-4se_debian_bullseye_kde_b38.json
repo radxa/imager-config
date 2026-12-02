@@ -1,0 +1,25 @@
+{
+    "id": "rock-4se_debian_bullseye_kde_b38",
+    "image_version": "b38",
+    "name": {
+        "zh_CN": "Debian 11 KDE",
+        "en": "Debian 11 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_kde_b38.img.xz",
+    "format": "xz",
+    "download_size": 1417432780,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "fa20d360e104ef8901215737989ffdd2c11d21ea4561f2815f0001da38ce3509",
+    "uncompressed_sha256": "540b06a03dfa120f1b4e15d51b249c6a4093424b758b9b767c52b8f2dee93248",
+    "time": "2023-09-13T15:32:55Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 13
+}

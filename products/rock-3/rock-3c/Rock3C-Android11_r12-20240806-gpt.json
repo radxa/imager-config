@@ -1,0 +1,25 @@
+{
+    "id": "Rock3C-Android11_r12-20240806-gpt",
+    "image_version": "20240806",
+    "name": {
+        "zh_CN": "Android 11",
+        "en": "Android 11"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android11-radxa-20240806/Rock3C-Android11_r12-20240806-gpt.zip",
+    "format": "zip",
+    "download_size": 802363951,
+    "uncompressed_size": 4376325632,
+    "download_sha256": "ef209a77b2de168a483596cd19bfa834aa7da274439f51a7942789187ba1294d",
+    "uncompressed_sha256": "1b6080a587313b0c6772234941877446858aadc1aa0e3e91aa41f3a2144c9e2a",
+    "time": "2024-08-06T12:10:39Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 28
+}

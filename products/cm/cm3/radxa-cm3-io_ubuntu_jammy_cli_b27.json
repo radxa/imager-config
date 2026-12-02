@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_ubuntu_jammy_cli_b27",
+    "image_version": "b27",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版（CM3 IO Board）",
+        "en": "Ubuntu 22.04 CLI (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版，适用于 CM3 IO Board",
+        "en": "Radxa OS command-line edition for CM3 IO Board"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_cli_b27.img.xz",
+    "format": "xz",
+    "download_size": 695524532,
+    "uncompressed_size": 3984323584,
+    "download_sha256": "d8f63ae05825f6aa2222d9399c08eac7d61966e2a6f958710963134712c30d9b",
+    "uncompressed_sha256": "c5df6affa2996351dee4dc84ea77cfc2cd7fc3252261b50bb18258ebcb71fb33",
+    "time": "2024-01-10T08:55:42Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 21
+}

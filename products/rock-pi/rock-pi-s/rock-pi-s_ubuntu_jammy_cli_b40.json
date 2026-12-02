@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-s_ubuntu_jammy_cli_b40",
+    "image_version": "b40",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 命令行版",
+        "en": "Ubuntu 22.04 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_ubuntu_jammy_cli_b40.img.xz",
+    "format": "xz",
+    "download_size": 697644884,
+    "uncompressed_size": 4012401664,
+    "download_sha256": "033ae319596dacfb6e33f874490b2a7fc01048c855aa2683f507c7bdfccfc8ae",
+    "uncompressed_sha256": "026fd59ba46eeb049c06498381480756f05ee9fcc40b4b14c9ab74209dd7ca57",
+    "time": "2024-01-24T07:27:06Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

@@ -1,0 +1,13 @@
+{
+    "id": "rock-5-itx-plus",
+    "name": {
+        "zh_CN": "ROCK 5 ITX+",
+        "en": "ROCK 5 ITX+"
+    },
+    "desc": {
+        "zh_CN": "ROCK 5 ITX 的升级版",
+        "en": "New Upgrade Version of ROCK 5 ITX"
+    },
+    "pic_url": "https://imager.radxa.com/image/5-ITX+.svg",
+    "sort": 1
+}

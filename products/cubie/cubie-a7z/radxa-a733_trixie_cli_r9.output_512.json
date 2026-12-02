@@ -1,0 +1,25 @@
+{
+    "id": "radxa-a733_trixie_cli_r9.output_512",
+    "image_version": "r9",
+    "name": {
+        "zh_CN": "Debian 13 命令行版",
+        "en": "Debian 13 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
+    "format": "xz",
+    "download_size": 629036368,
+    "uncompressed_size": 4246406144,
+    "download_sha256": "2d310a3d5dc5dbe477f3e8fe071f4de23b5ac1e43587c0133b77810fba0fa329",
+    "uncompressed_sha256": "27b7cd368df0ae5cfb1ea37e86528e9ebc314e5329bc53999e22f814fc0d2cc5",
+    "time": "2026-11-30T08:07:20Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

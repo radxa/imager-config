@@ -1,0 +1,25 @@
+{
+    "id": "radxa-dragon-midstream_resolute_gnome_r8.output_512",
+    "image_version": "r8",
+    "name": {
+        "zh_CN": "Ubuntu 26.04 GNOME",
+        "en": "Ubuntu 26.04 GNOME"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz",
+    "format": "xz",
+    "download_size": 2098962996,
+    "uncompressed_size": 5368709120,
+    "download_sha256": "a6828dc89df410bd9c469d7cdcc0ad94814e3a33a790d34114c579e14968151a",
+    "uncompressed_sha256": "516ce06dcb1696295f1a8d72302c19981e71b4afe3ef208c339e8f1f79845c52",
+    "time": "2026-11-26T06:59:45Z",
+    "recommended": true,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 4
+}

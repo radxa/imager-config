@@ -1,0 +1,12 @@
+{
+    "id": "cm4",
+    "name": {
+        "zh_CN": "CM4",
+        "en": "CM4"
+    },
+    "desc": {
+        "zh_CN": "边缘 AI 计算模块，即插即用",
+        "en": "Edge AI Compute Module, Ready to Deploy"
+    },
+    "sort": 3
+}

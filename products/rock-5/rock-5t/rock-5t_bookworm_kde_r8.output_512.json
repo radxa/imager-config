@@ -1,0 +1,25 @@
+{
+    "id": "rock-5t_bookworm_kde_r8.output_512",
+    "image_version": "r8",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5t/releases/download/rsdk-r8/rock-5t_bookworm_kde_r8.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1423854820,
+    "uncompressed_size": 7711265792,
+    "download_sha256": "66dc168acbd765a5855e36454eab81ffd46e6e22cad91ee0ccd5d3765d92e30d",
+    "uncompressed_sha256": "173bbf63c0a41fd730f904ed278f36514bef7e2869106b5a8b8c9ed5f2c8407b",
+    "time": "2026-11-11T07:39:07Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

@@ -1,0 +1,12 @@
+{
+    "id": "cm5-lite",
+    "name": {
+        "zh_CN": "CM5 Lite",
+        "en": "CM5 Lite"
+    },
+    "desc": {
+        "zh_CN": "搭载瑞芯微 RK3582 的嵌入式计算模块",
+        "en": "Embedded compute module with the Rockchip RK3582"
+    },
+    "sort": 1
+}

@@ -1,0 +1,12 @@
+{
+    "id": "rcore-rk3308",
+    "name": {
+        "zh_CN": "rCore-RK3308",
+        "en": "rCore-RK3308"
+    },
+    "desc": {
+        "zh_CN": "面向物联网和音频应用的低成本系统模块（SoM）",
+        "en": "A low-cost SoM for IoT and Audio applications"
+    },
+    "sort": 1
+}

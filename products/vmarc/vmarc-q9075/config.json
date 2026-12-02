@@ -1,0 +1,12 @@
+{
+    "id": "vmarc-q9075",
+    "name": {
+        "zh_CN": "VMARC-Q9075",
+        "en": "VMARC-Q9075"
+    },
+    "desc": {
+        "zh_CN": "SMARC 形态，200 TOPS AI 核心模组",
+        "en": "SMARC Form Factor, 200 TOPS AI SoM"
+    },
+    "sort": 1
+}

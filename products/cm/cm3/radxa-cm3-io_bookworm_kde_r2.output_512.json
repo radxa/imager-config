@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_bookworm_kde_r2.output_512",
+    "image_version": "r2",
+    "name": {
+        "zh_CN": "Debian 12 KDE（CM3 IO Board）",
+        "en": "Debian 12 KDE (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 CM3 IO Board",
+        "en": "Radxa OS desktop edition for CM3 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/rsdk-r2/radxa-cm3-io_bookworm_kde_r2.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1389234536,
+    "uncompressed_size": 7671968768,
+    "download_sha256": "3d2e884724ec4afe41cc058086b2109fb312acabfc140b8b22656d066365983f",
+    "uncompressed_sha256": "850714e351ebcf60a046fb37ec2e96f44d79e3e355ba656f584637a1da966ba0",
+    "time": "2026-06-03T07:25:03Z",
+    "recommended": true,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 26
+}

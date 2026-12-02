@@ -1,0 +1,13 @@
+{
+    "id": "rock-5b",
+    "name": {
+        "zh_CN": "ROCK 5B",
+        "en": "ROCK 5B"
+    },
+    "desc": {
+        "zh_CN": "8K 输出与四屏同显的单板计算机",
+        "en": "8K Single Board Computer with Quad Display"
+    },
+    "pic_url": "https://imager.radxa.com/image/5B.svg",
+    "sort": 6
+}

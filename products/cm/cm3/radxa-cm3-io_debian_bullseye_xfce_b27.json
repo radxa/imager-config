@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_debian_bullseye_xfce_b27",
+    "image_version": "b27",
+    "name": {
+        "zh_CN": "Debian 11 Xfce（CM3 IO Board）",
+        "en": "Debian 11 Xfce (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 CM3 IO Board",
+        "en": "Radxa OS desktop edition for CM3 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_xfce_b27.img.xz",
+    "format": "xz",
+    "download_size": 1230692756,
+    "uncompressed_size": 4961510400,
+    "download_sha256": "41e21f79964e72e58aad5801376de3d407a23a403d260a2837b4f4296ed3a165",
+    "uncompressed_sha256": "241fb89ab30a68949854c56782d2417b67252f842d44c26b2a037b74f3f7dab8",
+    "time": "2024-01-10T08:55:42Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 22
+}

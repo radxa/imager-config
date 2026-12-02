@@ -1,0 +1,25 @@
+{
+    "id": "radxa-zero-2pro_debian_bookworm_cli_b32",
+    "image_version": "b32",
+    "name": {
+        "zh_CN": "Debian 12 命令行版",
+        "en": "Debian 12 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_cli_b32.img.xz",
+    "format": "xz",
+    "download_size": 311820256,
+    "uncompressed_size": 2389689344,
+    "download_sha256": "d52ae0c9a84192b0bb0dd674eb800fee44716a90cd1bbd16f3418dea39a875f5",
+    "uncompressed_sha256": "56e47c5ae293b61ad68c29293ad224e7695d3ee5ec435623d2cd63e69f13a8e4",
+    "time": "2023-10-23T11:23:26Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 4
+}

@@ -1,0 +1,25 @@
+{
+    "id": "radxa-nx5-io_debian_bullseye_kde_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Debian 11 KDE（NX5 IO Board）",
+        "en": "Debian 11 KDE (NX5 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 NX5 IO Board",
+        "en": "Radxa OS desktop edition for NX5 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_kde_b15.img.xz",
+    "format": "xz",
+    "download_size": 1460473904,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "bb5748801de080a4cff46c5d31e48098ffedfe66a1f95419efd965909f30a723",
+    "uncompressed_sha256": "e0ca8c3616fd64342d5b08f07f7cc1cb7810c4c9a50c6fd698ce3848c5e33d00",
+    "time": "2023-12-12T09:14:33Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 3
+}

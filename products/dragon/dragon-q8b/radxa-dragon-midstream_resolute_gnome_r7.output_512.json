@@ -1,0 +1,25 @@
+{
+    "id": "radxa-dragon-midstream_resolute_gnome_r7.output_512",
+    "image_version": "r7",
+    "name": {
+        "zh_CN": "Ubuntu 26.04 GNOME",
+        "en": "Ubuntu 26.04 GNOME"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1821963876,
+    "uncompressed_size": 6440563712,
+    "download_sha256": "48c6522077cdebfcd29a0158558cf3502c529c1bfda3fd866ee86c592644aad3",
+    "uncompressed_sha256": "2bb1162c484ebde9dcd426eab41d9037695463ca2c642c65eefa0b26cee21fc7",
+    "time": "2026-09-24T03:54:34Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

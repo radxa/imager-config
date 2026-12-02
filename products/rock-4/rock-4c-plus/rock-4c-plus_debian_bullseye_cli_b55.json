@@ -1,0 +1,25 @@
+{
+    "id": "rock-4c-plus_debian_bullseye_cli_b55",
+    "image_version": "b55",
+    "name": {
+        "zh_CN": "Debian 11 命令行版",
+        "en": "Debian 11 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_cli_b55.img.xz",
+    "format": "xz",
+    "download_size": 364456968,
+    "uncompressed_size": 2021204992,
+    "download_sha256": "6687a679836460ae9357c8f203a92627823ce3fe5d1ce25716d6421b2b47c8e1",
+    "uncompressed_sha256": "dace51e4232c073410cee38c6f9eab28340c1ab6a4f9e77ad1bfa09e9f3278d9",
+    "time": "2023-03-12T15:21:49Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 6
+}

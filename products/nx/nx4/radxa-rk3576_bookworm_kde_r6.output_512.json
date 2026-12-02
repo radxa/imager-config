@@ -1,0 +1,25 @@
+{
+    "id": "radxa-rk3576_bookworm_kde_r6.output_512",
+    "image_version": "r6",
+    "name": {
+        "zh_CN": "Debian 12 KDE",
+        "en": "Debian 12 KDE"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1464324264,
+    "uncompressed_size": 8123999232,
+    "download_sha256": "3ce028cd20683d6b89900ce962cfb79736423c9b88616a67fece974f48918fc0",
+    "uncompressed_sha256": "febc8b5016ecccbea090970fabec5d52d9eb79537472fed58a7044b00f5f7e0b",
+    "time": "2026-01-13T08:11:03Z",
+    "recommended": true,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

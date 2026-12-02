@@ -1,0 +1,13 @@
+{
+    "id": "dragon-q8b",
+    "name": {
+        "zh_CN": "Dragon Q8B",
+        "en": "Dragon Q8B"
+    },
+    "desc": {
+        "zh_CN": "边缘智能的性能底座",
+        "en": "The Performance Foundation for Edge Intelligence"
+    },
+    "pic_url": "https://imager.radxa.com/image/Q8B.svg",
+    "sort": 1
+}

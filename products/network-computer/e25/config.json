@@ -1,0 +1,13 @@
+{
+    "id": "e25",
+    "name": {
+        "zh_CN": "E25",
+        "en": "E25"
+    },
+    "desc": {
+        "zh_CN": "多功能便携式网络计算机",
+        "en": "Versatile Portable Network Computer"
+    },
+    "pic_url": "https://imager.radxa.com/image/E25.svg",
+    "sort": 3
+}

@@ -1,0 +1,25 @@
+{
+    "id": "rock-5c_bookworm_cli_r3.output_512",
+    "image_version": "r3",
+    "name": {
+        "zh_CN": "Debian 12 命令行版",
+        "en": "Debian 12 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_cli_r3.output_512.img.xz",
+    "format": "xz",
+    "download_size": 741466484,
+    "uncompressed_size": 4641739776,
+    "download_sha256": "73b5b1d50070e2f96d438f4422eff0cbfb5519ae6fdcdb3368b241adfde0d35b",
+    "uncompressed_sha256": "115c17591d1ceb4d77f15cb41601782d6d9a89193c4e5f01f1b9bb0294d2e060",
+    "time": "2026-07-24T16:59:10Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 2
+}

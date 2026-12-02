@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-rpi-cm4-io_debian_bullseye_kde_b15",
+    "image_version": "b15",
+    "name": {
+        "zh_CN": "Debian 11 KDE（Raspberry Pi CM4 IO Board）",
+        "en": "Debian 11 KDE (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 Raspberry Pi CM4 IO Board",
+        "en": "Radxa OS desktop edition for Raspberry Pi CM4 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_kde_b15.img.xz",
+    "format": "xz",
+    "download_size": 1471497236,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "53e9c761b87cbe0fa2286ca41550e2a0fbe00fffb7ba71727a8c5f2696e6c8ab",
+    "uncompressed_sha256": "c432741ff288de20f935b5103e43b5971115c0159574837e9ca2b81b4ffe2ddc",
+    "time": "2023-10-13T11:44:02Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 17
+}

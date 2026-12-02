@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_ubuntu_jammy_xfce_b27",
+    "image_version": "b27",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 Xfce（CM3 IO Board）",
+        "en": "Ubuntu 22.04 Xfce (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 CM3 IO Board",
+        "en": "Radxa OS desktop edition for CM3 IO Board"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_xfce_b27.img.xz",
+    "format": "xz",
+    "download_size": 1122727816,
+    "uncompressed_size": 4808856576,
+    "download_sha256": "112ffcc65afb77e781cd0967e67c362838964c1f2b33d910aefd2d585632b92b",
+    "uncompressed_sha256": "0c01d4906f210a826dd11343f532405a8be0da04df3b2a5d85839ffd425b6472",
+    "time": "2024-01-10T08:55:42Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 19
+}

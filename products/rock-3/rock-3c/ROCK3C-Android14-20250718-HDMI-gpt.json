@@ -1,0 +1,25 @@
+{
+    "id": "ROCK3C-Android14-20250718-HDMI-gpt",
+    "image_version": "20250718",
+    "name": {
+        "zh_CN": "Android 14（HDMI）",
+        "en": "Android 14 (HDMI)"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android14-rkr6-ROCK3c/ROCK3C-Android14-20250718-HDMI-gpt.zip",
+    "format": "zip",
+    "download_size": 887085896,
+    "uncompressed_size": 4337452544,
+    "download_sha256": "1cdc2605e1037d4e3d8cd167252b0ab696cdd01e3a9ed032bdbd3a259ef6f445",
+    "uncompressed_sha256": "cbe84134965e935d8b4c93771b3308c595d358743fb476c3aee31b523e337228",
+    "time": "2025-07-18T05:41:42Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 29
+}

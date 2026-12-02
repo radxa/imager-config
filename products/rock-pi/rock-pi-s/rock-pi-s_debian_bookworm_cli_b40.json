@@ -1,0 +1,25 @@
+{
+    "id": "rock-pi-s_debian_bookworm_cli_b40",
+    "image_version": "b40",
+    "name": {
+        "zh_CN": "Debian 12 命令行版",
+        "en": "Debian 12 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_cli_b40.img.xz",
+    "format": "xz",
+    "download_size": 327228228,
+    "uncompressed_size": 2682663936,
+    "download_sha256": "d724f8726fe01152b5d2a7a9334634372bfae79253bc0fa8c7a3217821ba5066",
+    "uncompressed_sha256": "03a82b40b5492793aba46a9bbfce29edde098aeb936e134bc7090c3d89e5b409",
+    "time": "2024-01-24T07:27:06Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 4
+}

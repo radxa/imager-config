@@ -1,0 +1,25 @@
+{
+    "id": "radxa-e25_debian_bullseye_xfce_b21",
+    "image_version": "b21",
+    "name": {
+        "zh_CN": "Debian 11 Xfce",
+        "en": "Debian 11 Xfce"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_xfce_b21.img.xz",
+    "format": "xz",
+    "download_size": 1042777860,
+    "uncompressed_size": 4916790272,
+    "download_sha256": "aae71532da86b00fc85de03ffef242f8a5a0bd79a842e7749ed0b18ea0e2c9a1",
+    "uncompressed_sha256": "190e7836cfbffded7a58cf4208ca12aaf9801f1940964c94c503801d21bb0b0d",
+    "time": "2024-02-22T08:14:23Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 4
+}

@@ -1,0 +1,25 @@
+{
+    "id": "rockpie_debian_buster_server_arm64_20210824_0255-gpt",
+    "image_version": "20210824",
+    "name": {
+        "zh_CN": "Debian 10 命令行版",
+        "en": "Debian 10 CLI"
+    },
+    "desc": {
+        "zh_CN": "官方 Debian 服务器版",
+        "en": "Official Debian server image"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",
+    "format": "gz",
+    "download_size": 407391888,
+    "uncompressed_size": 2000000000,
+    "download_sha256": "7f5e112cbe1b3196fede2565f01f9c602a3163dcec839c3662fd3ae5870ac382",
+    "uncompressed_sha256": "6c0f5c037aec6e1898159803d120651b6fc90761ac2ebdee0ffc2ad2c89a9efd",
+    "time": "2021-08-24T03:44:53Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 1
+}

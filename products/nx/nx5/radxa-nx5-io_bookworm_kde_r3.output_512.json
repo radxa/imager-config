@@ -1,0 +1,25 @@
+{
+    "id": "radxa-nx5-io_bookworm_kde_r3.output_512",
+    "image_version": "r3",
+    "name": {
+        "zh_CN": "Debian 12 KDE（NX5 IO Board）",
+        "en": "Debian 12 KDE (NX5 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 NX5 IO Board",
+        "en": "Radxa OS desktop edition for NX5 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-r3/radxa-nx5-io_bookworm_kde_r3.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1431037736,
+    "uncompressed_size": 7749706752,
+    "download_sha256": "d843db521799cc6847881bc707934782b6d393050a2c3e5e7aae96ca182f8809",
+    "uncompressed_sha256": "fae845489f6a0a91bb0439aee3c9a9ddfb0e4142ed45b2e44390f60e4f29c74f",
+    "time": "2026-11-11T07:39:40Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 5
+}

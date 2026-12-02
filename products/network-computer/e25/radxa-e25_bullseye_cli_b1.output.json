@@ -1,0 +1,25 @@
+{
+    "id": "radxa-e25_bullseye_cli_b1.output",
+    "image_version": "b1",
+    "name": {
+        "zh_CN": "Debian 11 命令行版",
+        "en": "Debian 11 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/rsdk-b1/radxa-e25_bullseye_cli_b1.output.img.xz",
+    "format": "xz",
+    "download_size": 679037556,
+    "uncompressed_size": 4235408384,
+    "download_sha256": "1b4478a5f20c3393071e4a6c6febbbc2cffd4e47949cb475aabe0699d6006ae9",
+    "uncompressed_sha256": "95554d9f4691f60dae5dabb64ae3cac01799fa24c3e59d05dc408967c71cf6f7",
+    "time": "2024-08-26T09:44:17Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 6
+}

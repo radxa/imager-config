@@ -1,0 +1,13 @@
+{
+    "id": "rock-2a",
+    "name": {
+        "zh_CN": "ROCK 2A",
+        "en": "ROCK 2A"
+    },
+    "desc": {
+        "zh_CN": "你的 4K 单板计算机",
+        "en": "Your 4K Single Board Computer"
+    },
+    "pic_url": "https://imager.radxa.com/image/2A.svg",
+    "sort": 2
+}

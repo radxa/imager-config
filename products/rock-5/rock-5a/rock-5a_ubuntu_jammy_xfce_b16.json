@@ -1,0 +1,25 @@
+{
+    "id": "rock-5a_ubuntu_jammy_xfce_b16",
+    "image_version": "b16",
+    "name": {
+        "zh_CN": "Ubuntu 22.04 Xfce",
+        "en": "Ubuntu 22.04 Xfce"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_xfce_b16.img.xz",
+    "format": "xz",
+    "download_size": 891888216,
+    "uncompressed_size": 4291572736,
+    "download_sha256": "8d1bbddc9010692e5c390d47bfe6c450af9b5a4ba1f705515b78f3c0fd152832",
+    "uncompressed_sha256": "dfa65dd5e35a661c6ed35893809406347f57a736a035aed471f1cbeba957d39b",
+    "time": "2023-04-27T09:33:54Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 3
+}

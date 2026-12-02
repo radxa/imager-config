@@ -1,0 +1,25 @@
+{
+    "id": "rock-3c_debian_bullseye_cli_b42",
+    "image_version": "b42",
+    "name": {
+        "zh_CN": "Debian 11 命令行版",
+        "en": "Debian 11 CLI"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS command-line edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_cli_b42.img.xz",
+    "format": "xz",
+    "download_size": 324137308,
+    "uncompressed_size": 2549658624,
+    "download_sha256": "dcda9d41a23ce31b93f7e4ea2cc2aae50318c916797c5565ce4a1a0af1fbfaee",
+    "uncompressed_sha256": "d42365776984cdfc81d0192c32dee233070be136064149bbf729b863151353d2",
+    "time": "2024-01-10T08:55:19Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 24
+}

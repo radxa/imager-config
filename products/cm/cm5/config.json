@@ -1,0 +1,13 @@
+{
+    "id": "cm5",
+    "name": {
+        "zh_CN": "CM5",
+        "en": "CM5"
+    },
+    "desc": {
+        "zh_CN": "高性能嵌入式计算模块",
+        "en": "A High Performance Embedded SoM"
+    },
+    "pic_url": "https://imager.radxa.com/image/CM5.svg",
+    "sort": 2
+}

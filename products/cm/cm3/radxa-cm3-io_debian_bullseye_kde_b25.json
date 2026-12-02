@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm3-io_debian_bullseye_kde_b25",
+    "image_version": "b25",
+    "name": {
+        "zh_CN": "Debian 11 KDE（CM3 IO Board）",
+        "en": "Debian 11 KDE (CM3 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版，适用于 CM3 IO Board",
+        "en": "Radxa OS desktop edition for CM3 IO Board"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_kde_b25.img.xz",
+    "format": "xz",
+    "download_size": 1358655968,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "14e9bff25095784461e57f41851b4c78f32a509372eab94ca9ac189a20e94e21",
+    "uncompressed_sha256": "80712b5826792cfae2df00b8488719fafc1367bb66840c1ba8b255e021f2af6c",
+    "time": "2023-10-12T09:37:23Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 11
+}

@@ -1,0 +1,25 @@
+{
+    "id": "Rock5A-Android12-r14-gms-20241129-gpt",
+    "image_version": "20241129",
+    "name": {
+        "zh_CN": "Android 12",
+        "en": "Android 12"
+    },
+    "desc": {
+        "zh_CN": "官方 Android 镜像",
+        "en": "Official Android image"
+    },
+    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5a-20241129/Rock5A-Android12-r14-gms-20241129-gpt.zip",
+    "format": "zip",
+    "download_size": 1655113689,
+    "uncompressed_size": 6622701056,
+    "download_sha256": "e23f21087579bb01f9d97c8d4e299171f182170d53875bf79d0a2d243cd5a38e",
+    "uncompressed_sha256": "2e53f375c6af679a5041745885536d1286521545700c327b3e31c98448a269f2",
+    "time": "2024-11-29T08:15:05Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 19
+}

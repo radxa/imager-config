@@ -1,0 +1,12 @@
+{
+    "id": "rcore-q8750",
+    "name": {
+        "zh_CN": "rCore-Q8750",
+        "en": "rCore-Q8750"
+    },
+    "desc": {
+        "zh_CN": "旗舰算力，赋能新一代智能终端",
+        "en": "Flagship Performance for Next-Generation Intelligent Devices"
+    },
+    "sort": 3
+}

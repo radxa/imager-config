@@ -1,0 +1,25 @@
+{
+    "id": "radxa-dragon-midstream_trixie_gnome_r8.output_512",
+    "image_version": "r8",
+    "name": {
+        "zh_CN": "Debian 13 GNOME",
+        "en": "Debian 13 GNOME"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS desktop edition"
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_trixie_gnome_r8.output_512.img.xz",
+    "format": "xz",
+    "download_size": 1900914480,
+    "uncompressed_size": 5368709120,
+    "download_sha256": "fe716d03e2036b2d14d7a09f50bfbf1a6967b434417c8d8d70777a65e0434a6b",
+    "uncompressed_sha256": "b8bb98c1e62429e8a4c105b14d9f5ff7bc87ebde4023cee7554fd97f83a70b0d",
+    "time": "2026-11-26T06:59:45Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

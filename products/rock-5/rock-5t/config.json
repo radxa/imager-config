@@ -1,0 +1,13 @@
+{
+    "id": "rock-5t",
+    "name": {
+        "zh_CN": "ROCK 5T",
+        "en": "ROCK 5T"
+    },
+    "desc": {
+        "zh_CN": "8K 工业级单板计算机",
+        "en": "8K Industrial-Grade Single Board Computer"
+    },
+    "pic_url": "https://imager.radxa.com/image/5T.svg",
+    "sort": 3
+}

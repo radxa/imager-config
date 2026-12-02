@@ -1,0 +1,26 @@
+{
+    "id": "rock-3c_debian_bullseye_xfce_b36",
+    "image_version": "b36",
+    "name": {
+        "zh_CN": "Debian 11 Xfce",
+        "en": "Debian 11 Xfce"
+    },
+    "desc": {
+        "zh_CN": "Radxa OS 桌面版\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
+        "en": "Radxa OS desktop edition\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
+    },
+    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_xfce_b36.img.xz",
+    "format": "xz",
+    "download_size": 1033977352,
+    "uncompressed_size": 4321764352,
+    "download_sha256": "4efe8bbc3f9a6e6fea1f458e7b5d8951ac3eb730cb69102ea334ecfbaf7fbd55",
+    "uncompressed_sha256": "d6b0657a9292ab238dd2e7a0bdf4e77b9a0a88ed800e69df2c814820175f32ba",
+    "time": "2023-08-03T11:25:14Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "is_hide": true,
+    "sort": 3
+}

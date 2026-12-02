@@ -1,0 +1,13 @@
+{
+    "id": "cubie-a7a",
+    "name": {
+        "zh_CN": "Cubie A7A",
+        "en": "Cubie A7A"
+    },
+    "desc": {
+        "zh_CN": "树立边缘创新新标杆",
+        "en": "The New Standard for Affordable Edge AI Innovation"
+    },
+    "pic_url": "https://imager.radxa.com/image/A7A.svg",
+    "sort": 3
+}
