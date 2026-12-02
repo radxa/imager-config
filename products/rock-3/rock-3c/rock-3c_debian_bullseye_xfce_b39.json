@@ -9,7 +9,7 @@
         "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。\n隐藏原因：已有更新版本 b43（2024年07月24日发布），请优先使用新版本。",
         "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
     },
-    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_xfce_b39.img.xz",
     "format": "xz",
     "download_size": 1093659840,

@@ -9,7 +9,7 @@
         "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。\n隐藏原因：已有更新版本 r1（2026年10月27日发布），请优先使用新版本。",
         "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, r1 (released Oct 27, 2026), is available. Use the newer version when possible."
     },
-    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_cli_b5.img.xz",
     "format": "xz",
     "download_size": 282181544,

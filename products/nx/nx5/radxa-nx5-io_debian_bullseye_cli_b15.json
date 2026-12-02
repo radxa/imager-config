@@ -9,7 +9,7 @@
         "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 NX5 IO Board。",
         "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the NX5 IO Board."
     },
-    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_cli_b15.img.xz",
     "format": "xz",
     "download_size": 317211240,

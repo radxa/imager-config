@@ -9,7 +9,7 @@
         "zh_CN": "官方 Android 镜像",
         "en": "Official Android image"
     },
-    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "pic_url": "https://radxa.com/support/android-logo.webp",
     "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android11_Radxa_rk11_20230526/Rock4SE_Android11_rkr11_20230526_gpt.zip",
     "format": "zip",
     "download_size": 1586470491,

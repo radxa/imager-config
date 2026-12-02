@@ -9,7 +9,7 @@
         "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM3 IO Board。",
         "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM3 IO Board."
     },
-    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/rsdk-r2/radxa-cm3-io_bookworm_kde_r2.output_512.img.xz",
     "format": "xz",
     "download_size": 1389234536,

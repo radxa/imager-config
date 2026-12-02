@@ -9,7 +9,7 @@
         "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
         "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
     },
-    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_xfce_b17.img.xz",
     "format": "xz",
     "download_size": 1086529612,

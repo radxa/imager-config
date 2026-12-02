@@ -9,7 +9,7 @@
         "zh_CN": "基于 Debian 13（Trixie），使用 KDE 桌面。\n测试版本，请仅在 Radxa 技术支持指导下使用。",
         "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
     },
-    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_kde_t11.output_512.img.xz",
     "format": "xz",
     "download_size": 1298223104,

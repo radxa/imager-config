@@ -9,7 +9,7 @@
         "zh_CN": "官方 Android 镜像",
         "en": "Official Android image"
     },
-    "pic_url": "https://imager.radxa.com/image/Android.png",
+    "pic_url": "https://radxa.com/support/android-logo.webp",
     "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5a-20241129/Rock5A-Android12-r14-gms-20241129-gpt.zip",
     "format": "zip",
     "download_size": 1655113689,
