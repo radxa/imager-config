@@ -6,8 +6,8 @@
         "en": "Radxa OS Desktop (CM3I IO Board)"
     },
     "desc": {
-        "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3I IO Board。",
-        "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3I IO Board."
+        "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+        "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",

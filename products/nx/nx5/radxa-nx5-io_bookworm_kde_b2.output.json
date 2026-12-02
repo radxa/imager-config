@@ -6,8 +6,8 @@
         "en": "Radxa OS Desktop (NX5 IO Board)"
     },
     "desc": {
-        "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 NX5 IO Board。",
-        "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the NX5 IO Board."
+        "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+        "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-b2/radxa-nx5-io_bookworm_kde_b2.output.img.xz",

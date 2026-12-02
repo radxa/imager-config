@@ -6,8 +6,8 @@
         "en": "Radxa OS Desktop (CM3 IO Board)"
     },
     "desc": {
-        "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
-        "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
+        "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+        "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_kde_b24.img.xz",

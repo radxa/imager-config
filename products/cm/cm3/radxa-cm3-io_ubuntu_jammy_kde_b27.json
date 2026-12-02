@@ -6,8 +6,8 @@
         "en": "Ubuntu 22.04 KDE (CM3 IO Board)"
     },
     "desc": {
-        "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。适用于 CM3 IO Board。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
-        "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. For the CM3 IO Board.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
+        "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
+        "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_kde_b27.img.xz",
