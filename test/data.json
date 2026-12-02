@@ -5402,8 +5402,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/rsdk-r2/radxa-cm3-io_bookworm_kde_r2.output_512.img.xz",
@@ -5427,8 +5427,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/rsdk-r2/radxa-cm3-rpi-cm4-io_bookworm_kde_r2.output_512.img.xz",
@@ -5452,8 +5452,8 @@
                 "en": "Radxa OS CLI (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_cli_b27.img.xz",
@@ -5477,8 +5477,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_kde_b27.img.xz",
@@ -5502,8 +5502,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_xfce_b27.img.xz",
@@ -5527,8 +5527,8 @@
                 "en": "Ubuntu 22.04 CLI (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。按现状提供，只修复严重问题，建议优先使用 Radxa OS。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。按现状提供，只修复严重问题，建议优先使用 Radxa OS。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_cli_b27.img.xz",
@@ -5552,8 +5552,8 @@
                 "en": "Ubuntu 22.04 Xfce (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_xfce_b27.img.xz",
@@ -5577,8 +5577,8 @@
                 "en": "Radxa OS CLI (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_cli_b15.img.xz",
@@ -5602,8 +5602,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_kde_b15.img.xz",
@@ -5627,8 +5627,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_xfce_b15.img.xz",
@@ -5652,8 +5652,8 @@
                 "en": "Ubuntu 22.04 CLI (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_cli_b15.img.xz",
@@ -5677,8 +5677,8 @@
                 "en": "Ubuntu 22.04 KDE (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_kde_b15.img.xz",
@@ -5702,8 +5702,8 @@
                 "en": "Ubuntu 22.04 Xfce (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15.img.xz",
@@ -5727,8 +5727,8 @@
                 "en": "Radxa OS CLI (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_cli_b25.img.xz",
@@ -5752,8 +5752,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_kde_b25.img.xz",
@@ -5777,8 +5777,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_xfce_b25.img.xz",
@@ -5802,8 +5802,8 @@
                 "en": "Ubuntu 22.04 CLI (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_cli_b25.img.xz",
@@ -5827,8 +5827,8 @@
                 "en": "Ubuntu 22.04 KDE (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_kde_b25.img.xz",
@@ -5852,8 +5852,8 @@
                 "en": "Ubuntu 22.04 Xfce (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_xfce_b25.img.xz",
@@ -5877,8 +5877,8 @@
                 "en": "Radxa OS CLI (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_cli_b24.img.xz",
@@ -5902,8 +5902,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_kde_b24.img.xz",
@@ -5927,8 +5927,8 @@
                 "en": "Radxa OS Desktop (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_xfce_b24.img.xz",
@@ -5952,8 +5952,8 @@
                 "en": "Ubuntu 22.04 CLI (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_cli_b24.img.xz",
@@ -5977,8 +5977,8 @@
                 "en": "Ubuntu 22.04 KDE (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_kde_b24.img.xz",
@@ -6002,8 +6002,8 @@
                 "en": "Ubuntu 22.04 Xfce (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。适用于 CM3 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop. For the CM3 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_xfce_b24.img.xz",
@@ -6027,8 +6027,8 @@
                 "en": "Ubuntu 22.04 KDE (CM3 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。适用于 CM3 IO Board。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. For the CM3 IO Board.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_kde_b27.img.xz",
@@ -6068,8 +6068,8 @@
                 "en": "Radxa OS Desktop (CM3I IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM3I IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM3I IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/rsdk-r2/radxa-cm3i-io_bookworm_kde_r2.output_512.img.xz",
@@ -6093,8 +6093,8 @@
                 "en": "Radxa OS Desktop (CM3I IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 CM3I IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the CM3I IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",
@@ -6133,8 +6133,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-r3/radxa-cm3j-rpi-cm4-io_bookworm_kde_r3.output_512.img.xz",
@@ -6158,8 +6158,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 Xfce 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-b2/radxa-cm3j-rpi-cm4-io_bullseye_xfce_b2.output.img.xz",
@@ -6262,8 +6262,8 @@
                 "en": "Radxa OS Desktop (CM5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_kde_b3.output.img.xz",
@@ -6287,8 +6287,8 @@
                 "en": "Radxa OS CLI (CM5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
@@ -6312,8 +6312,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_kde_b3.output.img.xz",
@@ -6337,8 +6337,8 @@
                 "en": "Radxa OS CLI (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
@@ -6362,8 +6362,8 @@
                 "en": "Radxa OS Desktop (CM5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 CM5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the CM5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_kde_r5.output_512.img.xz",
@@ -6387,8 +6387,8 @@
                 "en": "Radxa OS CLI (CM5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
@@ -6412,8 +6412,8 @@
                 "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_kde_r4.output_512.img.xz",
@@ -6437,8 +6437,8 @@
                 "en": "Radxa OS CLI (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
@@ -6476,8 +6476,8 @@
                 "en": "Radxa OS CLI (CM5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
@@ -6501,8 +6501,8 @@
                 "en": "Radxa OS CLI (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
@@ -6526,8 +6526,8 @@
                 "en": "Radxa OS CLI (CM5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 CM5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the CM5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
@@ -6551,8 +6551,8 @@
                 "en": "Radxa OS CLI (Raspberry Pi CM4 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
@@ -6666,8 +6666,8 @@
                 "en": "Radxa OS Desktop (NX5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 NX5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the NX5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-b2/radxa-nx5-io_bookworm_kde_b2.output.img.xz",
@@ -6691,8 +6691,8 @@
                 "en": "Radxa OS Desktop (NX5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 NX5 IO Board。",
-                "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the NX5 IO Board."
+                "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+                "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-r3/radxa-nx5-io_bookworm_kde_r3.output_512.img.xz",
@@ -6716,8 +6716,8 @@
                 "en": "Radxa OS CLI (NX5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。适用于 NX5 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console. For the NX5 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。",
+                "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_cli_b15.img.xz",
@@ -6741,8 +6741,8 @@
                 "en": "Radxa OS Desktop (NX5 IO Board)"
               },
               "desc": {
-                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。适用于 NX5 IO Board。",
-                "en": "Based on Debian 11 (Bullseye) with the KDE desktop. For the NX5 IO Board."
+                "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+                "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_kde_b15.img.xz",
@@ -6766,8 +6766,8 @@
                 "en": "Ubuntu 22.04 CLI (NX5 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。按现状提供，只修复严重问题，建议优先使用 Radxa OS。适用于 NX5 IO Board。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended. For the NX5 IO Board."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。按现状提供，只修复严重问题，建议优先使用 Radxa OS。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_ubuntu_jammy_cli_b15.img.xz",
@@ -6791,8 +6791,8 @@
                 "en": "Ubuntu 22.04 KDE (NX5 IO Board)"
               },
               "desc": {
-                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。适用于 NX5 IO Board。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
-                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. For the NX5 IO Board.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
+                "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 KDE 桌面。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
+                "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
               "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_ubuntu_jammy_kde_b15.img.xz",
