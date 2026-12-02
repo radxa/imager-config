@@ -1,0 +1,25 @@
+{
+    "id": "radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512",
+    "image_version": "r4",
+    "name": {
+        "zh_CN": "Radxa OS 命令行版（Raspberry Pi CM4 IO Board）",
+        "en": "Radxa OS CLI (Raspberry Pi CM4 IO Board)"
+    },
+    "desc": {
+        "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。适用于 Raspberry Pi CM4 IO Board。",
+        "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console. For the Raspberry Pi CM4 IO Board."
+    },
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
+    "format": "xz",
+    "download_size": 701058688,
+    "uncompressed_size": 4625835008,
+    "download_sha256": "3bca1e06c747c732b2381578c71723870e93d6d917e24310cb42d980d8b906d8",
+    "uncompressed_sha256": "d7a3a3174e5a5182f5b72aa08df9bd8ab392e30c2e69bf50c052ab545d8b6045",
+    "time": "2026-07-24T16:58:26Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "sort": 1
+}

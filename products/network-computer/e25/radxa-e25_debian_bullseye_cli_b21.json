@@ -2,14 +2,14 @@
     "id": "radxa-e25_debian_bullseye_cli_b21",
     "image_version": "b21",
     "name": {
-        "zh_CN": "Debian 11 命令行版",
-        "en": "Debian 11 CLI"
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS CLI"
     },
     "desc": {
-        "zh_CN": "Radxa OS 命令行版\n隐藏原因：已有更新版本 b1（2024年08月26日发布），请优先使用新版本。",
-        "en": "Radxa OS command-line edition\nReason hidden: A newer version, b1 (released Aug 26, 2024), is available. Use the newer version when possible."
+        "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。\n隐藏原因：已有更新版本 b1（2024年08月26日发布），请优先使用新版本。",
+        "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, b1 (released Aug 26, 2024), is available. Use the newer version when possible."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_cli_b21.img.xz",
     "format": "xz",
     "download_size": 308683816,

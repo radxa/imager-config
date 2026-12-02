@@ -6,8 +6,8 @@
         "en": "Ubuntu 22.04 Xfce (CM3 IO Board)"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版，适用于 CM3 IO Board",
-        "en": "Radxa OS desktop edition for CM3 IO Board"
+        "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。适用于 CM3 IO Board。",
+        "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop. For the CM3 IO Board."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_xfce_b24.img.xz",
@@ -21,5 +21,5 @@
     "is_test": false,
     "is_collapsed": true,
     "deprecated": false,
-    "sort": 1
+    "sort": 2
 }

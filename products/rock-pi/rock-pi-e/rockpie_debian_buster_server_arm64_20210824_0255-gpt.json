@@ -6,8 +6,8 @@
         "en": "Debian 10 CLI"
     },
     "desc": {
-        "zh_CN": "官方 Debian 服务器版",
-        "en": "Official Debian server image"
+        "zh_CN": "Debian 10（Buster）服务器版，不含桌面。",
+        "en": "Debian 10 (Buster) server edition without a desktop."
     },
     "pic_url": "https://imager.radxa.com/image/debian.svg",
     "download_url": "https://gate.radxa.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",

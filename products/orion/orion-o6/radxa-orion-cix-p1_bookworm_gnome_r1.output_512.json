@@ -2,14 +2,14 @@
     "id": "radxa-orion-cix-p1_bookworm_gnome_r1.output_512",
     "image_version": "r1",
     "name": {
-        "zh_CN": "Debian 12 GNOME",
-        "en": "Debian 12 GNOME"
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS Desktop"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版",
-        "en": "Radxa OS desktop edition"
+        "zh_CN": "基于 Debian 12（Bookworm），使用 GNOME 桌面。",
+        "en": "Based on Debian 12 (Bookworm) with the GNOME desktop."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
     "format": "xz",
     "download_size": 1844674232,

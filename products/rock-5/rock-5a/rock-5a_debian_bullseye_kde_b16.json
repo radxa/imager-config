@@ -2,14 +2,14 @@
     "id": "rock-5a_debian_bullseye_kde_b16",
     "image_version": "b16",
     "name": {
-        "zh_CN": "Debian 11 KDE",
-        "en": "Debian 11 KDE"
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS Desktop"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版\n隐藏原因：已有更新版本 b18（2023年08月22日发布），请优先使用新版本。",
-        "en": "Radxa OS desktop edition\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
+        "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。\n隐藏原因：已有更新版本 b18（2023年08月22日发布），请优先使用新版本。",
+        "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_kde_b16.img.xz",
     "format": "xz",
     "download_size": 1232022552,

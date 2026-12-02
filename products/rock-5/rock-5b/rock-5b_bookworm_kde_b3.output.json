@@ -2,14 +2,14 @@
     "id": "rock-5b_bookworm_kde_b3.output",
     "image_version": "b3",
     "name": {
-        "zh_CN": "Debian 12 KDE",
-        "en": "Debian 12 KDE"
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS Desktop"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版\n隐藏原因：已有更新版本 b5（2024年08月08日发布），请优先使用新版本。",
-        "en": "Radxa OS desktop edition\nReason hidden: A newer version, b5 (released Aug 08, 2024), is available. Use the newer version when possible."
+        "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。\n隐藏原因：已有更新版本 b5（2024年08月08日发布），请优先使用新版本。",
+        "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nReason hidden: A newer version, b5 (released Aug 08, 2024), is available. Use the newer version when possible."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-b3/rock-5b_bookworm_kde_b3.output.img.xz",
     "format": "xz",
     "download_size": 1537369880,

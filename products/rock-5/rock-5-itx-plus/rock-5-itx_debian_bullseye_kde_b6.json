@@ -1,0 +1,25 @@
+{
+    "id": "rock-5-itx_debian_bullseye_kde_b6",
+    "image_version": "b6",
+    "name": {
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS Desktop"
+    },
+    "desc": {
+        "zh_CN": "基于 Debian 11（Bullseye），使用 KDE 桌面。",
+        "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
+    },
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
+    "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
+    "format": "xz",
+    "download_size": 1429205036,
+    "uncompressed_size": 5999997952,
+    "download_sha256": "fb3a93a8a4241f3f1aaabfb3e22d2a17413a2e503809f059cfb2a278cb172878",
+    "uncompressed_sha256": "af441c71f9fddfb57056334bf52ac3557e411fb11a61cf6fce9c1daac9fe8d51",
+    "time": "2024-06-06T06:24:18Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "sort": 2
+}

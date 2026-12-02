@@ -2,14 +2,14 @@
     "id": "rock-5b_bookworm_kde_r6.output_512",
     "image_version": "r6",
     "name": {
-        "zh_CN": "Debian 12 KDE",
-        "en": "Debian 12 KDE"
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS Desktop"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版",
-        "en": "Radxa OS desktop edition"
+        "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。",
+        "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-r6/rock-5b_bookworm_kde_r6.output_512.img.xz",
     "format": "xz",
     "download_size": 1432722440,

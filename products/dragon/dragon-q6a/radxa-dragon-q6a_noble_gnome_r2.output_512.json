@@ -2,14 +2,14 @@
     "id": "radxa-dragon-q6a_noble_gnome_r2.output_512",
     "image_version": "r2",
     "name": {
-        "zh_CN": "Ubuntu 24.04 GNOME",
-        "en": "Ubuntu 24.04 GNOME"
+        "zh_CN": "Radxa OS 桌面版",
+        "en": "Radxa OS Desktop"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版",
-        "en": "Radxa OS desktop edition"
+        "zh_CN": "基于 Ubuntu 24.04 LTS（Noble），使用 GNOME 桌面。",
+        "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop."
     },
-    "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz",
     "format": "xz",
     "download_size": 1582866836,

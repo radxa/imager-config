@@ -2,14 +2,14 @@
     "id": "radxa-cm3j-rpi-cm4-io_bookworm_kde_r3.output_512",
     "image_version": "r3",
     "name": {
-        "zh_CN": "Debian 12 KDE（Raspberry Pi CM4 IO Board）",
-        "en": "Debian 12 KDE (Raspberry Pi CM4 IO Board)"
+        "zh_CN": "Radxa OS 桌面版（Raspberry Pi CM4 IO Board）",
+        "en": "Radxa OS Desktop (Raspberry Pi CM4 IO Board)"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版，适用于 Raspberry Pi CM4 IO Board",
-        "en": "Radxa OS desktop edition for Raspberry Pi CM4 IO Board"
+        "zh_CN": "基于 Debian 12（Bookworm），使用 KDE 桌面。适用于 Raspberry Pi CM4 IO Board。",
+        "en": "Based on Debian 12 (Bookworm) with the KDE desktop. For the Raspberry Pi CM4 IO Board."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-r3/radxa-cm3j-rpi-cm4-io_bookworm_kde_r3.output_512.img.xz",
     "format": "xz",
     "download_size": 1409457760,

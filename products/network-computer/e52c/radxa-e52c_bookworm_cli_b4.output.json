@@ -2,14 +2,14 @@
     "id": "radxa-e52c_bookworm_cli_b4.output",
     "image_version": "b4",
     "name": {
-        "zh_CN": "Debian 12 命令行版",
-        "en": "Debian 12 CLI"
+        "zh_CN": "Radxa OS 命令行版",
+        "en": "Radxa OS CLI"
     },
     "desc": {
-        "zh_CN": "Radxa OS 命令行版",
-        "en": "Radxa OS command-line edition"
+        "zh_CN": "基于 Debian 12（Bookworm），不含桌面，适合通过 SSH 或串口使用。",
+        "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
     },
-    "pic_url": "https://imager.radxa.com/image/debian.svg",
+    "pic_url": "https://imager.radxa.com/image/radxa-os.svg",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-e52c/releases/download/rsdk-b4/radxa-e52c_bookworm_cli_b4.output.img.xz",
     "format": "xz",
     "download_size": 723284628,

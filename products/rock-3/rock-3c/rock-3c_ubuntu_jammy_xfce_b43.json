@@ -6,8 +6,8 @@
         "en": "Ubuntu 22.04 Xfce"
     },
     "desc": {
-        "zh_CN": "Radxa OS 桌面版",
-        "en": "Radxa OS desktop edition"
+        "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），使用 Xfce 桌面。\n隐藏原因：该版本的发布说明指出桌面目前无法正常使用，请改用 Radxa OS。",
+        "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_ubuntu_jammy_xfce_b43.img.xz",
@@ -19,7 +19,8 @@
     "time": "2024-07-24T11:02:08Z",
     "recommended": false,
     "is_test": false,
-    "is_collapsed": true,
+    "is_collapsed": false,
     "deprecated": false,
-    "sort": 25
+    "is_hide": true,
+    "sort": 12
 }

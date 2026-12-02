@@ -6,8 +6,8 @@
         "en": "Ubuntu 22.04 CLI (CM3 IO Board)"
     },
     "desc": {
-        "zh_CN": "Radxa OS 命令行版，适用于 CM3 IO Board",
-        "en": "Radxa OS command-line edition for CM3 IO Board"
+        "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。按现状提供，只修复严重问题，建议优先使用 Radxa OS。适用于 CM3 IO Board。",
+        "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended. For the CM3 IO Board."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_cli_b27.img.xz",

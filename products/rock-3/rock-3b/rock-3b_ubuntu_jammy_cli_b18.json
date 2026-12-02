@@ -6,8 +6,8 @@
         "en": "Ubuntu 22.04 CLI"
     },
     "desc": {
-        "zh_CN": "Radxa OS 命令行版",
-        "en": "Radxa OS command-line edition"
+        "zh_CN": "Radxa 构建的 Ubuntu 22.04 LTS（Jammy），不含桌面。",
+        "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
     "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_ubuntu_jammy_cli_b18.img.xz",
