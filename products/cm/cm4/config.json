@@ -8,5 +8,6 @@
         "zh_CN": "边缘 AI 计算模块，即插即用",
         "en": "Edge AI Compute Module, Ready to Deploy"
     },
+    "pic_url": "https://imager.radxa.com/image/CM4.svg",
     "sort": 3
 }
