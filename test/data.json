@@ -33,7 +33,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1442176716,
               "uncompressed_size": 7972189184,
@@ -59,7 +59,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
               "format": "zip",
               "download_size": 682679376,
               "uncompressed_size": 4261430784,
@@ -99,7 +99,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1442176716,
               "uncompressed_size": 7972189184,
@@ -125,7 +125,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/radxa-rock2a-20241230/ROCK2A_Android13_box_20241230_gpt.zip",
               "format": "zip",
               "download_size": 682679376,
               "uncompressed_size": 4261430784,
@@ -175,7 +175,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/rsdk-r2/rock-3a_bookworm_kde_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3a/releases/download/rsdk-r2/rock-3a_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1411629296,
               "uncompressed_size": 7611831296,
@@ -201,7 +201,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/b25/rock-3a_debian_bullseye_cli_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3a/releases/download/b25/rock-3a_debian_bullseye_cli_b25.img.xz",
               "format": "xz",
               "download_size": 323002548,
               "uncompressed_size": 2588079104,
@@ -227,7 +227,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/b25/rock-3a_debian_bullseye_xfce_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3a/releases/download/b25/rock-3a_debian_bullseye_xfce_b25.img.xz",
               "format": "xz",
               "download_size": 1113865332,
               "uncompressed_size": 4696220672,
@@ -253,7 +253,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/b25/rock-3a_ubuntu_jammy_cli_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3a/releases/download/b25/rock-3a_ubuntu_jammy_cli_b25.img.xz",
               "format": "xz",
               "download_size": 764782512,
               "uncompressed_size": 4015227904,
@@ -279,7 +279,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3a/releases/download/b25/rock-3a_ubuntu_jammy_xfce_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3a/releases/download/b25/rock-3a_ubuntu_jammy_xfce_b25.img.xz",
               "format": "xz",
               "download_size": 1067763316,
               "uncompressed_size": 4735017984,
@@ -321,7 +321,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/rsdk-r1/rock-3b_bookworm_kde_r1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3b/releases/download/rsdk-r1/rock-3b_bookworm_kde_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1406769380,
               "uncompressed_size": 7599543296,
@@ -347,7 +347,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_debian_bullseye_xfce_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3b/releases/download/b18/rock-3b_debian_bullseye_xfce_b18.img.xz",
               "format": "xz",
               "download_size": 1137808484,
               "uncompressed_size": 4730536960,
@@ -373,7 +373,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_debian_bullseye_cli_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3b/releases/download/b18/rock-3b_debian_bullseye_cli_b18.img.xz",
               "format": "xz",
               "download_size": 445774764,
               "uncompressed_size": 2455237632,
@@ -399,7 +399,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_ubuntu_jammy_cli_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3b/releases/download/b18/rock-3b_ubuntu_jammy_cli_b18.img.xz",
               "format": "xz",
               "download_size": 731118036,
               "uncompressed_size": 4021400576,
@@ -425,7 +425,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3b/releases/download/b18/rock-3b_ubuntu_jammy_xfce_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3b/releases/download/b18/rock-3b_ubuntu_jammy_xfce_b18.img.xz",
               "format": "xz",
               "download_size": 1146097296,
               "uncompressed_size": 4850938880,
@@ -466,7 +466,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/rsdk-b1/rock-3c_bookworm_kde_b1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/rsdk-b1/rock-3c_bookworm_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1458587252,
               "uncompressed_size": 8076194816,
@@ -492,7 +492,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_debian_bullseye_xfce_b43.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b43/rock-3c_debian_bullseye_xfce_b43.img.xz",
               "format": "xz",
               "download_size": 1212344780,
               "uncompressed_size": 4897285120,
@@ -518,7 +518,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android14-rkr6-ROCK3c/ROCK3C-Android14-20250718-HDMI-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/Android14-rkr6-ROCK3c/ROCK3C-Android14-20250718-HDMI-gpt.zip",
               "format": "zip",
               "download_size": 887085896,
               "uncompressed_size": 4337452544,
@@ -543,7 +543,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android11-radxa-20240806/Rock3C-Android11_r12-20240806-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/android11-radxa-20240806/Rock3C-Android11_r12-20240806-gpt.zip",
               "format": "zip",
               "download_size": 802363951,
               "uncompressed_size": 4376325632,
@@ -568,7 +568,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_debian_bullseye_cli_b43.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b43/rock-3c_debian_bullseye_cli_b43.img.xz",
               "format": "xz",
               "download_size": 329959460,
               "uncompressed_size": 2434544640,
@@ -594,7 +594,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_ubuntu_jammy_cli_b43.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b43/rock-3c_ubuntu_jammy_cli_b43.img.xz",
               "format": "xz",
               "download_size": 568161016,
               "uncompressed_size": 3922334720,
@@ -620,7 +620,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_cli_b42.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_cli_b42.img.xz",
               "format": "xz",
               "download_size": 324137308,
               "uncompressed_size": 2549658624,
@@ -646,7 +646,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_ubuntu_jammy_cli_b42.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b42/rock-3c_ubuntu_jammy_cli_b42.img.xz",
               "format": "xz",
               "download_size": 735232792,
               "uncompressed_size": 4013335552,
@@ -672,7 +672,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_cli_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_cli_b39.img.xz",
               "format": "xz",
               "download_size": 302890632,
               "uncompressed_size": 2268177408,
@@ -698,7 +698,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_ubuntu_jammy_cli_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b39/rock-3c_ubuntu_jammy_cli_b39.img.xz",
               "format": "xz",
               "download_size": 624063476,
               "uncompressed_size": 3457250304,
@@ -724,7 +724,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b38/rock-3c_debian_bullseye_cli_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b38/rock-3c_debian_bullseye_cli_b38.img.xz",
               "format": "xz",
               "download_size": 281375636,
               "uncompressed_size": 2269938688,
@@ -750,7 +750,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b38/rock-3c_ubuntu_jammy_cli_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b38/rock-3c_ubuntu_jammy_cli_b38.img.xz",
               "format": "xz",
               "download_size": 619093684,
               "uncompressed_size": 3454776320,
@@ -776,7 +776,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_cli_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_cli_b36.img.xz",
               "format": "xz",
               "download_size": 283624276,
               "uncompressed_size": 2270749696,
@@ -802,7 +802,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_ubuntu_jammy_cli_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b36/rock-3c_ubuntu_jammy_cli_b36.img.xz",
               "format": "xz",
               "download_size": 474943712,
               "uncompressed_size": 3454284800,
@@ -828,7 +828,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b33/rock-3c_debian_bullseye_cli_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b33/rock-3c_debian_bullseye_cli_b33.img.xz",
               "format": "xz",
               "download_size": 308137324,
               "uncompressed_size": 1903256576,
@@ -854,7 +854,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b33/rock-3c_ubuntu_jammy_cli_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b33/rock-3c_ubuntu_jammy_cli_b33.img.xz",
               "format": "xz",
               "download_size": 612886240,
               "uncompressed_size": 3165897728,
@@ -880,7 +880,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_debian_bullseye_cli_b31.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_debian_bullseye_cli_b31.img.xz",
               "format": "xz",
               "download_size": 275243752,
               "uncompressed_size": 1656398848,
@@ -906,7 +906,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_ubuntu_jammy_cli_b31.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_ubuntu_jammy_cli_b31.img.xz",
               "format": "xz",
               "download_size": 565371852,
               "uncompressed_size": 2916062208,
@@ -932,7 +932,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_ubuntu_jammy_xfce_b31.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_ubuntu_jammy_xfce_b31.img.xz",
               "format": "xz",
               "download_size": 839725924,
               "uncompressed_size": 3576304640,
@@ -958,7 +958,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b43/rock-3c_ubuntu_jammy_xfce_b43.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b43/rock-3c_ubuntu_jammy_xfce_b43.img.xz",
               "format": "xz",
               "download_size": 1013452212,
               "uncompressed_size": 4904956928,
@@ -985,7 +985,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_ubuntu_jammy_xfce_b42.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b42/rock-3c_ubuntu_jammy_xfce_b42.img.xz",
               "format": "xz",
               "download_size": 1143347148,
               "uncompressed_size": 4837897216,
@@ -1012,7 +1012,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_ubuntu_jammy_xfce_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b39/rock-3c_ubuntu_jammy_xfce_b39.img.xz",
               "format": "xz",
               "download_size": 1009790320,
               "uncompressed_size": 4566709248,
@@ -1039,7 +1039,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b38/rock-3c_ubuntu_jammy_xfce_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b38/rock-3c_ubuntu_jammy_xfce_b38.img.xz",
               "format": "xz",
               "download_size": 974678256,
               "uncompressed_size": 4591416320,
@@ -1066,7 +1066,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_ubuntu_jammy_xfce_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b36/rock-3c_ubuntu_jammy_xfce_b36.img.xz",
               "format": "xz",
               "download_size": 932839232,
               "uncompressed_size": 4240458752,
@@ -1093,7 +1093,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b33/rock-3c_ubuntu_jammy_xfce_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b33/rock-3c_ubuntu_jammy_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 803107124,
               "uncompressed_size": 3693323264,
@@ -1120,7 +1120,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_xfce_b42.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b42/rock-3c_debian_bullseye_xfce_b42.img.xz",
               "format": "xz",
               "download_size": 1213334116,
               "uncompressed_size": 4858610688,
@@ -1147,7 +1147,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_xfce_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b39/rock-3c_debian_bullseye_xfce_b39.img.xz",
               "format": "xz",
               "download_size": 1093659840,
               "uncompressed_size": 4692329472,
@@ -1174,7 +1174,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b38/rock-3c_debian_bullseye_xfce_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b38/rock-3c_debian_bullseye_xfce_b38.img.xz",
               "format": "xz",
               "download_size": 1116048332,
               "uncompressed_size": 4538721280,
@@ -1201,7 +1201,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_xfce_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b36/rock-3c_debian_bullseye_xfce_b36.img.xz",
               "format": "xz",
               "download_size": 1033977352,
               "uncompressed_size": 4321764352,
@@ -1228,7 +1228,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/b33/rock-3c_debian_bullseye_xfce_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/b33/rock-3c_debian_bullseye_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 1004499220,
               "uncompressed_size": 3733619712,
@@ -1255,7 +1255,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop.\nReason hidden: A newer version, b43 (released Jul 24, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_debian_bullseye_xfce_b31.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-3c/releases/download/20230330-0236/rock-3c_debian_bullseye_xfce_b31.img.xz",
               "format": "xz",
               "download_size": 856107240,
               "uncompressed_size": 3621032960,
@@ -1307,7 +1307,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1437197280,
               "uncompressed_size": 7973770240,
@@ -1348,7 +1348,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-r5/rock-pi-4b-plus_bookworm_kde_r5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-r5/rock-pi-4b-plus_bookworm_kde_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 1438616824,
               "uncompressed_size": 7973712896,
@@ -1374,7 +1374,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4a-plus/releases/download/20230601-0150/rock-pi-4a-plus_debian_bullseye_kde_b14.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4a-plus/releases/download/20230601-0150/rock-pi-4a-plus_debian_bullseye_kde_b14.img.xz",
               "format": "xz",
               "download_size": 1174817888,
               "uncompressed_size": 5810131968,
@@ -1400,7 +1400,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-t9/rock-pi-4b-plus_bookworm_kde_t9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-t9/rock-pi-4b-plus_bookworm_kde_t9.output_512.img.xz",
               "format": "xz",
               "download_size": 1381117648,
               "uncompressed_size": 7695614976,
@@ -1441,7 +1441,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b/releases/download/rsdk-r4/rock-pi-4b_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1437197280,
               "uncompressed_size": 7973770240,
@@ -1467,7 +1467,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b/releases/download/20230601-0206/rock-pi-4b_debian_bullseye_kde_b32.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b/releases/download/20230601-0206/rock-pi-4b_debian_bullseye_kde_b32.img.xz",
               "format": "xz",
               "download_size": 1224055588,
               "uncompressed_size": 5810037760,
@@ -1508,7 +1508,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-r5/rock-pi-4b-plus_bookworm_kde_r5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-r5/rock-pi-4b-plus_bookworm_kde_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 1438616824,
               "uncompressed_size": 7973712896,
@@ -1534,7 +1534,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-t9/rock-pi-4b-plus_bookworm_kde_t9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-4b-plus/releases/download/rsdk-t9/rock-pi-4b-plus_bookworm_kde_t9.output_512.img.xz",
               "format": "xz",
               "download_size": 1381117648,
               "uncompressed_size": 7695614976,
@@ -1575,7 +1575,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/rsdk-r2/rock-4c-plus_bookworm_kde_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/rsdk-r2/rock-4c-plus_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1436200120,
               "uncompressed_size": 7973803008,
@@ -1601,7 +1601,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_cli_b60.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_cli_b60.img.xz",
               "format": "xz",
               "download_size": 357363052,
               "uncompressed_size": 2260091904,
@@ -1627,7 +1627,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_kde_b60.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_kde_b60.img.xz",
               "format": "xz",
               "download_size": 1369385476,
               "uncompressed_size": 5999997952,
@@ -1653,7 +1653,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_xfce_b60.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_debian_bullseye_xfce_b60.img.xz",
               "format": "xz",
               "download_size": 1131599952,
               "uncompressed_size": 4624905216,
@@ -1679,7 +1679,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_cli_b60.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_cli_b60.img.xz",
               "format": "xz",
               "download_size": 631328128,
               "uncompressed_size": 3449213952,
@@ -1705,7 +1705,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_kde_b60.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_kde_b60.img.xz",
               "format": "xz",
               "download_size": 1148707636,
               "uncompressed_size": 5999997952,
@@ -1731,7 +1731,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_xfce_b60.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/b60/rock-4c-plus_ubuntu_jammy_xfce_b60.img.xz",
               "format": "xz",
               "download_size": 885915024,
               "uncompressed_size": 4558652416,
@@ -1757,7 +1757,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_cli_b55.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_cli_b55.img.xz",
               "format": "xz",
               "download_size": 364456968,
               "uncompressed_size": 2021204992,
@@ -1782,7 +1782,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_kde_b55.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_kde_b55.img.xz",
               "format": "xz",
               "download_size": 1271251244,
               "uncompressed_size": 5632644096,
@@ -1807,7 +1807,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_xfce_b55.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_debian_bullseye_xfce_b55.img.xz",
               "format": "xz",
               "download_size": 959921776,
               "uncompressed_size": 3794494464,
@@ -1832,7 +1832,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_cli_b55.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_cli_b55.img.xz",
               "format": "xz",
               "download_size": 477235696,
               "uncompressed_size": 3120579584,
@@ -1857,7 +1857,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_kde_b55.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_kde_b55.img.xz",
               "format": "xz",
               "download_size": 930693728,
               "uncompressed_size": 5029676032,
@@ -1882,7 +1882,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_xfce_b55.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4c-plus/releases/download/20230312-1521/rock-4c-plus_ubuntu_jammy_xfce_b55.img.xz",
               "format": "xz",
               "download_size": 830378284,
               "uncompressed_size": 3875963904,
@@ -1922,7 +1922,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1464324264,
               "uncompressed_size": 8123999232,
@@ -1948,7 +1948,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_4096.img.xz",
               "format": "xz",
               "download_size": 1464089160,
               "uncompressed_size": 10737418240,
@@ -1974,7 +1974,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock4d-20250528/Rock4d-Android14-rkr6-sd-20250527-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/radxa-rock4d-20250528/Rock4d-Android14-rkr6-sd-20250527-gpt.zip",
               "format": "zip",
               "download_size": 1025017147,
               "uncompressed_size": 4337452544,
@@ -1999,7 +1999,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1378574072,
               "uncompressed_size": 7723353088,
@@ -2025,7 +2025,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_4096.img.xz",
               "format": "xz",
               "download_size": 1380430576,
               "uncompressed_size": 10737418240,
@@ -2066,7 +2066,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/rsdk-r4/rock-4se_bookworm_kde_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/rsdk-r4/rock-4se_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1435150288,
               "uncompressed_size": 7973864448,
@@ -2092,7 +2092,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_kde_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_kde_b38.img.xz",
               "format": "xz",
               "download_size": 1417432780,
               "uncompressed_size": 5999997952,
@@ -2118,7 +2118,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android11_Radxa_rk11_20230526/Rock4SE_Android11_rkr11_20230526_gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/Android11_Radxa_rk11_20230526/Rock4SE_Android11_rkr11_20230526_gpt.zip",
               "format": "zip",
               "download_size": 1586470491,
               "uncompressed_size": 4375834112,
@@ -2143,7 +2143,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_cli_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_cli_b38.img.xz",
               "format": "xz",
               "download_size": 282153584,
               "uncompressed_size": 2259788800,
@@ -2169,7 +2169,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_xfce_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/b38/rock-4se_debian_bullseye_xfce_b38.img.xz",
               "format": "xz",
               "download_size": 1138612480,
               "uncompressed_size": 4518241280,
@@ -2195,7 +2195,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_ubuntu_jammy_cli_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/b38/rock-4se_ubuntu_jammy_cli_b38.img.xz",
               "format": "xz",
               "download_size": 581579364,
               "uncompressed_size": 3448890368,
@@ -2221,7 +2221,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_ubuntu_jammy_kde_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/b38/rock-4se_ubuntu_jammy_kde_b38.img.xz",
               "format": "xz",
               "download_size": 1214313156,
               "uncompressed_size": 5999997952,
@@ -2247,7 +2247,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/b38/rock-4se_ubuntu_jammy_xfce_b38.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/b38/rock-4se_ubuntu_jammy_xfce_b38.img.xz",
               "format": "xz",
               "download_size": 962643356,
               "uncompressed_size": 4596134912,
@@ -2273,7 +2273,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_cli_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_cli_b33.img.xz",
               "format": "xz",
               "download_size": 283252620,
               "uncompressed_size": 2021184512,
@@ -2298,7 +2298,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_xfce_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 904578768,
               "uncompressed_size": 3794535424,
@@ -2323,7 +2323,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_ubuntu_jammy_cli_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_ubuntu_jammy_cli_b33.img.xz",
               "format": "xz",
               "download_size": 579793672,
               "uncompressed_size": 3120579584,
@@ -2348,7 +2348,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_ubuntu_jammy_kde_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_ubuntu_jammy_kde_b33.img.xz",
               "format": "xz",
               "download_size": 901108448,
               "uncompressed_size": 5029639168,
@@ -2373,7 +2373,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_ubuntu_jammy_xfce_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_ubuntu_jammy_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 819634480,
               "uncompressed_size": 3875931136,
@@ -2398,7 +2398,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b38 (released Sep 13, 2023), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_kde_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_kde_b33.img.xz",
               "format": "xz",
               "download_size": 1134200724,
               "uncompressed_size": 5632726016,
@@ -2449,7 +2449,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/rsdk-b3/rock-5a_bookworm_kde_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/rsdk-b3/rock-5a_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1545104616,
               "uncompressed_size": 7516189696,
@@ -2475,7 +2475,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_kde_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_kde_b18.img.xz",
               "format": "xz",
               "download_size": 1362775424,
               "uncompressed_size": 5999997952,
@@ -2501,7 +2501,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5a-20241129/Rock5A-Android12-r14-gms-20241129-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/radxa-rock5a-20241129/Rock5A-Android12-r14-gms-20241129-gpt.zip",
               "format": "zip",
               "download_size": 1655113689,
               "uncompressed_size": 6622701056,
@@ -2526,7 +2526,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/rsdk-t3/rock-5a_bookworm_kde_t3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/rsdk-t3/rock-5a_bookworm_kde_t3.output_512.img.xz",
               "format": "xz",
               "download_size": 1471741468,
               "uncompressed_size": 8101913600,
@@ -2552,7 +2552,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_cli_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_cli_b18.img.xz",
               "format": "xz",
               "download_size": 316832268,
               "uncompressed_size": 2529567744,
@@ -2578,7 +2578,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_xfce_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b18/rock-5a_debian_bullseye_xfce_b18.img.xz",
               "format": "xz",
               "download_size": 1135693080,
               "uncompressed_size": 4621796352,
@@ -2604,7 +2604,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_ubuntu_jammy_cli_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b18/rock-5a_ubuntu_jammy_cli_b18.img.xz",
               "format": "xz",
               "download_size": 585041336,
               "uncompressed_size": 3964601344,
@@ -2630,7 +2630,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_ubuntu_jammy_kde_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b18/rock-5a_ubuntu_jammy_kde_b18.img.xz",
               "format": "xz",
               "download_size": 1299505720,
               "uncompressed_size": 5999997952,
@@ -2656,7 +2656,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b18/rock-5a_ubuntu_jammy_xfce_b18.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b18/rock-5a_ubuntu_jammy_xfce_b18.img.xz",
               "format": "xz",
               "download_size": 1079563452,
               "uncompressed_size": 4684469248,
@@ -2682,7 +2682,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_cli_b17.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_cli_b17.img.xz",
               "format": "xz",
               "download_size": 409539680,
               "uncompressed_size": 2537022464,
@@ -2708,7 +2708,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_xfce_b17.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_xfce_b17.img.xz",
               "format": "xz",
               "download_size": 1086529612,
               "uncompressed_size": 4292060160,
@@ -2734,7 +2734,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_cli_b17.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_cli_b17.img.xz",
               "format": "xz",
               "download_size": 856100348,
               "uncompressed_size": 4249637888,
@@ -2760,7 +2760,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_kde_b17.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_kde_b17.img.xz",
               "format": "xz",
               "download_size": 1426241000,
               "uncompressed_size": 5999997952,
@@ -2786,7 +2786,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_xfce_b17.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b17/rock-5a_ubuntu_jammy_xfce_b17.img.xz",
               "format": "xz",
               "download_size": 1179642076,
               "uncompressed_size": 4742517760,
@@ -2812,7 +2812,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_cli_b16.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_cli_b16.img.xz",
               "format": "xz",
               "download_size": 351012892,
               "uncompressed_size": 2075456512,
@@ -2838,7 +2838,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_xfce_b16.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_xfce_b16.img.xz",
               "format": "xz",
               "download_size": 809745128,
               "uncompressed_size": 3872187392,
@@ -2864,7 +2864,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_cli_b16.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_cli_b16.img.xz",
               "format": "xz",
               "download_size": 810822664,
               "uncompressed_size": 3913626624,
@@ -2890,7 +2890,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_kde_b16.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_kde_b16.img.xz",
               "format": "xz",
               "download_size": 1313940832,
               "uncompressed_size": 6086693888,
@@ -2916,7 +2916,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_xfce_b16.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_ubuntu_jammy_xfce_b16.img.xz",
               "format": "xz",
               "download_size": 891888216,
               "uncompressed_size": 4291572736,
@@ -2942,7 +2942,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_kde_b17.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b17/rock-5a_debian_bullseye_kde_b17.img.xz",
               "format": "xz",
               "download_size": 1456315944,
               "uncompressed_size": 5999997952,
@@ -2969,7 +2969,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_kde_b16.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_kde_b16.img.xz",
               "format": "xz",
               "download_size": 1232022552,
               "uncompressed_size": 5702042624,
@@ -3011,7 +3011,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-b5/rock-5b_bookworm_kde_b5.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/rsdk-b5/rock-5b_bookworm_kde_b5.output.img.xz",
               "format": "xz",
               "download_size": 1543453276,
               "uncompressed_size": 7516189696,
@@ -3037,7 +3037,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_kde_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_kde_b39.img.xz",
               "format": "xz",
               "download_size": 1377496964,
               "uncompressed_size": 5999997952,
@@ -3063,7 +3063,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android12_rkr14_20240419/Rock5B_Android12_rkr14_20240419-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/Android12_rkr14_20240419/Rock5B_Android12_rkr14_20240419-gpt.zip",
               "format": "zip",
               "download_size": 865435758,
               "uncompressed_size": 6622701056,
@@ -3088,7 +3088,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-r6/rock-5b_bookworm_kde_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/rsdk-r6/rock-5b_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1432722440,
               "uncompressed_size": 7726969856,
@@ -3114,7 +3114,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_cli_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_cli_b39.img.xz",
               "format": "xz",
               "download_size": 317460212,
               "uncompressed_size": 2529858560,
@@ -3140,7 +3140,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_xfce_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b39/rock-5b_debian_bullseye_xfce_b39.img.xz",
               "format": "xz",
               "download_size": 1026087592,
               "uncompressed_size": 4621992960,
@@ -3166,7 +3166,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_ubuntu_jammy_cli_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b39/rock-5b_ubuntu_jammy_cli_b39.img.xz",
               "format": "xz",
               "download_size": 767106596,
               "uncompressed_size": 3967505408,
@@ -3192,7 +3192,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_ubuntu_jammy_kde_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b39/rock-5b_ubuntu_jammy_kde_b39.img.xz",
               "format": "xz",
               "download_size": 1351229424,
               "uncompressed_size": 5999997952,
@@ -3218,7 +3218,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b39/rock-5b_ubuntu_jammy_xfce_b39.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b39/rock-5b_ubuntu_jammy_xfce_b39.img.xz",
               "format": "xz",
               "download_size": 1113142468,
               "uncompressed_size": 4687356928,
@@ -3244,7 +3244,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_cli_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_cli_b36.img.xz",
               "format": "xz",
               "download_size": 327340988,
               "uncompressed_size": 2219234304,
@@ -3270,7 +3270,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_xfce_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_xfce_b36.img.xz",
               "format": "xz",
               "download_size": 757747840,
               "uncompressed_size": 3915252736,
@@ -3296,7 +3296,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_ubuntu_jammy_cli_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b36/rock-5b_ubuntu_jammy_cli_b36.img.xz",
               "format": "xz",
               "download_size": 931155536,
               "uncompressed_size": 3925885952,
@@ -3322,7 +3322,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_ubuntu_jammy_kde_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b36/rock-5b_ubuntu_jammy_kde_b36.img.xz",
               "format": "xz",
               "download_size": 1402729000,
               "uncompressed_size": 5999997952,
@@ -3348,7 +3348,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_ubuntu_jammy_xfce_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b36/rock-5b_ubuntu_jammy_xfce_b36.img.xz",
               "format": "xz",
               "download_size": 1007463576,
               "uncompressed_size": 4418802688,
@@ -3374,7 +3374,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_cli_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_cli_b33.img.xz",
               "format": "xz",
               "download_size": 402101000,
               "uncompressed_size": 2220917760,
@@ -3400,7 +3400,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_xfce_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 776730536,
               "uncompressed_size": 3883496448,
@@ -3426,7 +3426,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_ubuntu_jammy_cli_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b33/rock-5b_ubuntu_jammy_cli_b33.img.xz",
               "format": "xz",
               "download_size": 765720452,
               "uncompressed_size": 3925885952,
@@ -3452,7 +3452,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_ubuntu_jammy_kde_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b33/rock-5b_ubuntu_jammy_kde_b33.img.xz",
               "format": "xz",
               "download_size": 1304206424,
               "uncompressed_size": 6104294400,
@@ -3478,7 +3478,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_ubuntu_jammy_xfce_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b33/rock-5b_ubuntu_jammy_xfce_b33.img.xz",
               "format": "xz",
               "download_size": 902214880,
               "uncompressed_size": 4305945600,
@@ -3504,7 +3504,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nReason hidden: A newer version, b5 (released Aug 08, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-b3/rock-5b_bookworm_kde_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/rsdk-b3/rock-5b_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1537369880,
               "uncompressed_size": 7516189696,
@@ -3531,7 +3531,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b39 (released Sep 04, 2023), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_kde_b36.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b36/rock-5b_debian_bullseye_kde_b36.img.xz",
               "format": "xz",
               "download_size": 1398969676,
               "uncompressed_size": 5746553856,
@@ -3558,7 +3558,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b39 (released Sep 04, 2023), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_kde_b33.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b/releases/download/b33/rock-5b_debian_bullseye_kde_b33.img.xz",
               "format": "xz",
               "download_size": 1277789220,
               "uncompressed_size": 5716759552,
@@ -3600,7 +3600,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b-plus/releases/download/rsdk-r7/rock-5b-plus_bookworm_kde_r7.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b-plus/releases/download/rsdk-r7/rock-5b-plus_bookworm_kde_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1428295552,
               "uncompressed_size": 7726932992,
@@ -3626,7 +3626,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android12-radxa-20240708/Rock5BPlus-Android12-rkr14-SD-or-eMMC-20240705-1-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/android12-radxa-20240708/Rock5BPlus-Android12-rkr14-SD-or-eMMC-20240705-1-gpt.zip",
               "format": "zip",
               "download_size": 868054720,
               "uncompressed_size": 6622701056,
@@ -3651,7 +3651,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nReason hidden: A newer version, r7 (released Jul 24, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5b-plus/releases/download/rsdk-b2/rock-5b-plus_bookworm_kde_b2.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5b-plus/releases/download/rsdk-b2/rock-5b-plus_bookworm_kde_b2.output.img.xz",
               "format": "xz",
               "download_size": 1543506128,
               "uncompressed_size": 7516189696,
@@ -3693,7 +3693,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-b1/rock-5c_bookworm_kde_b1.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5c/releases/download/rsdk-b1/rock-5c_bookworm_kde_b1.output.img.xz",
               "format": "xz",
               "download_size": 1547352448,
               "uncompressed_size": 7516189696,
@@ -3719,7 +3719,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-b1/rock-5c_bookworm_cli_b1.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5c/releases/download/rsdk-b1/rock-5c_bookworm_cli_b1.output.img.xz",
               "format": "xz",
               "download_size": 757179348,
               "uncompressed_size": 4860060672,
@@ -3745,7 +3745,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5c-20240620/ROCK5C_Android12_20240903_gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/radxa-rock5c-20240620/ROCK5C_Android12_20240903_gpt.zip",
               "format": "zip",
               "download_size": 815837830,
               "uncompressed_size": 6633278464,
@@ -3770,7 +3770,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_kde_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1434444312,
               "uncompressed_size": 7789229056,
@@ -3796,7 +3796,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_cli_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5c/releases/download/rsdk-r3/rock-5c_bookworm_cli_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 741466484,
               "uncompressed_size": 4641739776,
@@ -3822,7 +3822,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5c/releases/download/b2/rock-5c_debian_bullseye_kde_b2.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5c/releases/download/b2/rock-5c_debian_bullseye_kde_b2.img.xz",
               "format": "xz",
               "download_size": 1461264044,
               "uncompressed_size": 5999997952,
@@ -3863,7 +3863,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5t/releases/download/rsdk-r7/rock-5t_bookworm_kde_r7.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5t/releases/download/rsdk-r7/rock-5t_bookworm_kde_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1428204648,
               "uncompressed_size": 7728280576,
@@ -3889,7 +3889,7 @@
                 "en": "Official Android image"
               },
               "pic_url": "https://radxa.com/support/android-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/radxa-rock5t-20250226/Rock5T-Android12-rk14-20250226-gpt.zip",
+              "download_url": "https://github.com/radxa/manifests/releases/download/radxa-rock5t-20250226/Rock5T-Android12-rk14-20250226-gpt.zip",
               "format": "zip",
               "download_size": 868102145,
               "uncompressed_size": 6622701056,
@@ -3914,7 +3914,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5t/releases/download/rsdk-r8/rock-5t_bookworm_kde_r8.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5t/releases/download/rsdk-r8/rock-5t_bookworm_kde_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 1423854820,
               "uncompressed_size": 7711265792,
@@ -3955,7 +3955,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-b3/rock-5-itx_bookworm_kde_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5-itx/releases/download/rsdk-b3/rock-5-itx_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1551542480,
               "uncompressed_size": 7516189696,
@@ -3981,7 +3981,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
               "format": "xz",
               "download_size": 1429205036,
               "uncompressed_size": 5999997952,
@@ -4007,7 +4007,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-r4/rock-5-itx_bookworm_kde_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5-itx/releases/download/rsdk-r4/rock-5-itx_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1431589240,
               "uncompressed_size": 7726932992,
@@ -4048,7 +4048,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-b3/rock-5-itx_bookworm_kde_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5-itx/releases/download/rsdk-b3/rock-5-itx_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1551542480,
               "uncompressed_size": 7516189696,
@@ -4074,7 +4074,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5-itx/releases/download/b6/rock-5-itx_debian_bullseye_kde_b6.img.xz",
               "format": "xz",
               "download_size": 1429205036,
               "uncompressed_size": 5999997952,
@@ -4100,7 +4100,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-5-itx/releases/download/rsdk-r4/rock-5-itx_bookworm_kde_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-5-itx/releases/download/rsdk-r4/rock-5-itx_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1431589240,
               "uncompressed_size": 7726932992,
@@ -4151,7 +4151,7 @@
                 "en": "Debian 10 (Buster) server edition without a desktop."
               },
               "pic_url": "https://radxa.com/support/debian-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",
+              "download_url": "https://github.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",
               "format": "gz",
               "download_size": 407391888,
               "uncompressed_size": 2000000000,
@@ -4191,7 +4191,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/rsdk-r1/rock-pi-s_bookworm_cli_r1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-s/releases/download/rsdk-r1/rock-pi-s_bookworm_cli_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 339401124,
               "uncompressed_size": 2964808704,
@@ -4217,7 +4217,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_cli_b40.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_cli_b40.img.xz",
               "format": "xz",
               "download_size": 327228228,
               "uncompressed_size": 2682663936,
@@ -4243,7 +4243,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_kde_b40.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_debian_bookworm_kde_b40.img.xz",
               "format": "xz",
               "download_size": 1411990664,
               "uncompressed_size": 5999997952,
@@ -4269,7 +4269,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_ubuntu_jammy_cli_b40.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_ubuntu_jammy_cli_b40.img.xz",
               "format": "xz",
               "download_size": 697644884,
               "uncompressed_size": 4012401664,
@@ -4295,7 +4295,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_ubuntu_jammy_kde_b40.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-pi-s/releases/download/b40/rock-pi-s_ubuntu_jammy_kde_b40.img.xz",
               "format": "xz",
               "download_size": 1330032784,
               "uncompressed_size": 5999997952,
@@ -4336,7 +4336,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/rsdk-r1/rock-s0_bookworm_cli_r1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-s0/releases/download/rsdk-r1/rock-s0_bookworm_cli_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 338457836,
               "uncompressed_size": 2956964864,
@@ -4362,7 +4362,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b6/rock-s0_debian_bookworm_cli_b6.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-s0/releases/download/b6/rock-s0_debian_bookworm_cli_b6.img.xz",
               "format": "xz",
               "download_size": 288176336,
               "uncompressed_size": 2527986688,
@@ -4388,7 +4388,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_kde_b5.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_kde_b5.img.xz",
               "format": "xz",
               "download_size": 1381986256,
               "uncompressed_size": 5999997952,
@@ -4414,7 +4414,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_cli_b5.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_cli_b5.img.xz",
               "format": "xz",
               "download_size": 614753068,
               "uncompressed_size": 3637601280,
@@ -4440,7 +4440,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_kde_b5.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_kde_b5.img.xz",
               "format": "xz",
               "download_size": 1258614640,
               "uncompressed_size": 5999997952,
@@ -4466,7 +4466,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, r1 (released Oct 27, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_cli_b5.img.xz",
+              "download_url": "https://github.com/radxa-build/rock-s0/releases/download/b5/rock-s0_debian_bookworm_cli_b5.img.xz",
               "format": "xz",
               "download_size": 282181544,
               "uncompressed_size": 2527974400,
@@ -4518,7 +4518,7 @@
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1582866836,
               "uncompressed_size": 6003352576,
@@ -4544,7 +4544,7 @@
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_4096.img.xz",
               "format": "xz",
               "download_size": 1578528436,
               "uncompressed_size": 10737418240,
@@ -4570,7 +4570,7 @@
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nReason hidden: A newer version, r2 (released Feb 14, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r1/radxa-dragon-q6a_noble_gnome_r1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r1/radxa-dragon-q6a_noble_gnome_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1571361548,
               "uncompressed_size": 5992752128,
@@ -4597,7 +4597,7 @@
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nReason hidden: A newer version, r2 (released Feb 14, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r1/radxa-dragon-q6a_noble_gnome_r1.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r1/radxa-dragon-q6a_noble_gnome_r1.output_4096.img.xz",
               "format": "xz",
               "download_size": 1572462556,
               "uncompressed_size": 10737418240,
@@ -4639,7 +4639,7 @@
                 "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 2098962996,
               "uncompressed_size": 5368709120,
@@ -4665,7 +4665,7 @@
                 "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_resolute_gnome_r8.output_4096.img.xz",
               "format": "xz",
               "download_size": 2100260004,
               "uncompressed_size": 5368709120,
@@ -4691,7 +4691,7 @@
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 2008946212,
               "uncompressed_size": 5368709120,
@@ -4717,7 +4717,7 @@
                 "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_4096.img.xz",
               "format": "xz",
               "download_size": 2007249776,
               "uncompressed_size": 5368709120,
@@ -4743,7 +4743,7 @@
                 "en": "Based on Debian 13 (Trixie) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_trixie_gnome_r8.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_trixie_gnome_r8.output_512.img.xz",
               "format": "xz",
               "download_size": 1900914480,
               "uncompressed_size": 5368709120,
@@ -4769,7 +4769,7 @@
                 "en": "Based on Debian 13 (Trixie) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_trixie_gnome_r8.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_trixie_gnome_r8.output_4096.img.xz",
               "format": "xz",
               "download_size": 1900644148,
               "uncompressed_size": 5368709120,
@@ -4795,7 +4795,7 @@
                 "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1821963876,
               "uncompressed_size": 6440563712,
@@ -4821,7 +4821,7 @@
                 "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_4096.img.xz",
               "format": "xz",
               "download_size": 1822210092,
               "uncompressed_size": 10737418240,
@@ -4872,7 +4872,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1844674232,
               "uncompressed_size": 9352803328,
@@ -4898,7 +4898,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_4096.img.xz",
               "format": "xz",
               "download_size": 1842921852,
               "uncompressed_size": 10737418240,
@@ -4924,7 +4924,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1464154996,
               "uncompressed_size": 8540513280,
@@ -4950,7 +4950,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_4096.img.xz",
               "format": "xz",
               "download_size": 1464708552,
               "uncompressed_size": 10737418240,
@@ -4991,7 +4991,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
               "format": "xz",
               "download_size": 1844674232,
               "uncompressed_size": 9352803328,
@@ -5017,7 +5017,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_4096.img.xz",
               "format": "xz",
               "download_size": 1842921852,
               "uncompressed_size": 10737418240,
@@ -5043,7 +5043,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1464154996,
               "uncompressed_size": 8540513280,
@@ -5069,7 +5069,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-t5/radxa-orion-cix-p1_bookworm_gnome_t5.output_4096.img.xz",
               "format": "xz",
               "download_size": 1464708552,
               "uncompressed_size": 10737418240,
@@ -5120,7 +5120,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_kde_r7.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_kde_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 1113315016,
               "uncompressed_size": 6644642816,
@@ -5146,7 +5146,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_cli_r7.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-r7/radxa-cubie-a5e_bullseye_cli_r7.output_512.img.xz",
               "format": "xz",
               "download_size": 500889824,
               "uncompressed_size": 3791561728,
@@ -5172,7 +5172,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-b1/radxa-cubie-a5e_bullseye_kde_b1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-b1/radxa-cubie-a5e_bullseye_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1143530708,
               "uncompressed_size": 6773441536,
@@ -5198,7 +5198,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_kde_t11.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_kde_t11.output_512.img.xz",
               "format": "xz",
               "download_size": 1298223104,
               "uncompressed_size": 7399777280,
@@ -5224,7 +5224,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_cli_t11.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cubie-a5e/releases/download/rsdk-t11/radxa-cubie-a5e_trixie_cli_t11.output_512.img.xz",
               "format": "xz",
               "download_size": 593741716,
               "uncompressed_size": 4103013376,
@@ -5265,7 +5265,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 1287675896,
               "uncompressed_size": 7352189952,
@@ -5291,7 +5291,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_4096.img.xz",
               "format": "xz",
               "download_size": 1280691996,
               "uncompressed_size": 10737418240,
@@ -5317,7 +5317,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 629036368,
               "uncompressed_size": 4246406144,
@@ -5343,7 +5343,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
               "format": "xz",
               "download_size": 628950196,
               "uncompressed_size": 10737418240,
@@ -5369,7 +5369,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1139694596,
               "uncompressed_size": 6776878080,
@@ -5396,7 +5396,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_4096.img.xz",
               "format": "xz",
               "download_size": 1138328040,
               "uncompressed_size": 10737418240,
@@ -5438,7 +5438,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 629036368,
               "uncompressed_size": 4246406144,
@@ -5464,7 +5464,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
               "format": "xz",
               "download_size": 628950196,
               "uncompressed_size": 10737418240,
@@ -5490,7 +5490,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 525687724,
               "uncompressed_size": 3797697536,
@@ -5517,7 +5517,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_4096.img.xz",
               "format": "xz",
               "download_size": 524764632,
               "uncompressed_size": 10737418240,
@@ -5559,7 +5559,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 1287675896,
               "uncompressed_size": 7352189952,
@@ -5585,7 +5585,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_4096.img.xz",
               "format": "xz",
               "download_size": 1280691996,
               "uncompressed_size": 10737418240,
@@ -5611,7 +5611,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_512.img.xz",
               "format": "xz",
               "download_size": 629036368,
               "uncompressed_size": 4246406144,
@@ -5637,7 +5637,7 @@
                 "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
               "format": "xz",
               "download_size": 628950196,
               "uncompressed_size": 10737418240,
@@ -5663,7 +5663,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1139694596,
               "uncompressed_size": 6776878080,
@@ -5690,7 +5690,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_4096.img.xz",
               "format": "xz",
               "download_size": 1138328040,
               "uncompressed_size": 10737418240,
@@ -5742,7 +5742,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero/releases/download/b23/radxa-zero_debian_bullseye_kde_b23.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero/releases/download/b23/radxa-zero_debian_bullseye_kde_b23.img.xz",
               "format": "xz",
               "download_size": 1015056940,
               "uncompressed_size": 5007070208,
@@ -5768,7 +5768,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero/releases/download/rsdk-t4/radxa-zero_trixie_kde_t4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero/releases/download/rsdk-t4/radxa-zero_trixie_kde_t4.output_512.img.xz",
               "format": "xz",
               "download_size": 1346368980,
               "uncompressed_size": 7546389504,
@@ -5809,7 +5809,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/rsdk-r2/radxa-zero-2pro_trixie_kde_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero-2pro/releases/download/rsdk-r2/radxa-zero-2pro_trixie_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1341224088,
               "uncompressed_size": 7546446848,
@@ -5835,7 +5835,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_cli_b32.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_cli_b32.img.xz",
               "format": "xz",
               "download_size": 311820256,
               "uncompressed_size": 2389689344,
@@ -5861,7 +5861,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_kde_b32.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_debian_bookworm_kde_b32.img.xz",
               "format": "xz",
               "download_size": 1394266692,
               "uncompressed_size": 6000014336,
@@ -5887,7 +5887,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_ubuntu_jammy_cli_b32.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_ubuntu_jammy_cli_b32.img.xz",
               "format": "xz",
               "download_size": 699012812,
               "uncompressed_size": 3611513856,
@@ -5913,7 +5913,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_ubuntu_jammy_kde_b32.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero-2pro/releases/download/b32/radxa-zero-2pro_ubuntu_jammy_kde_b32.img.xz",
               "format": "xz",
               "download_size": 1271484252,
               "uncompressed_size": 6000014336,
@@ -5954,7 +5954,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1454086428,
               "uncompressed_size": 8074662912,
@@ -5980,7 +5980,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/b6/radxa-zero3_debian_bullseye_xfce_b6.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero3/releases/download/b6/radxa-zero3_debian_bullseye_xfce_b6.img.xz",
               "format": "xz",
               "download_size": 1247094508,
               "uncompressed_size": 4858557440,
@@ -6021,7 +6021,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero3/releases/download/rsdk-b1/radxa-zero3_bookworm_kde_b1.output_512.img.xz",
               "format": "xz",
               "download_size": 1454086428,
               "uncompressed_size": 8074662912,
@@ -6047,7 +6047,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-zero3/releases/download/b6/radxa-zero3_debian_bullseye_xfce_b6.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-zero3/releases/download/b6/radxa-zero3_debian_bullseye_xfce_b6.img.xz",
               "format": "xz",
               "download_size": 1247094508,
               "uncompressed_size": 4858557440,
@@ -6098,7 +6098,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/rsdk-r2/radxa-cm3-io_bookworm_kde_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/rsdk-r2/radxa-cm3-io_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1389234536,
               "uncompressed_size": 7671968768,
@@ -6124,7 +6124,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/rsdk-r2/radxa-cm3-rpi-cm4-io_bookworm_kde_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/rsdk-r2/radxa-cm3-rpi-cm4-io_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1385022920,
               "uncompressed_size": 7671903232,
@@ -6150,7 +6150,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_cli_b27.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_cli_b27.img.xz",
               "format": "xz",
               "download_size": 325032904,
               "uncompressed_size": 2386723840,
@@ -6176,7 +6176,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_kde_b27.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_kde_b27.img.xz",
               "format": "xz",
               "download_size": 1465219440,
               "uncompressed_size": 5999997952,
@@ -6202,7 +6202,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_xfce_b27.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_debian_bullseye_xfce_b27.img.xz",
               "format": "xz",
               "download_size": 1230692756,
               "uncompressed_size": 4961510400,
@@ -6228,7 +6228,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_cli_b27.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_cli_b27.img.xz",
               "format": "xz",
               "download_size": 695524532,
               "uncompressed_size": 3984323584,
@@ -6254,7 +6254,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_xfce_b27.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_xfce_b27.img.xz",
               "format": "xz",
               "download_size": 1122727816,
               "uncompressed_size": 4808856576,
@@ -6280,7 +6280,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_cli_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_cli_b15.img.xz",
               "format": "xz",
               "download_size": 315773040,
               "uncompressed_size": 2387416064,
@@ -6306,7 +6306,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_kde_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_kde_b15.img.xz",
               "format": "xz",
               "download_size": 1471497236,
               "uncompressed_size": 5999997952,
@@ -6332,7 +6332,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_xfce_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_debian_bullseye_xfce_b15.img.xz",
               "format": "xz",
               "download_size": 1205290824,
               "uncompressed_size": 4796670976,
@@ -6358,7 +6358,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_cli_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_cli_b15.img.xz",
               "format": "xz",
               "download_size": 673981060,
               "uncompressed_size": 3966014464,
@@ -6384,7 +6384,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_kde_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_kde_b15.img.xz",
               "format": "xz",
               "download_size": 1321834728,
               "uncompressed_size": 5999997952,
@@ -6410,7 +6410,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15.img.xz",
               "format": "xz",
               "download_size": 1159040324,
               "uncompressed_size": 4795659264,
@@ -6436,7 +6436,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_cli_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_cli_b25.img.xz",
               "format": "xz",
               "download_size": 373581904,
               "uncompressed_size": 2387387392,
@@ -6462,7 +6462,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_kde_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_kde_b25.img.xz",
               "format": "xz",
               "download_size": 1358655968,
               "uncompressed_size": 5999997952,
@@ -6488,7 +6488,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_xfce_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_debian_bullseye_xfce_b25.img.xz",
               "format": "xz",
               "download_size": 1148341824,
               "uncompressed_size": 4796609536,
@@ -6514,7 +6514,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_cli_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_cli_b25.img.xz",
               "format": "xz",
               "download_size": 721421512,
               "uncompressed_size": 3965993984,
@@ -6540,7 +6540,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_kde_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_kde_b25.img.xz",
               "format": "xz",
               "download_size": 1347495080,
               "uncompressed_size": 5999997952,
@@ -6566,7 +6566,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_xfce_b25.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b25/radxa-cm3-io_ubuntu_jammy_xfce_b25.img.xz",
               "format": "xz",
               "download_size": 1145617932,
               "uncompressed_size": 4795618304,
@@ -6592,7 +6592,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_cli_b24.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_cli_b24.img.xz",
               "format": "xz",
               "download_size": 414144340,
               "uncompressed_size": 2386523136,
@@ -6618,7 +6618,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_kde_b24.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_kde_b24.img.xz",
               "format": "xz",
               "download_size": 1364317612,
               "uncompressed_size": 5999997952,
@@ -6644,7 +6644,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_xfce_b24.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_debian_bullseye_xfce_b24.img.xz",
               "format": "xz",
               "download_size": 1148208092,
               "uncompressed_size": 4784059392,
@@ -6670,7 +6670,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_cli_b24.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_cli_b24.img.xz",
               "format": "xz",
               "download_size": 769255088,
               "uncompressed_size": 3962336256,
@@ -6696,7 +6696,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_kde_b24.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_kde_b24.img.xz",
               "format": "xz",
               "download_size": 1326322716,
               "uncompressed_size": 5999997952,
@@ -6722,7 +6722,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_xfce_b24.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_xfce_b24.img.xz",
               "format": "xz",
               "download_size": 1177003824,
               "uncompressed_size": 4786918400,
@@ -6748,7 +6748,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_kde_b27.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b27/radxa-cm3-io_ubuntu_jammy_kde_b27.img.xz",
               "format": "xz",
               "download_size": 1283293408,
               "uncompressed_size": 5999997952,
@@ -6790,7 +6790,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/rsdk-r2/radxa-cm3i-io_bookworm_kde_r2.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3i-io/releases/download/rsdk-r2/radxa-cm3i-io_bookworm_kde_r2.output_512.img.xz",
               "format": "xz",
               "download_size": 1410649020,
               "uncompressed_size": 7615099904,
@@ -6816,7 +6816,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",
               "format": "xz",
               "download_size": 1015240900,
               "uncompressed_size": 4925256704,
@@ -6857,7 +6857,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-r3/radxa-cm3j-rpi-cm4-io_bookworm_kde_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-r3/radxa-cm3j-rpi-cm4-io_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1409457760,
               "uncompressed_size": 7620912128,
@@ -6883,7 +6883,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-b2/radxa-cm3j-rpi-cm4-io_bullseye_xfce_b2.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm3j-rpi-cm4-io/releases/download/rsdk-b2/radxa-cm3j-rpi-cm4-io_bullseye_xfce_b2.output.img.xz",
               "format": "xz",
               "download_size": 1044118532,
               "uncompressed_size": 5183968256,
@@ -6924,7 +6924,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1464324264,
               "uncompressed_size": 8123999232,
@@ -6950,7 +6950,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_4096.img.xz",
               "format": "xz",
               "download_size": 1464089160,
               "uncompressed_size": 10737418240,
@@ -6976,7 +6976,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1378574072,
               "uncompressed_size": 7723353088,
@@ -7002,7 +7002,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_4096.img.xz",
               "format": "xz",
               "download_size": 1380430576,
               "uncompressed_size": 10737418240,
@@ -7043,7 +7043,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_kde_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1540579644,
               "uncompressed_size": 7516189696,
@@ -7069,7 +7069,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 750630092,
               "uncompressed_size": 4825928704,
@@ -7095,7 +7095,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_kde_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_kde_b3.output.img.xz",
               "format": "xz",
               "download_size": 1509470828,
               "uncompressed_size": 7516189696,
@@ -7121,7 +7121,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 723275440,
               "uncompressed_size": 4749440000,
@@ -7147,7 +7147,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_kde_r5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_kde_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 1432465208,
               "uncompressed_size": 7726957568,
@@ -7173,7 +7173,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 731555040,
               "uncompressed_size": 4707136512,
@@ -7199,7 +7199,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_kde_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_kde_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 1406292952,
               "uncompressed_size": 7777637376,
@@ -7225,7 +7225,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 701058688,
               "uncompressed_size": 4625835008,
@@ -7266,7 +7266,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-b3/radxa-cm5-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 750630092,
               "uncompressed_size": 4825928704,
@@ -7292,7 +7292,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-b3/radxa-cm5-rpi-cm4-io_bookworm_cli_b3.output.img.xz",
               "format": "xz",
               "download_size": 723275440,
               "uncompressed_size": 4749440000,
@@ -7318,7 +7318,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
               "format": "xz",
               "download_size": 731555040,
               "uncompressed_size": 4707136512,
@@ -7344,7 +7344,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-cm5-rpi-cm4-io/releases/download/rsdk-r4/radxa-cm5-rpi-cm4-io_bookworm_cli_r4.output_512.img.xz",
               "format": "xz",
               "download_size": 701058688,
               "uncompressed_size": 4625835008,
@@ -7395,7 +7395,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_512.img.xz",
               "format": "xz",
               "download_size": 1464324264,
               "uncompressed_size": 8123999232,
@@ -7421,7 +7421,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-r6/radxa-rk3576_bookworm_kde_r6.output_4096.img.xz",
               "format": "xz",
               "download_size": 1464089160,
               "uncompressed_size": 10737418240,
@@ -7447,7 +7447,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_512.img.xz",
               "format": "xz",
               "download_size": 1378574072,
               "uncompressed_size": 7723353088,
@@ -7473,7 +7473,7 @@
                 "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_4096.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3576/releases/download/rsdk-t5/radxa-rk3576_trixie_kde_t5.output_4096.img.xz",
               "format": "xz",
               "download_size": 1380430576,
               "uncompressed_size": 10737418240,
@@ -7514,7 +7514,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-b2/radxa-nx5-io_bookworm_kde_b2.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-nx5-io/releases/download/rsdk-b2/radxa-nx5-io_bookworm_kde_b2.output.img.xz",
               "format": "xz",
               "download_size": 1550395592,
               "uncompressed_size": 7516189696,
@@ -7540,7 +7540,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/rsdk-r3/radxa-nx5-io_bookworm_kde_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-nx5-io/releases/download/rsdk-r3/radxa-nx5-io_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1431037736,
               "uncompressed_size": 7749706752,
@@ -7566,7 +7566,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_cli_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_cli_b15.img.xz",
               "format": "xz",
               "download_size": 317211240,
               "uncompressed_size": 2376422400,
@@ -7592,7 +7592,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_kde_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_debian_bullseye_kde_b15.img.xz",
               "format": "xz",
               "download_size": 1460473904,
               "uncompressed_size": 5999997952,
@@ -7618,7 +7618,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_ubuntu_jammy_cli_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_ubuntu_jammy_cli_b15.img.xz",
               "format": "xz",
               "download_size": 660212708,
               "uncompressed_size": 3953247232,
@@ -7644,7 +7644,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_ubuntu_jammy_kde_b15.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-nx5-io/releases/download/b15/radxa-nx5-io_ubuntu_jammy_kde_b15.img.xz",
               "format": "xz",
               "download_size": 1276118232,
               "uncompressed_size": 5999997952,
@@ -7696,7 +7696,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_cli_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_cli_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 755263388,
               "uncompressed_size": 4862845952,
@@ -7737,7 +7737,7 @@
                 "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-rk3528/releases/download/rsdk-r3/radxa-rk3528_bookworm_kde_r3.output_512.img.xz",
               "format": "xz",
               "download_size": 1442176716,
               "uncompressed_size": 7972189184,
@@ -7778,7 +7778,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/rsdk-b1/radxa-e25_bullseye_cli_b1.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/rsdk-b1/radxa-e25_bullseye_cli_b1.output.img.xz",
               "format": "xz",
               "download_size": 679037556,
               "uncompressed_size": 4235408384,
@@ -7804,7 +7804,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/rsdk-t4/radxa-e25_bookworm_cli_t4.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/rsdk-t4/radxa-e25_bookworm_cli_t4.output.img.xz",
               "format": "xz",
               "download_size": 857726256,
               "uncompressed_size": 4713800704,
@@ -7830,7 +7830,7 @@
                 "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_xfce_b21.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_xfce_b21.img.xz",
               "format": "xz",
               "download_size": 1042777860,
               "uncompressed_size": 4916790272,
@@ -7856,7 +7856,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_ubuntu_jammy_cli_b21.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_ubuntu_jammy_cli_b21.img.xz",
               "format": "xz",
               "download_size": 643501548,
               "uncompressed_size": 3960218624,
@@ -7882,7 +7882,7 @@
                 "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop.\nReason hidden: The release notes say the desktop does not work in this build. Use Radxa OS instead."
               },
               "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_ubuntu_jammy_xfce_b21.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_ubuntu_jammy_xfce_b21.img.xz",
               "format": "xz",
               "download_size": 1089389620,
               "uncompressed_size": 4790703104,
@@ -7909,7 +7909,7 @@
                 "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, b1 (released Aug 26, 2024), is available. Use the newer version when possible."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_cli_b21.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_cli_b21.img.xz",
               "format": "xz",
               "download_size": 308683816,
               "uncompressed_size": 2341737472,
@@ -7951,7 +7951,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e52c/releases/download/rsdk-b4/radxa-e52c_bookworm_cli_b4.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e52c/releases/download/rsdk-b4/radxa-e52c_bookworm_cli_b4.output.img.xz",
               "format": "xz",
               "download_size": 723284628,
               "uncompressed_size": 4753716224,
@@ -7977,7 +7977,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console.\nTest build. Use only when instructed by Radxa support."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e52c/releases/download/rsdk-t3/radxa-e52c_bookworm_cli_t3.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e52c/releases/download/rsdk-t3/radxa-e52c_bookworm_cli_t3.output.img.xz",
               "format": "xz",
               "download_size": 739329156,
               "uncompressed_size": 4815062016,
@@ -8018,7 +8018,7 @@
                 "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
               },
               "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-              "download_url": "https://gate.radxa.com/radxa-build/radxa-e54c/releases/download/rsdk-b2/radxa-e54c_bookworm_cli_b2.output.img.xz",
+              "download_url": "https://github.com/radxa-build/radxa-e54c/releases/download/rsdk-b2/radxa-e54c_bookworm_cli_b2.output.img.xz",
               "format": "xz",
               "download_size": 864507016,
               "uncompressed_size": 4762297344,
