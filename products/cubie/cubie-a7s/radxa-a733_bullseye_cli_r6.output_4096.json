@@ -1,0 +1,27 @@
+{
+    "id": "radxa-a733_bullseye_cli_r6.output_4096",
+    "image_version": "r6",
+    "name": {
+        "zh_CN": "Radxa OS 命令行版（UFS）",
+        "en": "Radxa OS CLI (UFS)"
+    },
+    "desc": {
+        "zh_CN": "基于 Debian 11（Bullseye），不含桌面，适合通过 SSH 或串口使用。\n适用于 UFS 等 4096 字节扇区的存储；写入 SD 卡、eMMC 或 U 盘请选择不带 UFS 标记的版本。\n隐藏原因：已有更新版本 r9（2026年11月30日发布），请优先使用新版本。",
+        "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
+    },
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_4096.img.xz",
+    "format": "xz",
+    "download_size": 524764632,
+    "uncompressed_size": 10737418240,
+    "download_sha256": "5aea80c86e78c23e88e8d535a50515ed5b12a32fa8882542efbf9835587bc504",
+    "uncompressed_sha256": "bd5af371950105100c252d7bc79a9a4ae777b0da6314450777901f1c77e00306",
+    "time": "2026-04-30T15:59:50Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "is_hide": true,
+    "custom_version": 1,
+    "sort": 1
+}

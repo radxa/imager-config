@@ -1,0 +1,26 @@
+{
+    "id": "radxa-dragon-q6a_noble_gnome_r2.output_4096",
+    "image_version": "r2",
+    "name": {
+        "zh_CN": "Radxa OS 桌面版（UFS）",
+        "en": "Radxa OS Desktop (UFS)"
+    },
+    "desc": {
+        "zh_CN": "基于 Ubuntu 24.04 LTS（Noble），使用 GNOME 桌面。\n适用于 UFS 等 4096 字节扇区的存储；写入 SD 卡、eMMC 或 U 盘请选择不带 UFS 标记的版本。",
+        "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
+    },
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_4096.img.xz",
+    "format": "xz",
+    "download_size": 1578528436,
+    "uncompressed_size": 10737418240,
+    "download_sha256": "c83ce7f610104f6c0185f88bf10c405acb995f46e95a9c94419065db0cf964cb",
+    "uncompressed_sha256": "0295d2a4cc5aa9a68c6d098cb9db740e1b28c5337ddaf8266d92ac07bf47bc41",
+    "time": "2026-02-14T08:14:03Z",
+    "recommended": false,
+    "is_test": false,
+    "is_collapsed": false,
+    "deprecated": false,
+    "custom_version": 1,
+    "sort": 3
+}

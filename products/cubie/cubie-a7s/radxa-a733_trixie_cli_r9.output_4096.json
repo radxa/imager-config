@@ -1,0 +1,26 @@
+{
+    "id": "radxa-a733_trixie_cli_r9.output_4096",
+    "image_version": "r9",
+    "name": {
+        "zh_CN": "Radxa OS 命令行版（UFS）",
+        "en": "Radxa OS CLI (UFS)"
+    },
+    "desc": {
+        "zh_CN": "基于 Debian 13（Trixie），不含桌面，适合通过 SSH 或串口使用。\n适用于 UFS 等 4096 字节扇区的存储；写入 SD 卡、eMMC 或 U 盘请选择不带 UFS 标记的版本。",
+        "en": "Based on Debian 13 (Trixie) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
+    },
+    "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
+    "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_cli_r9.output_4096.img.xz",
+    "format": "xz",
+    "download_size": 628950196,
+    "uncompressed_size": 10737418240,
+    "download_sha256": "b05504679ccb4d09bcbb8cafc2ef8dea9c6d7f355329181f5a2f99d15b25a5d4",
+    "uncompressed_sha256": "cc5b07cc0623dd75c88d7412ccaa5005a237e42d7793113260ee56bb6e3c9bbb",
+    "time": "2026-11-30T08:07:20Z",
+    "recommended": false,
+    "is_test": true,
+    "is_collapsed": true,
+    "deprecated": false,
+    "custom_version": 1,
+    "sort": 3
+}
