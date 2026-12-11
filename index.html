@@ -1,15 +1,1200 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN" data-theme-pref="auto" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Radxa Imager</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f0f0f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+  <title>Radxa Imager — Radxa 启动盘制作工具</title>
+  <meta name="description" content="为 Radxa 开发板选择系统、写入 SD 卡、U 盘或 NVMe 等介质的官方桌面工具。">
+  <link rel="icon" href="assets/radxa-imager-icon.svg" type="image/svg+xml">
+  <script>
+    // Apply the saved theme before first paint so the page never flashes the wrong palette.
+    (() => {
+      let pref = 'auto';
+      try { pref = localStorage.getItem('radxa-imager-theme') || 'auto'; } catch {}
+      if (!['auto', 'light', 'dark'].includes(pref)) pref = 'auto';
+      const dark = pref === 'dark' || (pref === 'auto' && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.themePref = pref;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <style>
+    /* Colors follow app/qml/components/Theme.qml. */
+    :root {
+      color-scheme: light;
+      --bg: #f0f0f0;                 /* backgroundColor */
+      --surface: #f8fcf5;            /* secondaryBgColorNormal: cards */
+      --surface-muted: #edf8e5;      /* secondaryBgColorHover */
+      --text: #000000;               /* mainTextColor */
+      --muted: #6e6e73;
+      --border: #dcdcdc;
+      --accent: #74bc1f;             /* primaryBgColorNormal */
+      --accent-hover: #66a61b;
+      --accent-pressed: #599018;
+      --accent-text: #ffffff;
+      --accent-soft: #edf8e5;
+      --btn2-bg: #f8fcf5;            /* secondary button */
+      --btn2-bg-hover: #edf8e5;
+      --btn2-bg-pressed: #e1f2d7;
+      --btn2-border: #c2e8a0;
+      --btn2-border-hover: #a4e459;
+      --btn2-text: #74bc1f;
+      --btn2-text-hover: #66a61b;
+      --warn: #e6a23c;               /* warningColor */
+      --warn-soft: #fdf3e3;
+      --shadow: 0 20px 50px rgb(0 0 0 / 8%);
+      --window-dot: rgb(0 0 0 / 14%);
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #1e1e1e;
+      --surface: #1e251a;
+      --surface-muted: #252e1f;
+      --text: #ffffff;
+      --muted: #a1a1a6;
+      --border: #333a2f;
+      --accent-hover: #85cc2d;
+      --accent-pressed: #66a61b;
+      --accent-soft: #252e1f;
+      --btn2-bg: #1e251a;
+      --btn2-bg-hover: #252e1f;
+      --btn2-bg-pressed: #2a3523;
+      --btn2-border: #5a7a4a;
+      --btn2-border-hover: #74bc1f;
+      --btn2-text: #c2e8a0;
+      --btn2-text-hover: #d5f0b8;
+      --warn-soft: #3a2e1a;
+      --shadow: 0 20px 60px rgb(0 0 0 / 45%);
+      --window-dot: rgb(255 255 255 / 18%);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      min-width: 320px;
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3 { text-wrap: balance; }
+    p, li, .tour-tab span { text-wrap: pretty; }
+    button { font: inherit; cursor: pointer; }
+
+    :focus-visible {
+      outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
+      outline-offset: 3px;
+      border-radius: 8px;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -60px;
+      z-index: 20;
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      color: var(--accent-text);
+      background: var(--accent);
+      text-decoration: none;
+    }
+    .skip-link:focus { top: 12px; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: saturate(1.4) blur(14px);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      min-height: 64px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 760;
+      font-size: 17px;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 8px; box-shadow: 0 0 0 1px var(--border); }
+
+    .nav {
+      display: flex;
+      gap: 4px;
+      margin-left: auto;
+    }
+    .nav a {
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 620;
+      text-decoration: none;
+    }
+    .nav a:hover { color: var(--text); background: var(--surface-muted); }
+
+    .toggles { display: flex; gap: 6px; }
+
+    .icon-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-width: 40px;
+      height: 38px;
+      padding: 0 11px;
+      border: 1px solid var(--btn2-border);
+      border-radius: 999px;
+      color: var(--btn2-text);
+      background: var(--btn2-bg);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .icon-button:hover { border-color: var(--btn2-border-hover); color: var(--btn2-text-hover); background: var(--btn2-bg-hover); }
+    .icon-button svg { width: 17px; height: 17px; }
+
+    .theme-button .theme-icon { display: none; }
+    :root[data-theme-pref="auto"] .theme-button .icon-auto,
+    :root[data-theme-pref="light"] .theme-button .icon-light,
+    :root[data-theme-pref="dark"] .theme-button .icon-dark { display: block; }
+
+    /* Launch notice: one state attribute selects every visual. */
+    /* Floats over the page instead of taking space in it, so showing it never moves content. */
+    .notice {
+      display: none;
+      position: fixed;
+      left: 50%;
+      bottom: 20px;
+      z-index: 30;
+      width: min(680px, calc(100% - 32px));
+      transform: translateX(-50%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      box-shadow: 0 16px 48px rgb(0 0 0 / 18%);
+    }
+    .notice[data-state] { display: block; animation: notice-in 180ms ease-out; }
+    @keyframes notice-in {
+      from { opacity: 0; transform: translate(-50%, 12px); }
+    }
+
+    .notice-inner {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) auto 32px;
+      align-items: center;
+      gap: 14px;
+      min-height: 76px;
+      padding: 14px 12px 14px 16px;
+    }
+
+    .notice-close {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      padding: 0;
+      border: 0;
+      border-radius: 8px;
+      color: var(--muted);
+      background: transparent;
+    }
+    .notice-close:hover { color: var(--text); background: var(--surface-muted); }
+    .notice-close svg { width: 18px; height: 18px; }
+
+    .notice-icon {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .notice-icon svg { width: 22px; height: 22px; }
+    .notice-icon > * { display: none; }
+    .notice[data-state="launching"] .notice-icon .spinner,
+    .notice[data-state="launched"] .notice-icon .icon-check,
+    .notice[data-state="not-detected"] .notice-icon .icon-help,
+    .notice[data-state="mobile"] .notice-icon .icon-desktop { display: block; }
+    .notice[data-state="not-detected"] .notice-icon,
+    .notice[data-state="mobile"] .notice-icon { color: var(--warn); background: var(--warn-soft); }
+
+    .notice-text > * { display: none; margin: 0; }
+    .notice-title { font-weight: 760; }
+    .notice-body { color: var(--muted); font-size: 14px; }
+    .notice[data-state="launching"] [data-for~="launching"],
+    .notice[data-state="launched"] [data-for~="launched"],
+    .notice[data-state="not-detected"] [data-for~="not-detected"],
+    .notice[data-state="mobile"] [data-for~="mobile"] { display: block; }
+
+    .notice-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .notice .notice-actions > * { display: none; }
+    .notice[data-state="launching"] .notice-actions [data-for~="launching"],
+    .notice[data-state="launched"] .notice-actions [data-for~="launched"],
+    .notice[data-state="not-detected"] .notice-actions [data-for~="not-detected"],
+    .notice[data-state="mobile"] .notice-actions [data-for~="mobile"] { display: inline-flex; }
+
+    .spinner {
+      width: 20px;
+      height: 20px;
+      border: 2.5px solid color-mix(in srgb, currentColor 30%, transparent);
+      border-top-color: currentColor;
+      border-radius: 50%;
+      animation: spin 750ms linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* Buttons */
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border: 1px solid transparent;
+      border-radius: 12px;
+      font-weight: 740;
+      font-size: 15px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color 150ms ease, transform 120ms ease;
+    }
+    .button:active { transform: translateY(1px); }
+    .button-primary:active { background: var(--accent-pressed); }
+    .button-secondary:active { background: var(--btn2-bg-pressed); }
+    .button svg { width: 18px; height: 18px; flex: none; }
+    .button-primary { color: var(--accent-text); background: var(--accent); }
+    .button-primary:hover { background: var(--accent-hover); }
+    .button-secondary { border-color: var(--btn2-border); color: var(--btn2-text); background: var(--btn2-bg); }
+    .button-secondary:hover { border-color: var(--btn2-border-hover); color: var(--btn2-text-hover); background: var(--btn2-bg-hover); }
+    .button-large { min-height: 54px; padding: 13px 24px; font-size: 16px; border-radius: 14px; }
+
+    /* Hero */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+      align-items: center;
+      gap: 56px;
+      padding: 64px 0 40px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 5.4vw, 62px);
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+    h1 em { font-style: normal; color: var(--accent); white-space: nowrap; }
+
+    .lead {
+      max-width: 520px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: clamp(17px, 1.7vw, 19px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+
+    .hero-meta {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .link-button {
+      padding: 0;
+      border: 0;
+      color: var(--btn2-text);
+      background: none;
+      font: inherit;
+      font-weight: 650;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .link-button:hover { color: var(--btn2-text-hover); }
+
+    /* Screenshot frame. The screenshot keeps the app's 30 pt title-bar strip (of a 1120 x 720 pt
+       window), and the window buttons are drawn into it in percentages, so they scale with the
+       screenshot exactly as they would on a real window of that size. */
+    .window {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--bg);
+      box-shadow: var(--shadow);
+    }
+    .window-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4.17%;            /* 30 / 720 */
+      display: flex;
+      align-items: center;
+      gap: 0.71%;               /* 8 / 1120 */
+      padding-left: 1.25%;      /* 14 / 1120 */
+      pointer-events: none;
+    }
+    .window-bar span {
+      width: 1.07%;             /* 12 / 1120 */
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--window-dot);
+    }
+    .window img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1680 / 1080;
+      background: var(--bg);
+    }
+
+    .hero-shot { transform: perspective(1800px) rotateY(-4deg); transform-origin: left center; }
+
+    /* Sections */
+    section { scroll-margin-top: 80px; }
+    .section { padding: 72px 0; }
+
+    .section-head { max-width: 640px; margin-bottom: 36px; }
+    .section-head h2 {
+      margin: 0;
+      font-size: clamp(28px, 3.4vw, 38px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .section-head p { margin: 12px 0 0; color: var(--muted); font-size: 17px; }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .feature {
+      padding: 24px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+    }
+    .feature-icon {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+    .feature-icon svg { width: 22px; height: 22px; }
+    .feature h3 { margin: 0 0 6px; font-size: 17px; letter-spacing: -0.01em; }
+    .feature p { margin: 0; color: var(--muted); font-size: 14.5px; }
+
+    /* Screenshot tabs */
+    .tour {
+      display: grid;
+      grid-template-columns: minmax(240px, 0.55fr) minmax(0, 1.45fr);
+      gap: 32px;
+      align-items: start;
+    }
+    .tour-tabs { display: grid; gap: 8px; }
+    .tour-tab {
+      display: block;
+      width: 100%;
+      padding: 16px 18px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-md);
+      color: var(--text);
+      background: transparent;
+      text-align: left;
+    }
+    .tour-tab[aria-selected="false"]:hover { background: color-mix(in srgb, var(--text) 4%, transparent); }
+    .tour-tab[aria-selected="true"] {
+      border-color: var(--border);
+      background: var(--surface);
+      box-shadow: 0 6px 20px rgb(0 0 0 / 6%);
+    }
+    .tour-tab strong { display: flex; align-items: center; gap: 10px; font-size: 16px; }
+    .tour-tab strong::before {
+      content: "";
+      flex: none;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .tour-tab[aria-selected="false"] strong::before { background: var(--border); }
+    .tour-tab span { display: block; margin: 4px 0 0 18px; color: var(--muted); font-size: 14px; }
+
+    /* Downloads */
+    .downloads {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 16px;
+    }
+    .platform {
+      display: flex;
+      flex-direction: column;
+      padding: 26px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface);
+    }
+    .platform[data-current="true"] {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 1px var(--accent), var(--shadow);
+    }
+    .platform-head { display: flex; align-items: center; gap: 12px; margin-bottom: 4px; }
+    .platform-head svg { width: 28px; height: 28px; flex: none; }
+    .platform h3 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+    .platform-badge {
+      display: none;
+      margin-left: auto;
+      padding: 3px 9px;
+      border-radius: 999px;
+      color: var(--accent);
+      background: var(--accent-soft);
+      font-size: 12px;
+      font-weight: 750;
+    }
+    .platform[data-current="true"] .platform-badge { display: inline-block; }
+    .platform-req { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
+    .platform-files { display: grid; gap: 8px; }
+    .platform-files .button { justify-content: space-between; width: 100%; }
+    .platform-files .button small { color: inherit; opacity: 0.72; font-size: 12.5px; font-weight: 600; }
+
+    .download-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 28px 0 40px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    footer nav { display: flex; gap: 18px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--text); }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    @media (max-width: 960px) {
+      .hero { grid-template-columns: 1fr; gap: 40px; padding-top: 44px; }
+      .hero-shot { transform: none; }
+      .features { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tour { grid-template-columns: 1fr; }
+      .tour-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tour-tab span { display: none; }
+      .downloads { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .nav { display: none; }
+      .toggles { margin-left: auto; }
+      .features { grid-template-columns: 1fr; }
+      .notice { bottom: 12px; width: calc(100% - 24px); }
+      .notice-inner { grid-template-columns: 44px minmax(0, 1fr) 32px; }
+      .notice-actions { grid-column: 2 / -1; grid-row: 2; justify-content: flex-start; }
+      .tour-tabs { grid-template-columns: 1fr; }
+      .section { padding: 52px 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+      }
+    }
+
+    [hidden] { display: none !important; }
+  </style>
 </head>
 <body>
-    <h1>Radxa Imager</h1>
-    <h2><a href="https://github.com/radxa/imager-config/releases">Download</a></h2>
+  <a class="skip-link" href="#main" data-i18n="skip">跳到正文</a>
 
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/radxa-imager-icon.svg" alt="" width="30" height="30">
+        <span>Radxa Imager</span>
+      </a>
+      <nav class="nav" aria-label="页面导航" data-i18n-attr="aria-label:navLabel">
+        <a href="#features" data-i18n="navFeatures">功能</a>
+        <a href="#tour" data-i18n="navTour">截图</a>
+        <a href="#download" data-i18n="navDownload">下载</a>
+      </nav>
+      <div class="toggles">
+        <button id="lang-button" class="icon-button" type="button"
+                aria-label="Switch to English" data-i18n-attr="aria-label:langSwitchLabel">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span data-i18n="langSwitch">EN</span>
+        </button>
+        <button id="theme-button" class="icon-button theme-button" type="button"
+                aria-label="外观：跟随系统，点击切换">
+          <svg class="theme-icon icon-auto" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+          <svg class="theme-icon icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="theme-icon icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap" id="top">
+      <!-- Shown only when the page was opened with app-activation parameters or a launch was clicked. -->
+      <div id="notice" class="notice" role="status" aria-live="polite">
+        <div class="notice-inner">
+          <div class="notice-icon" aria-hidden="true">
+            <span class="spinner"></span>
+            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+            <svg class="icon-help" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg>
+            <svg class="icon-desktop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <div class="notice-text">
+            <p class="notice-title" data-for="launching" data-i18n="launchingTitle">正在打开 Radxa Imager…</p>
+            <p class="notice-body" data-for="launching" data-i18n="launchingBody">如果浏览器询问是否打开外部应用，请选择“打开”。</p>
+            <p class="notice-title" data-for="launched" data-i18n="launchedTitle">已在 Radxa Imager 中打开</p>
+            <p class="notice-body" data-for="launched" data-i18n="launchedBody">请切换到应用继续操作。应用会先请你确认这次请求。</p>
+            <p class="notice-title" data-for="not-detected" data-i18n="notDetectedTitle">没有打开 Radxa Imager？</p>
+            <p class="notice-body" data-for="not-detected" data-i18n="notDetectedBody">如果浏览器没有弹出提示，请点“重新打开”；还没安装的话，可以先下载。</p>
+            <p class="notice-title" data-for="mobile" data-i18n="mobileTitle">请在电脑上打开此链接</p>
+            <p class="notice-body" data-for="mobile" data-i18n="mobileBody">Radxa Imager 是桌面应用，支持 Windows、macOS 和 Linux。</p>
+          </div>
+          <div class="notice-actions">
+            <button class="button button-secondary" type="button" data-for="launching launched not-detected" data-action="launch"
+                    data-i18n="openAgain">重新打开</button>
+            <a class="button button-primary" href="#download" data-for="not-detected" data-i18n="goDownload">下载 Radxa Imager</a>
+          </div>
+          <button class="notice-close" type="button" data-action="dismiss"
+                  aria-label="关闭提示" data-i18n-attr="aria-label:dismissLabel">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title" data-i18n-html="heroTitle">选好板子，<br><em>一键</em>写好系统。</h1>
+          <p class="lead" data-i18n="heroLead">Radxa Imager 按型号列出官方推荐系统，把镜像写入 SD 卡、U 盘或 NVMe，并在写入后自动校验。</p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" href="#download" id="hero-download">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              <span id="hero-download-label" data-i18n="downloadFree">免费下载</span>
+            </a>
+            <a class="button button-secondary button-large" href="#tour" data-i18n="seeTour">看看界面</a>
+          </div>
+          <p class="hero-meta" id="hero-meta"></p>
+          <p class="hero-meta" data-desktop-only>
+            <button class="link-button" type="button" data-action="launch" data-i18n="openInstalled">已安装？打开 Radxa Imager</button>
+          </p>
+        </div>
+        <div class="window hero-shot">
+          <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <img data-shot="start" width="1680" height="1080" alt="Radxa Imager 设备选择界面"
+               data-i18n-attr="alt:shotStartAlt" fetchpriority="high">
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="features-title" data-i18n="featuresTitle">从选型到写入，一个应用搞定</h2>
+          <p data-i18n="featuresLead">不用再翻文档找镜像、对型号、记命令。</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
+            <h3 data-i18n="f1Title">官方系统目录</h3>
+            <p data-i18n="f1Body">按系列和型号挑选 Radxa 开发板，每块板子的推荐系统一目了然。</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+            <h3 data-i18n="f2Title">本地或在线镜像</h3>
+            <p data-i18n="f2Body">拖入本地镜像，或粘贴 HTTP(S) 下载链接，边下载边写入。</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
+            <h3 data-i18n="f3Title">写入前自定义</h3>
+            <p data-i18n="f3Body">预先设置用户名、密码、Wi‑Fi 和 SSH，开机即可远程登录。</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3 data-i18n="f4Title">写入后校验</h3>
+            <p data-i18n="f4Body">写完自动读回校验，写入前再次确认目标磁盘，避免选错盘。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tour" aria-labelledby="tour-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="tour-title" data-i18n="tourTitle">简单几步，写好系统</h2>
+          <p data-i18n="tourLead">选好系统和存储设备，剩下的交给 Radxa Imager。</p>
+        </div>
+        <div class="tour">
+          <div class="tour-tabs" role="tablist" aria-label="界面截图" data-i18n-attr="aria-label:tourTabsLabel">
+            <button class="tour-tab" type="button" role="tab" id="tab-image" aria-controls="tour-panel" aria-selected="true" data-tour="image">
+              <strong data-i18n="t1Title">选择系统</strong>
+              <span data-i18n="t1Body">选好开发板后，列出为它准备的系统，推荐版本置顶。</span>
+            </button>
+            <button class="tour-tab" type="button" role="tab" id="tab-media" aria-controls="tour-panel" aria-selected="false" data-tour="media" tabindex="-1">
+              <strong data-i18n="t2Title">选择存储设备</strong>
+              <span data-i18n="t2Body">插入 SD 卡、U 盘或 NVMe 硬盘盒，应用会自动列出可写入的设备。</span>
+            </button>
+            <button class="tour-tab" type="button" role="tab" id="tab-writing" aria-controls="tour-panel" aria-selected="false" data-tour="writing" tabindex="-1">
+              <strong data-i18n="t3Title">写入</strong>
+              <span data-i18n="t3Body">边下载边写入，下载和写入的进度、速度实时可见。</span>
+            </button>
+            <button class="tour-tab" type="button" role="tab" id="tab-success" aria-controls="tour-panel" aria-selected="false" data-tour="success" tabindex="-1">
+              <strong data-i18n="t4Title">校验完成</strong>
+              <span data-i18n="t4Body">写完自动读回校验，通过后插到开发板上就能启动。</span>
+            </button>
+          </div>
+          <div class="window" id="tour-panel" role="tabpanel" aria-labelledby="tab-image">
+            <div class="window-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+            <img id="tour-image" data-shot="image" width="1680" height="1080" loading="lazy" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="download-title" data-i18n="downloadTitle">下载 Radxa Imager</h2>
+          <p data-i18n="downloadLead">免费使用。新版本直接安装即可覆盖旧版本。</p>
+        </div>
+        <div class="downloads">
+          <article class="platform" data-platform="windows">
+            <div class="platform-head">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zM11.5 4.4 21 3v8.5h-9.5zM3 12.5h7.5v7L3 18.5zM11.5 12.5H21V21l-9.5-1.4z"/></svg>
+              <h3>Windows</h3>
+              <span class="platform-badge" data-i18n="yourSystem">你的系统</span>
+            </div>
+            <p class="platform-req" data-i18n="reqWindows">Windows 10 / 11，64 位</p>
+            <div class="platform-files" data-files="windows"></div>
+          </article>
+          <article class="platform" data-platform="macos">
+            <div class="platform-head">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.4-.6 3.1-1.5z"/></svg>
+              <h3>macOS</h3>
+              <span class="platform-badge" data-i18n="yourSystem">你的系统</span>
+            </div>
+            <p class="platform-req" data-i18n="reqMac">macOS 15 及以上，Apple 芯片或 Intel</p>
+            <div class="platform-files" data-files="macos"></div>
+          </article>
+          <article class="platform" data-platform="linux">
+            <div class="platform-head">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6M12 19h8"/></svg>
+              <h3>Linux</h3>
+              <span class="platform-badge" data-i18n="yourSystem">你的系统</span>
+            </div>
+            <p class="platform-req" data-i18n="reqLinux">x86_64 或 ARM64，AppImage 免安装或 .deb 安装包</p>
+            <div class="platform-files" data-files="linux"></div>
+          </article>
+        </div>
+        <div class="download-meta">
+          <span id="version-line"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> Radxa Computer (Shenzhen) Co., Ltd.</span>
+      <nav aria-label="页脚链接" data-i18n-attr="aria-label:footerLabel">
+        <a href="https://radxa.com" data-i18n="footerSite">Radxa 官网</a>
+        <a href="https://docs.radxa.com" data-i18n="footerDocs">文档中心</a>
+        <a href="https://forum.radxa.com" data-i18n="footerForum">社区论坛</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Release files. Update this block for each release; paths are resolved against baseUrl. -->
+  <script type="application/json" id="release-data">
+  {
+    "version": "1.0.0",
+    "baseUrl": "https://github.com/radxa/imager-config/releases/download/v1.0.0/",
+    "files": {
+      "windows": [
+        {"label": "installer", "arch": "x64", "file": "RadxaImager.v1.0.0.Setup.exe"}
+      ],
+      "macos": [
+        {"label": "dmg", "arch": "Apple Silicon", "file": "Radxa-Imager-1.0.0-macos-arm64.dmg"},
+        {"label": "dmg", "arch": "Intel", "file": "Radxa-Imager-1.0.0-macos-x86_64.dmg"}
+      ],
+      "linux": [
+        {"label": "appimage", "arch": "x86_64", "file": "Radxa-Imager-1.0.0-x86_64.AppImage"},
+        {"label": "appimage", "arch": "ARM64", "file": "Radxa-Imager-1.0.0-aarch64.AppImage"},
+        {"label": "deb", "arch": "x86_64", "file": "radxa-imager_1.0.0_x86_64.deb"},
+        {"label": "deb", "arch": "ARM64", "file": "radxa-imager_1.0.0_aarch64.deb"}
+      ]
+    }
+  }
+  </script>
+
+  <script type="application/json" id="i18n-data">
+  {
+    "zh": {
+      "pageTitle": "Radxa Imager — Radxa 启动盘制作工具",
+      "skip": "跳到正文",
+      "navLabel": "页面导航",
+      "navFeatures": "功能",
+      "navTour": "截图",
+      "navDownload": "下载",
+      "langSwitch": "EN",
+      "langSwitchLabel": "Switch to English",
+      "themeLabel": "外观：{mode}，点击切换",
+      "themeAuto": "跟随系统",
+      "themeLight": "亮色",
+      "themeDark": "暗色",
+      "launchingTitle": "正在打开 Radxa Imager…",
+      "launchingBody": "如果浏览器询问是否打开外部应用，请选择“打开”。",
+      "launchedTitle": "已在 Radxa Imager 中打开",
+      "launchedBody": "请切换到应用继续操作。应用会先请你确认这次请求。",
+      "notDetectedTitle": "没有打开 Radxa Imager？",
+      "notDetectedBody": "如果浏览器没有弹出提示，请点“重新打开”；还没安装的话，可以先下载。",
+      "mobileTitle": "请在电脑上打开此链接",
+      "mobileBody": "Radxa Imager 是桌面应用，支持 Windows、macOS 和 Linux。",
+      "openAgain": "重新打开",
+      "dismissLabel": "关闭提示",
+      "openInstalled": "已安装？打开 Radxa Imager",
+      "goDownload": "下载 Radxa Imager",
+      "heroTitle": "选好板子，<br><em>一键</em>写好系统。",
+      "heroLead": "Radxa Imager 按型号列出官方推荐系统，把镜像写入 SD 卡、U 盘或 NVMe，并在写入后自动校验。",
+      "downloadFree": "免费下载",
+      "downloadFor": "下载 {platform} 版",
+      "seeTour": "看看界面",
+      "heroMeta": "版本 {version} · Windows · macOS · Linux",
+      "shotStartAlt": "Radxa Imager 设备选择界面",
+      "featuresTitle": "从选型到写入，一个应用搞定",
+      "featuresLead": "不用再翻文档找镜像、对型号、记命令。",
+      "f1Title": "官方系统目录",
+      "f1Body": "按系列和型号挑选 Radxa 开发板，每块板子的推荐系统一目了然。",
+      "f2Title": "本地或在线镜像",
+      "f2Body": "拖入本地镜像，或粘贴 HTTP(S) 下载链接，边下载边写入。",
+      "f3Title": "写入前自定义",
+      "f3Body": "预先设置用户名、密码、Wi‑Fi 和 SSH，开机即可远程登录。",
+      "f4Title": "写入后校验",
+      "f4Body": "写完自动读回校验，写入前再次确认目标磁盘，避免选错盘。",
+      "tourTitle": "简单几步，写好系统",
+      "tourLead": "选好系统和存储设备，剩下的交给 Radxa Imager。",
+      "tourTabsLabel": "界面截图",
+      "t1Title": "选择系统",
+      "t1Body": "选好开发板后，列出为它准备的系统，推荐版本置顶。",
+      "t1Alt": "Radxa Imager 选择系统界面",
+      "t2Title": "选择存储设备",
+      "t2Body": "插入 SD 卡、U 盘或 NVMe 硬盘盒，应用会自动列出可写入的设备。",
+      "t2Alt": "Radxa Imager 选择存储设备界面",
+      "t3Title": "写入",
+      "t3Body": "边下载边写入，下载和写入的进度、速度实时可见。",
+      "t3Alt": "Radxa Imager 正在写入的界面",
+      "t4Title": "校验完成",
+      "t4Body": "写完自动读回校验，通过后插到开发板上就能启动。",
+      "t4Alt": "Radxa Imager 写入并校验完成的界面",
+      "downloadTitle": "下载 Radxa Imager",
+      "downloadLead": "免费使用。新版本直接安装即可覆盖旧版本。",
+      "yourSystem": "你的系统",
+      "reqWindows": "Windows 10 / 11，64 位",
+      "reqMac": "macOS 15 及以上，Apple 芯片或 Intel",
+      "reqLinux": "x86_64 或 ARM64，AppImage 免安装或 .deb 安装包",
+      "file_installer": "安装程序",
+      "file_dmg": "磁盘映像 (.dmg)",
+      "file_appimage": "AppImage",
+      "file_deb": ".deb 安装包",
+      "versionLine": "当前版本 {version}",
+      "footerLabel": "页脚链接",
+      "footerSite": "Radxa 官网",
+      "footerDocs": "文档中心",
+      "footerForum": "社区论坛"
+    },
+    "en": {
+      "pageTitle": "Radxa Imager — Flash OS images for Radxa boards",
+      "skip": "Skip to content",
+      "navLabel": "Page navigation",
+      "navFeatures": "Features",
+      "navTour": "Screenshots",
+      "navDownload": "Download",
+      "langSwitch": "中文",
+      "langSwitchLabel": "切换到中文",
+      "themeLabel": "Appearance: {mode}. Click to change",
+      "themeAuto": "System",
+      "themeLight": "Light",
+      "themeDark": "Dark",
+      "launchingTitle": "Opening Radxa Imager…",
+      "launchingBody": "If your browser asks whether to open an external app, choose Open.",
+      "launchedTitle": "Opened in Radxa Imager",
+      "launchedBody": "Switch to the app to continue. It will ask you to confirm this request first.",
+      "notDetectedTitle": "Radxa Imager didn't open?",
+      "notDetectedBody": "If your browser showed no prompt, click Open again. Not installed yet? Download it first.",
+      "mobileTitle": "Open this link on a computer",
+      "mobileBody": "Radxa Imager is a desktop app for Windows, macOS and Linux.",
+      "openAgain": "Open again",
+      "dismissLabel": "Dismiss",
+      "openInstalled": "Already installed? Open Radxa Imager",
+      "goDownload": "Download Radxa Imager",
+      "heroTitle": "Pick your board.<br><em>Flash</em> it in one go.",
+      "heroLead": "Radxa Imager lists the recommended OS for every Radxa board, writes it to an SD card, USB drive or NVMe disk, and verifies it afterwards.",
+      "downloadFree": "Download free",
+      "downloadFor": "Download for {platform}",
+      "seeTour": "See it in action",
+      "heroMeta": "Version {version} · Windows · macOS · Linux",
+      "shotStartAlt": "Radxa Imager device selection screen",
+      "featuresTitle": "From board to bootable disk in one app",
+      "featuresLead": "No more hunting for images, matching board names or remembering commands.",
+      "f1Title": "Official OS catalog",
+      "f1Body": "Browse Radxa boards by family and model and see the recommended OS for each one.",
+      "f2Title": "Local or online images",
+      "f2Body": "Drop in a local image or paste an HTTP(S) link and write while it downloads.",
+      "f3Title": "Customize before writing",
+      "f3Body": "Set the username, password, Wi‑Fi and SSH up front so the board is reachable on first boot.",
+      "f4Title": "Verified writes",
+      "f4Body": "Every write is read back and checked, and the target disk is confirmed before anything is erased.",
+      "tourTitle": "Ready in a few steps",
+      "tourLead": "Pick an OS and a storage device. Radxa Imager does the rest.",
+      "tourTabsLabel": "Screenshots",
+      "t1Title": "Choose an OS",
+      "t1Body": "Once you pick a board, the images made for it are listed with the recommended one first.",
+      "t1Alt": "Radxa Imager OS selection screen",
+      "t2Title": "Choose storage",
+      "t2Body": "Insert an SD card, USB drive or NVMe enclosure and it shows up automatically.",
+      "t2Alt": "Radxa Imager storage selection screen",
+      "t3Title": "Write",
+      "t3Body": "Downloads and writes at the same time, with live progress and speed for both.",
+      "t3Alt": "Radxa Imager writing an image",
+      "t4Title": "Verified",
+      "t4Body": "Every write is read back and checked. Once it passes, the card is ready to boot.",
+      "t4Alt": "Radxa Imager after a verified write",
+      "downloadTitle": "Download Radxa Imager",
+      "downloadLead": "Free to use. Install a new version over the old one to update.",
+      "yourSystem": "Your system",
+      "reqWindows": "Windows 10 / 11, 64-bit",
+      "reqMac": "macOS 15 or later, Apple silicon or Intel",
+      "reqLinux": "x86_64 or ARM64, portable AppImage or .deb package",
+      "file_installer": "Installer",
+      "file_dmg": "Disk image (.dmg)",
+      "file_appimage": "AppImage",
+      "file_deb": ".deb package",
+      "versionLine": "Current version {version}",
+      "footerLabel": "Footer links",
+      "footerSite": "Radxa website",
+      "footerDocs": "Documentation",
+      "footerForum": "Forum"
+    }
+  }
+  </script>
+
+  <script>
+    (() => {
+      const STORAGE_LANG = 'radxa-imager-lang';
+      const STORAGE_THEME = 'radxa-imager-theme';
+      // Must match the allow-list in app/services/app_activation.py.
+      const ACTIVATION_KEYS = ['url', 'verify', 'name', 'device_id', 'image_id', 'step'];
+      const LAUNCH_TIMEOUT_MS = 2500;
+      const LAUNCHED_VISIBLE_MS = 6000;
+      const THEME_ORDER = ['auto', 'light', 'dark'];
+      const PLATFORM_NAMES = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
+      const TOUR = {
+        image: 't1Alt',
+        media: 't2Alt',
+        writing: 't3Alt',
+        success: 't4Alt'
+      };
+
+      const messages = JSON.parse(document.getElementById('i18n-data').textContent);
+      const release = JSON.parse(document.getElementById('release-data').textContent);
+      const root = document.documentElement;
+      const notice = document.getElementById('notice');
+      const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+      const params = new URLSearchParams(window.location.search);
+
+      // Single source of truth for everything on the page that changes at runtime.
+      const state = {
+        lang: 'zh',
+        themePref: root.dataset.themePref || 'auto',
+        notice: null, // 'launching' | 'launched' | 'not-detected' | 'mobile' | null
+        tour: 'image',
+        platform: detectPlatform()
+      };
+
+      function storageGet(key) {
+        try { return localStorage.getItem(key); } catch { return null; }
+      }
+      function storageSet(key, value) {
+        try { localStorage.setItem(key, value); } catch {}
+      }
+
+      function detectLanguage() {
+        const requested = (params.get('lang') || '').toLowerCase();
+        if (requested.startsWith('zh')) return 'zh';
+        if (requested.startsWith('en')) return 'en';
+        const saved = storageGet(STORAGE_LANG);
+        if (saved === 'zh' || saved === 'en') return saved;
+        // Same rule as the app: Simplified Chinese gets Chinese, everything else English.
+        for (const tag of navigator.languages || [navigator.language || '']) {
+          const parts = tag.toLowerCase().replace('_', '-').split('-');
+          if (parts[0] !== 'zh') continue;
+          return parts.includes('hant') || ['tw', 'hk', 'mo'].some(p => parts.includes(p)) ? 'en' : 'zh';
+        }
+        return 'en';
+      }
+
+      function detectPlatform() {
+        const source = `${navigator.userAgentData?.platform || ''} ${navigator.platform || ''} ${navigator.userAgent}`;
+        if (/android|iphone|ipad|ipod/i.test(source) || navigator.userAgentData?.mobile) return 'mobile';
+        if (/win/i.test(source)) return 'windows';
+        if (/mac/i.test(source)) return 'macos';
+        if (/linux|x11|cros/i.test(source)) return 'linux';
+        return null;
+      }
+
+      function resolvedTheme() {
+        if (state.themePref === 'light' || state.themePref === 'dark') return state.themePref;
+        return darkQuery.matches ? 'dark' : 'light';
+      }
+
+      function t(key, vars = {}) {
+        const table = messages[state.lang];
+        const text = key in table ? table[key] : messages.zh[key];
+        return text.replace(/\{(\w+)\}/g, (_, name) => vars[name] ?? '');
+      }
+
+      function activationLink() {
+        const link = new URLSearchParams();
+        for (const key of ACTIVATION_KEYS) {
+          const value = params.get(key);
+          if (value) link.set(key, value);
+        }
+        return link.toString() ? `radxa-imager://open?${link}` : 'radxa-imager://open';
+      }
+
+      function shotSource(name) {
+        return `assets/screenshots/${name}-${state.lang}-${resolvedTheme()}.webp`;
+      }
+
+      function render() {
+        const theme = resolvedTheme();
+        root.lang = state.lang === 'zh' ? 'zh-CN' : 'en';
+        root.dataset.theme = theme;
+        root.dataset.themePref = state.themePref;
+        document.title = t('pageTitle');
+
+        for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+        for (const el of document.querySelectorAll('[data-i18n-html]')) el.innerHTML = t(el.dataset.i18nHtml);
+        for (const el of document.querySelectorAll('[data-i18n-attr]')) {
+          const [attr, key] = el.dataset.i18nAttr.split(':');
+          el.setAttribute(attr, t(key));
+        }
+        const modeName = t({ auto: 'themeAuto', light: 'themeLight', dark: 'themeDark' }[state.themePref]);
+        document.getElementById('theme-button').setAttribute('aria-label', t('themeLabel', { mode: modeName }));
+
+        // Screenshots follow both language and resolved theme.
+        for (const img of document.querySelectorAll('img[data-shot]')) {
+          const src = shotSource(img.dataset.shot);
+          if (img.getAttribute('src') !== src) img.src = src;
+        }
+
+        // Tour tabs.
+        const tourImage = document.getElementById('tour-image');
+        tourImage.dataset.shot = state.tour;
+        tourImage.src = shotSource(state.tour);
+        tourImage.alt = t(TOUR[state.tour]);
+        for (const tab of document.querySelectorAll('[data-tour]')) {
+          const selected = tab.dataset.tour === state.tour;
+          tab.setAttribute('aria-selected', String(selected));
+          tab.tabIndex = selected ? 0 : -1;
+          if (selected) document.getElementById('tour-panel').setAttribute('aria-labelledby', tab.id);
+        }
+
+        // Notice banner: the state attribute alone selects icon, text and actions.
+        if (state.notice) notice.dataset.state = state.notice;
+        else delete notice.dataset.state;
+
+        // Platform-aware download call to action.
+        const current = state.platform in PLATFORM_NAMES ? state.platform : null;
+        for (const card of document.querySelectorAll('[data-platform]')) {
+          card.dataset.current = String(card.dataset.platform === current);
+        }
+        document.getElementById('hero-download-label').textContent = current
+          ? t('downloadFor', { platform: PLATFORM_NAMES[current] })
+          : t('downloadFree');
+        document.getElementById('hero-meta').textContent = t('heroMeta', { version: `v${release.version}` });
+        document.getElementById('version-line').textContent = t('versionLine', { version: `v${release.version}` });
+        renderFiles();
+      }
+
+      function renderFiles() {
+        for (const container of document.querySelectorAll('[data-files]')) {
+          const files = release.files[container.dataset.files] || [];
+          container.replaceChildren(...files.map((entry, index) => {
+            const link = document.createElement('a');
+            const primary = index === 0 && container.dataset.files === state.platform;
+            link.className = `button ${primary ? 'button-primary' : 'button-secondary'}`;
+            link.href = release.baseUrl + encodeURIComponent(entry.file);
+            link.setAttribute('download', '');
+            const label = document.createElement('span');
+            label.textContent = t(`file_${entry.label}`);
+            const arch = document.createElement('small');
+            arch.textContent = entry.arch;
+            link.append(label, arch);
+            return link;
+          }));
+        }
+      }
+
+      function setNotice(value) {
+        state.notice = value;
+        render();
+      }
+
+      let launchTimer = 0;
+      let leftPage = false;
+
+      function launchApp() {
+        const link = activationLink();
+        clearTimeout(launchTimer);
+        leftPage = false;
+        setNotice('launching');
+        // A custom-scheme navigation keeps this page loaded; the browser or OS handles the rest.
+        window.location.href = link;
+        launchTimer = window.setTimeout(() => {
+          setNotice(leftPage ? 'launched' : 'not-detected');
+          // Success needs no action, so it clears itself; the other states wait for the visitor.
+          if (leftPage) launchTimer = window.setTimeout(() => setNotice(null), LAUNCHED_VISIBLE_MS);
+        }, LAUNCH_TIMEOUT_MS);
+      }
+
+      function markLeft() {
+        if (state.notice !== 'launching') return;
+        leftPage = true;
+      }
+
+      // Browsers give no success callback for custom schemes; the page losing focus
+      // (the app or the browser's "open app?" prompt taking over) is the best signal.
+      window.addEventListener('blur', markLeft);
+      document.addEventListener('visibilitychange', () => { if (document.hidden) markLeft(); });
+      window.addEventListener('pagehide', () => clearTimeout(launchTimer));
+
+      document.getElementById('lang-button').addEventListener('click', () => {
+        state.lang = state.lang === 'zh' ? 'en' : 'zh';
+        storageSet(STORAGE_LANG, state.lang);
+        render();
+      });
+
+      document.getElementById('theme-button').addEventListener('click', () => {
+        state.themePref = THEME_ORDER[(THEME_ORDER.indexOf(state.themePref) + 1) % THEME_ORDER.length];
+        storageSet(STORAGE_THEME, state.themePref);
+        render();
+      });
+
+      darkQuery.addEventListener('change', render);
+
+      const tabs = [...document.querySelectorAll('[data-tour]')];
+      for (const tab of tabs) {
+        tab.addEventListener('click', () => { state.tour = tab.dataset.tour; render(); });
+        tab.addEventListener('keydown', event => {
+          const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[event.key];
+          if (!step) return;
+          event.preventDefault();
+          const next = tabs[(tabs.indexOf(tab) + step + tabs.length) % tabs.length];
+          state.tour = next.dataset.tour;
+          render();
+          next.focus();
+        });
+      }
+
+      notice.querySelector('[data-action="dismiss"]').addEventListener('click', () => {
+        clearTimeout(launchTimer);
+        setNotice(null);
+      });
+      for (const control of document.querySelectorAll('[data-action="launch"]')) {
+        control.addEventListener('click', launchApp);
+      }
+      for (const el of document.querySelectorAll('[data-desktop-only]')) {
+        el.hidden = state.platform === 'mobile';
+      }
+
+      // Entry modes: activation link (wake the app) or plain visit.
+      state.lang = detectLanguage();
+      if (!['auto', 'light', 'dark'].includes(state.themePref)) state.themePref = 'auto';
+      document.getElementById('year').textContent = String(new Date().getFullYear());
+
+      const hasActivation = ACTIVATION_KEYS.some(key => params.get(key));
+      if (hasActivation) {
+        if (state.platform === 'mobile') {
+          setNotice('mobile');
+        } else {
+          render();
+          launchApp();
+        }
+      } else {
+        render();
+      }
+
+      if (params.has('download') || window.location.hash === '#download') {
+        requestAnimationFrame(() => document.getElementById('download').scrollIntoView());
+      }
+    })();
+  </script>
 </body>
 </html>
