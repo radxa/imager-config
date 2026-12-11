@@ -10,7 +10,7 @@
         "en": "Based on Debian 12 (Bookworm) with the KDE desktop.\nReason hidden: A newer version, b5 (released Aug 08, 2024), is available. Use the newer version when possible."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/rock-5b/releases/download/rsdk-b3/rock-5b_bookworm_kde_b3.output.img.xz",
+    "download_url": "https://github.com/radxa-build/rock-5b/releases/download/rsdk-b3/rock-5b_bookworm_kde_b3.output.img.xz",
     "format": "xz",
     "download_size": 1537369880,
     "uncompressed_size": 7516189696,

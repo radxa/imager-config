@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/rsdk-b1/radxa-e25_bullseye_cli_b1.output.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/rsdk-b1/radxa-e25_bullseye_cli_b1.output.img.xz",
     "format": "xz",
     "download_size": 679037556,
     "uncompressed_size": 4235408384,

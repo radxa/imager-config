@@ -10,7 +10,7 @@
         "en": "Debian 10 (Buster) server edition without a desktop."
     },
     "pic_url": "https://radxa.com/support/debian-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",
+    "download_url": "https://github.com/radxa/rock-pi-images-released/releases/download/v20210824/rockpie_debian_buster_server_arm64_20210824_0255-gpt.img.gz",
     "format": "gz",
     "download_size": 407391888,
     "uncompressed_size": 2000000000,

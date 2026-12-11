@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, b18 (released Aug 22, 2023), is available. Use the newer version when possible."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_kde_b16.img.xz",
+    "download_url": "https://github.com/radxa-build/rock-5a/releases/download/b16/rock-5a_debian_bullseye_kde_b16.img.xz",
     "format": "xz",
     "download_size": 1232022552,
     "uncompressed_size": 5702042624,

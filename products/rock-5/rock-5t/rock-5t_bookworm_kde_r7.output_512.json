@@ -10,7 +10,7 @@
         "en": "Based on Debian 12 (Bookworm) with the KDE desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/rock-5t/releases/download/rsdk-r7/rock-5t_bookworm_kde_r7.output_512.img.xz",
+    "download_url": "https://github.com/radxa-build/rock-5t/releases/download/rsdk-r7/rock-5t_bookworm_kde_r7.output_512.img.xz",
     "format": "xz",
     "download_size": 1428204648,
     "uncompressed_size": 7728280576,

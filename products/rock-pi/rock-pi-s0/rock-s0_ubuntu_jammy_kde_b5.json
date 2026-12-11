@@ -10,7 +10,7 @@
         "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the KDE desktop. Provided as-is with fixes for critical issues only; Radxa OS is recommended."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_kde_b5.img.xz",
+    "download_url": "https://github.com/radxa-build/rock-s0/releases/download/b5/rock-s0_ubuntu_jammy_kde_b5.img.xz",
     "format": "xz",
     "download_size": 1258614640,
     "uncompressed_size": 5999997952,

@@ -10,7 +10,7 @@
         "en": "Based on Debian 12 (Bookworm) without a desktop, for use over SSH or a serial console."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-cm5-io/releases/download/rsdk-r5/radxa-cm5-io_bookworm_cli_r5.output_512.img.xz",
     "format": "xz",
     "download_size": 731555040,
     "uncompressed_size": 4707136512,

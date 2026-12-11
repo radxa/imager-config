@@ -10,7 +10,7 @@
         "en": "Official Android image"
     },
     "pic_url": "https://radxa.com/support/android-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/android11-radxa-20240806/Rock3C-Android11_r12-20240806-gpt.zip",
+    "download_url": "https://github.com/radxa/manifests/releases/download/android11-radxa-20240806/Rock3C-Android11_r12-20240806-gpt.zip",
     "format": "zip",
     "download_size": 802363951,
     "uncompressed_size": 4376325632,

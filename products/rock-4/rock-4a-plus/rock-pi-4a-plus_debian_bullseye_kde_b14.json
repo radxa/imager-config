@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) with the KDE desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/rock-pi-4a-plus/releases/download/20230601-0150/rock-pi-4a-plus_debian_bullseye_kde_b14.img.xz",
+    "download_url": "https://github.com/radxa-build/rock-pi-4a-plus/releases/download/20230601-0150/rock-pi-4a-plus_debian_bullseye_kde_b14.img.xz",
     "format": "xz",
     "download_size": 1174817888,
     "uncompressed_size": 5810131968,

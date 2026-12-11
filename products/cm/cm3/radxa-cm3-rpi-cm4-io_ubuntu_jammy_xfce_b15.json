@@ -10,7 +10,7 @@
         "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, with the Xfce desktop."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-cm3-rpi-cm4-io/releases/download/b15/radxa-cm3-rpi-cm4-io_ubuntu_jammy_xfce_b15.img.xz",
     "format": "xz",
     "download_size": 1159040324,
     "uncompressed_size": 4795659264,

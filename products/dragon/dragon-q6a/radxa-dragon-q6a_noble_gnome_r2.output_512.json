@@ -10,7 +10,7 @@
         "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-dragon-q6a/releases/download/rsdk-r2/radxa-dragon-q6a_noble_gnome_r2.output_512.img.xz",
     "format": "xz",
     "download_size": 1582866836,
     "uncompressed_size": 6003352576,

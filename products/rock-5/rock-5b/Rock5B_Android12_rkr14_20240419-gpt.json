@@ -10,7 +10,7 @@
         "en": "Official Android image"
     },
     "pic_url": "https://radxa.com/support/android-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa/manifests/releases/download/Android12_rkr14_20240419/Rock5B_Android12_rkr14_20240419-gpt.zip",
+    "download_url": "https://github.com/radxa/manifests/releases/download/Android12_rkr14_20240419/Rock5B_Android12_rkr14_20240419-gpt.zip",
     "format": "zip",
     "download_size": 865435758,
     "uncompressed_size": 6622701056,

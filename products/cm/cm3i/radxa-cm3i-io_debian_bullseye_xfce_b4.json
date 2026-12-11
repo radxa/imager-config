@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-cm3i-io/releases/download/b4/radxa-cm3i-io_debian_bullseye_xfce_b4.img.xz",
     "format": "xz",
     "download_size": 1015240900,
     "uncompressed_size": 4925256704,

@@ -10,7 +10,7 @@
         "en": "Ubuntu 22.04 LTS (Jammy) built by Radxa, without a desktop."
     },
     "pic_url": "https://radxa.com/support/ubuntu-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_cli_b24.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-cm3-io/releases/download/b24/radxa-cm3-io_ubuntu_jammy_cli_b24.img.xz",
     "format": "xz",
     "download_size": 769255088,
     "uncompressed_size": 3962336256,

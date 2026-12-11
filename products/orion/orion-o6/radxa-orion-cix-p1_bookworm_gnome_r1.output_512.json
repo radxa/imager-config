@@ -10,7 +10,7 @@
         "en": "Based on Debian 12 (Bookworm) with the GNOME desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-orion-cix-p1/releases/download/rsdk-r1/radxa-orion-cix-p1_bookworm_gnome_r1.output_512.img.xz",
     "format": "xz",
     "download_size": 1844674232,
     "uncompressed_size": 9352803328,

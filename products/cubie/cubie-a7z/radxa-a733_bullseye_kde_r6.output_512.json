@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) with the KDE desktop.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_kde_r6.output_512.img.xz",
     "format": "xz",
     "download_size": 1139694596,
     "uncompressed_size": 6776878080,

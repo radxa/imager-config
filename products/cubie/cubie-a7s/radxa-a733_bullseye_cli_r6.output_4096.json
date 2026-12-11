@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label.\nReason hidden: A newer version, r9 (released Nov 30, 2026), is available. Use the newer version when possible."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_4096.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r6/radxa-a733_bullseye_cli_r6.output_4096.img.xz",
     "format": "xz",
     "download_size": 524764632,
     "uncompressed_size": 10737418240,

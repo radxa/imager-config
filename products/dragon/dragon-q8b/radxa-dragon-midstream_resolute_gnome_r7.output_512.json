@@ -10,7 +10,7 @@
         "en": "Based on Ubuntu 26.04 LTS (Resolute) with the GNOME desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_512.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r7/radxa-dragon-midstream_resolute_gnome_r7.output_512.img.xz",
     "format": "xz",
     "download_size": 1821963876,
     "uncompressed_size": 6440563712,

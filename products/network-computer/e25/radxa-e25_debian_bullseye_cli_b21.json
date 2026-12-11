@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) without a desktop, for use over SSH or a serial console.\nReason hidden: A newer version, b1 (released Aug 26, 2024), is available. Use the newer version when possible."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_cli_b21.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-e25/releases/download/b21/radxa-e25_debian_bullseye_cli_b21.img.xz",
     "format": "xz",
     "download_size": 308683816,
     "uncompressed_size": 2341737472,

@@ -10,7 +10,7 @@
         "en": "Based on Debian 13 (Trixie) with the KDE desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_4096.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-a733/releases/download/rsdk-r9/radxa-a733_trixie_kde_r9.output_4096.img.xz",
     "format": "xz",
     "download_size": 1280691996,
     "uncompressed_size": 10737418240,

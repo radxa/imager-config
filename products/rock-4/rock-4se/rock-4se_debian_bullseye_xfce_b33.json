@@ -10,7 +10,7 @@
         "en": "Based on Debian 11 (Bullseye) with the Xfce desktop."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_xfce_b33.img.xz",
+    "download_url": "https://github.com/radxa-build/rock-4se/releases/download/20230312-1521/rock-4se_debian_bullseye_xfce_b33.img.xz",
     "format": "xz",
     "download_size": 904578768,
     "uncompressed_size": 3794535424,

@@ -10,7 +10,7 @@
         "en": "Based on Ubuntu 24.04 LTS (Noble) with the GNOME desktop.\nFor UFS and other storage with 4096-byte sectors. For SD cards, eMMC or USB drives, choose the version without the UFS label."
     },
     "pic_url": "https://radxa.com/support/radxa-os-logo.webp",
-    "download_url": "https://gate.radxa.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_4096.img.xz",
+    "download_url": "https://github.com/radxa-build/radxa-dragon-midstream/releases/download/rsdk-r8/radxa-dragon-midstream_noble_gnome_r8.output_4096.img.xz",
     "format": "xz",
     "download_size": 2007249776,
     "uncompressed_size": 5368709120,
