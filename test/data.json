@@ -8038,7 +8038,7 @@
     }
   ],
   "schema_version": 2,
-  "latest": "v0.9.6",
-  "minimumVersion": "v0.9.6",
+  "latest": "v1.0.0",
+  "minimumVersion": "v1.0.0",
   "download_url": "https://imager.radxa.com"
 }
