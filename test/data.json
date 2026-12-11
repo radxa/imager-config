@@ -5031,6 +5031,7 @@
             "zh_CN": "口袋级 AI 算力平台",
             "en": "Pocket-sized Power for AI"
           },
+          "pic_url": "https://imager.radxa.com/image/A7S.svg",
           "sort": 2,
           "images": [
             {
@@ -5098,6 +5099,7 @@
             "zh_CN": "小体积, 大智慧",
             "en": "Tiny Size, Mighty AI"
           },
+          "pic_url": "https://imager.radxa.com/image/A7Z.svg",
           "sort": 1,
           "images": [
             {
@@ -6383,6 +6385,7 @@
             "zh_CN": "边缘 AI 计算模块，即插即用",
             "en": "Edge AI Compute Module, Ready to Deploy"
           },
+          "pic_url": "https://imager.radxa.com/image/CM4.svg",
           "sort": 3,
           "images": [
             {
@@ -6672,6 +6675,7 @@
             "zh_CN": "搭载瑞芯微 RK3582 的嵌入式计算模块",
             "en": "Embedded compute module with the Rockchip RK3582"
           },
+          "pic_url": "https://imager.radxa.com/image/CM5-LITE.svg",
           "sort": 1,
           "images": [
             {
